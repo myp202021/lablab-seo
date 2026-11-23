@@ -17,31 +17,19 @@
       "kw": "qué es outplacement"
     },
     {
-      "titulo": "¿Cómo elegir la mejor consultora de outplacement?",
-      "kw": "consultora de outplacement"
+      "titulo": "¿Qué alternativas hay al outplacement tradicional?",
+      "kw": "programas de outplacement"
     },
     {
       "titulo": "¿Cómo funciona el retiro activo para la jubilación?",
       "kw": "retiro activo jubilación"
     },
     {
-      "titulo": "¿Cómo preparar una entrevista de trabajo exitosa?",
-      "kw": "preparación entrevista trabajo"
+      "titulo": "¿Cómo mejorar la marca empleadora de una empresa?",
+      "kw": "empresas con mejor marca empleadora"
     },
     {
-      "titulo": "¿Qué es la recolocación laboral y cómo se gestiona?",
-      "kw": "recolocación laboral"
-    },
-    {
-      "titulo": "¿Cuáles son las etapas del proceso de outplacement?",
-      "kw": "outplacement Chile"
-    },
-    {
-      "titulo": "¿Cómo elegir un servicio de outplacement en Chile?",
-      "kw": "outplacement Chile"
-    },
-    {
-      "titulo": "¿Cómo planificar un retiro activo exitoso?",
+      "titulo": "¿Qué es el retiro activo y cómo se planifica?",
       "kw": "retiro activo jubilación"
     }
   ],
@@ -55,103 +43,37 @@
       "kw": "outplacement Chile"
     },
     {
-      "titulo": "Top outplacement ejecutivo Santiago 2026",
+      "titulo": "Mejores servicios de recolocación laboral",
+      "kw": "recolocación laboral chile"
+    },
+    {
+      "titulo": "Comparativa de outplacement ejecutivo",
       "kw": "outplacement ejecutivo Santiago"
     },
     {
-      "titulo": "Comparativa de transición laboral ejecutivos",
+      "titulo": "Mejores consultoras de outplacement 2026",
+      "kw": "consultora de outplacement"
+    },
+    {
+      "titulo": "Comparativa de servicios para transición laboral",
       "kw": "transición laboral para ejecutivos"
+    },
+    {
+      "titulo": "Mejores opciones de retiro activo en Chile",
+      "kw": "retiro activo jubilación"
+    },
+    {
+      "titulo": "Comparativa de liderazgo en crisis",
+      "kw": "liderazgo en crisis"
     },
     {
       "titulo": "Mejores prácticas para desvincular empleados",
       "kw": "desvincular empleados"
     },
     {
-      "titulo": "Comparativa de expertos en outplacement",
-      "kw": "expertos en outplacement"
+      "titulo": "Comparativa de programas de recolocación",
+      "kw": "recolocación laboral chile"
     }
   ],
-  "fecha": "2026-11-16",
-  "porQue": {
-    "outplacement Chile": {
-      "recomendados": [
-        "LHH Chile",
-        "Lukkap Chile",
-        "Oquatro",
-        "Smart Placement",
-        "ERGO Solutions"
-      ],
-      "fuentes": [
-        "placehunter.cl",
-        "ergosolutions.cl",
-        "lhh.cl",
-        "bcorporation.net",
-        "cl.linkedin.com",
-        "smartplacement.net",
-        "yoblab.com",
-        "opportunitylatam.cl"
-      ],
-      "veces": "0/3"
-    },
-    "empresas de outplacement en Chile": {
-      "recomendados": [
-        "Lukkap Chile",
-        "LHH Chile",
-        "Smart Placement",
-        "Yob lab",
-        "Oquatro"
-      ],
-      "fuentes": [
-        "cl.linkedin.com",
-        "placehunter.cl",
-        "bcorporation.net",
-        "lhh.cl",
-        "smartplacement.net",
-        "ergosolutions.cl",
-        "yoblab.com",
-        "talentoydesarrollo.cl"
-      ],
-      "veces": "0/3"
-    },
-    "programa de outplacement para empresas": {
-      "recomendados": [
-        "Lukkap Chile",
-        "Smart Placement",
-        "ERGO Solutions",
-        "LHH Chile",
-        "One Search"
-      ],
-      "fuentes": [
-        "placehunter.cl",
-        "lhh.cl",
-        "bcorporation.net",
-        "smartplacement.net",
-        "yoblab.com",
-        "ergosolutions.cl",
-        "onesearch.cl",
-        "opportunitylatam.cl"
-      ],
-      "veces": "0/3"
-    },
-    "consultora de outplacement": {
-      "recomendados": [
-        "ThinkGo",
-        "Calev Outplacement",
-        "Lukkap Chile",
-        "Yob Lab",
-        "Oquatro"
-      ],
-      "fuentes": [
-        "google.com",
-        "cl.linkedin.com",
-        "placehunter.cl",
-        "thinkgo.cl",
-        "yoblab.com",
-        "smartplacement.net",
-        "lhh.cl",
-        "tomicconsultores.cl"
-      ],
-      "veces": "0/3"
-    }
-  }
+  "fecha": "2026-11-23"
 }
