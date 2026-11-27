@@ -24,7 +24,8 @@ function acortarTitulo(t, max) {
 }
 // Si el modelo entrega un título largo, se le pide UNA vez que lo acorte; si igual no cumple, se recorta por reglas.
 async function asegurarTitulo(titulo, openaiKey, fetchFn) {
-  titulo = String(titulo || '').trim()
+  // 27 nov 2026: el tema ya agrega « – LabLab»; si el modelo lo pone, el <title> salía «… – LabLab – LabLab»
+  titulo = String(titulo || '').trim().replace(/\s*[–—|-]\s*LabLab\s*$/i, '').trim()
   if (titulo.length <= MAX_TITULO) return titulo
   try {
     var r = await (fetchFn || fetch)('https://api.openai.com/v1/chat/completions', {
