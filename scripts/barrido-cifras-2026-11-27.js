@@ -1,0 +1,5 @@
+// 27 nov 2026: lista artículos publicados con porcentajes junto a INE/DT/SENCE/estudio/informe/encuesta (excluye Cadem). Solo lectura. Uso: node scripts/barrido-cifras-2026-11-27.js
+var cp=require('child_process')
+var P=cp.execFileSync('security',['find-generic-password','-s','MyP · LabLab · WordPress app password','-w']).toString().trim()
+var A='Basic '+Buffer.from('contacto@mulleryperez.cl:'+P).toString('base64')
+;(async()=>{ var tot=0,posts=0; for(var p=1;p<3;p++){ var r=await fetch('https://www.lablab.cl/wp-json/wp/v2/posts?context=edit&status=publish&per_page=100&page='+p+'&_fields=id,slug,content',{headers:{Authorization:A,'User-Agent':'Mozilla/5.0 (Macintosh) Chrome/130'}}); if(r.status!==200)break; for (var x of await r.json()){ var t=x.content.raw.replace(/<script[\s\S]*?<\/script>/gi,'').replace(/<[^>]+>/g,' ').replace(/\s+/g,' '); var s=(t.match(/[^.]*\d+(?:[.,]\d+)?\s?%[^.]*\./g)||[]).filter(z=>/INE|Dirección del Trabajo|\bDT\b|SENCE|OCDE|estudio|informe|reporte|encuesta/i.test(z)&&!/Cadem/i.test(z)); if(s.length){posts++;tot+=s.length;console.log(x.id,x.slug,s.length)} } } console.log('TOTAL posts',posts,'frases',tot) })()
