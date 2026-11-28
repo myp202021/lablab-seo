@@ -7,6 +7,7 @@
 //   borrar · bloque (borra el p/li/div) · celda · fila · tabla · texto (reemplazo exacto) · jsonld (texto del FAQ JSON-LD).
 // Respaldo de cada post en respaldos/2026-11-28/post-<id>.json antes de editar (no se sobrescribe).
 // Uso: node scripts/correcciones-cifras-2026-11-28.js            (prueba: muestra cambios, no escribe)
+//      LOTE=atribuciones MODO=… → 2.ª pasada: «según el INE/DT/SENCE/estudios…» sin número (data/atribuciones-2026-11-28.json)
 //      MODO=aplicar node scripts/correcciones-cifras-2026-11-28.js
 //      MODO=indexnow node scripts/correcciones-cifras-2026-11-28.js (avisa a IndexNow las URL de respaldos/2026-11-28/urls-tocadas.json)
 //      MODO=verificar node scripts/correcciones-cifras-2026-11-28.js (barrido en vivo: frases con % que no están en la lista verificada)
@@ -14,8 +15,11 @@
 var fs = require('fs'), cp = require('child_process'), C = require('./lib/cifras.js')
 var P = cp.execFileSync('security', ['find-generic-password', '-s', 'MyP · LabLab · WordPress app password', '-w']).toString().trim()
 var A = 'Basic ' + Buffer.from('contacto@mulleryperez.cl:' + P).toString('base64')
-var DIR = __dirname + '/../respaldos/2026-11-28/', MODO = process.env.MODO || 'prueba'
-var D = JSON.parse(fs.readFileSync(__dirname + '/../data/cifras-2026-11-28.json', 'utf8'))
+// 2.ª pasada (atribuciones sin número): LOTE=atribuciones → data/atribuciones-2026-11-28.json, respaldos/2026-11-28b/
+var LOTE = process.env.LOTE === 'atribuciones' ? { data: 'atribuciones-2026-11-28.json', dir: '2026-11-28b' } : { data: 'cifras-2026-11-28.json', dir: '2026-11-28' }
+var DIR = __dirname + '/../respaldos/' + LOTE.dir + '/', MODO = process.env.MODO || 'prueba'
+if (!fs.existsSync(DIR)) fs.mkdirSync(DIR, { recursive: true })
+var D = JSON.parse(fs.readFileSync(__dirname + '/../data/' + LOTE.data, 'utf8'))
 async function wp(path, body) {
   var r = await fetch('https://www.lablab.cl' + path, { method: body ? 'POST' : 'GET', headers: { Authorization: A, 'Content-Type': 'application/json', 'User-Agent': 'Mozilla/5.0 (Macintosh) Chrome/130' }, body: body ? JSON.stringify(body) : undefined })
   var t = await r.text(); try { return { s: r.status, j: JSON.parse(t) } } catch (e) { return { s: r.status, j: t.slice(0, 300) } }
@@ -33,13 +37,17 @@ function encierra(h, hs, he, tags) {
   return best
 }
 function editar(p, decs) {
-  var h = p.content.raw, us = C.unidades(p).concat(C.atribuciones(p)), eds = [], log = [], scripts = []
+  var h = p.content.raw, us = C.unidades(p).concat(C.atribuciones(p), C.atribucionesSinNumero(p)), eds = [], log = [], scripts = []
   var sre = /<script[^>]*ld\+json[^>]*>[\s\S]*?<\/script>/gi, sm; while ((sm = sre.exec(h))) scripts.push([sm.index, sm.index + sm[0].length])
   decs.forEach(function (d) {
     if (d.accion === 'texto' || d.accion === 'jsonld') {
-      var i = h.indexOf(d.buscar); if (i < 0 || h.indexOf(d.buscar, i + 1) >= 0) return log.push('✗ texto no único/no encontrado: ' + d.buscar.slice(0, 60))
-      var enS = scripts.some(function (r) { return i >= r[0] && i < r[1] })
-      eds.push([i, i + d.buscar.length, enS ? escJson(d.nuevo || '') : (/[<>]/.test(d.buscar) ? (d.nuevo || '') : esc(d.nuevo || '')), d.accion]); return
+      var i = h.indexOf(d.buscar); if (i < 0 || (!d.todas && h.indexOf(d.buscar, i + 1) >= 0)) return log.push('✗ texto no único/no encontrado: ' + d.buscar.slice(0, 60))
+      // todas: true → la misma frase en el texto visible y en el FAQ JSON-LD
+      for (; i >= 0; i = d.todas ? h.indexOf(d.buscar, i + 1) : -1) {
+        var enS = scripts.some(function (r) { return i >= r[0] && i < r[1] })
+        eds.push([i, i + d.buscar.length, enS ? escJson(d.nuevo || '') : (/[<>]/.test(d.buscar) ? (d.nuevo || '') : esc(d.nuevo || '')), d.accion])
+      }
+      return
     }
     var u = us.find(function (x) { return x.k === d.k && x.txt === d.txt }) || us.find(function (x) { return x.txt === d.txt })
     if (!u) return log.push('✗ unidad no encontrada k=' + d.k + ': ' + d.txt.slice(0, 60))
@@ -82,7 +90,8 @@ function barrido(p) { // misma regla del barrido del 27 nov + todo % del texto
 ;(async function () {
   var porPost = {}; D.forEach(function (d) { (porPost[d.id] = porPost[d.id] || []).push(d) })
   // verificadas: se mantienen tal cual, o se corrigieron al dato oficial real (reemplazo con % y fuente)
-  var verificadas = D.filter(function (d) { return d.accion === 'mantener' || ((d.accion === 'reemplazar' || d.accion === 'celda') && d.fuente && /\d\s?%/.test(d.nuevo)) }).map(function (d) { return { id: d.id, txt: d.accion === 'mantener' ? d.txt : d.nuevo, fuente: d.fuente } })
+  var DV = D.concat(LOTE.dir === '2026-11-28' && fs.existsSync(__dirname + '/../data/atribuciones-2026-11-28.json') ? JSON.parse(fs.readFileSync(__dirname + '/../data/atribuciones-2026-11-28.json', 'utf8')) : [])
+  var verificadas = DV.filter(function (d) { return d.accion === 'mantener' || ((d.accion === 'reemplazar' || d.accion === 'celda') && d.fuente) }).map(function (d) { return { id: d.id, txt: d.accion === 'mantener' ? d.txt : d.nuevo, fuente: d.fuente } })
   if (MODO === 'indexnow') {
     var urls = JSON.parse(fs.readFileSync(DIR + 'urls-tocadas.json', 'utf8'))
     var ok = await require('./lib/indexnow').avisarIndexNow('https://www.lablab.cl', '434d50eeb044c41d60e514bf9243b624', urls, A)
@@ -93,7 +102,7 @@ function barrido(p) { // misma regla del barrido del 27 nov + todo % del texto
     for (var pg = 1; pg < 3; pg++) { var r = await wp('/wp-json/wp/v2/posts?context=edit&status=publish&per_page=100&page=' + pg + '&_fields=id,slug,content'); if (r.s !== 200) break
       r.j.forEach(function (x) {
         barrido(x).forEach(function (f) { tot++; var v = verificadas.some(function (d) { return d.id === x.id && (f.indexOf(d.txt.slice(0, 40)) >= 0 || d.txt.indexOf(f.slice(-40)) >= 0) }); if (v) dej++; else sin.push(x.id + ' ' + f) })
-        C.unidades(x).concat(C.atribuciones(x)).forEach(function (u) {
+        C.unidades(x).concat(C.atribuciones(x), C.atribucionesSinNumero(x)).forEach(function (u) {
           var ut = u.txt.replace(/^[^:]{2,30}:\s/, '')
           if (!verificadas.some(function (d) { var dt = d.txt.replace(/<[^>]+>/g, '').replace(/^[^:]{2,30}:\s/, ''); return d.id === x.id && (dt.indexOf(ut) >= 0 || ut.indexOf(dt) >= 0) })) { pcs++; console.log('  · ' + x.id + ' ' + u.txt.slice(0, 160)) }
         })

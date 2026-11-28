@@ -46,4 +46,12 @@ function atribuciones(p){var h=p.content.raw,us=[]
  oraciones(h).forEach(function(o){if(/\d\s?%/.test(o.txt)||!ATR.test(o.txt)||!/\d/.test(o.txt.replace(/20\d\d/g,'')))return
   var f=spanFix(h,o);us.push({k:'a'+us.length,tipo:'atribucion',txt:f.txt,hs:f.hs,he:f.he,bal:f.bal})})
  return us}
-module.exports={textMap:textMap,oraciones:oraciones,marcada:marcada,unidades:unidades,atribuciones:atribuciones,KW:KW}
+
+// Atribuciones SIN número a INE/DT/SENCE/OCDE o a «estudios/encuestas/informes» genéricos (2.ª pasada 28 nov): k = 'b0', 'b1'…
+var ATR2=/(según|de acuerdo (a|con)|conforme a)[^.]{0,60}(INE|\bDT\b|SENCE|Dirección del Trabajo|OCDE|Instituto Nacional de Estad|estudios?|encuestas?|informes?|reportes?|datos|estadísticas|investigaci)|(INE|SENCE|\bDT\b|Dirección del Trabajo|OCDE|estudios?|encuestas?|informes?|investigaciones|datos)( recientes?| del? [^.]{0,40})? (indican|indica|muestran|muestra|reportan|reporta|revelan|revela|señalan|señala|estiman|estima|sugieren|sugiere|demuestran|demuestra|confirman|destacan)/i
+function atribucionesSinNumero(p){var h=p.content.raw,us=[]
+ oraciones(h).forEach(function(o){if(/\d\s?%/.test(o.txt)||/Cadem/i.test(o.txt)||!ATR2.test(o.txt))return
+  if(ATR.test(o.txt)&&/\d/.test(o.txt.replace(/20\d\d/g,'')))return
+  var f=spanFix(h,o);us.push({k:'b'+us.length,tipo:'atribucion-sin-numero',txt:f.txt,hs:f.hs,he:f.he,bal:f.bal})})
+ return us}
+module.exports={atribucionesSinNumero:atribucionesSinNumero,textMap:textMap,oraciones:oraciones,marcada:marcada,unidades:unidades,atribuciones:atribuciones,KW:KW}

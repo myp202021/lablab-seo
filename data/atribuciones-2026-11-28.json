@@ -1,0 +1,2006 @@
+[
+ {
+  "id": 9749,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos recientes, el uso de tecnología en los procesos de selección ha aumentado, lo que ha llevado a los reclutadores a buscar formas más personalizadas de evaluar a los candidatos.",
+  "accion": "reemplazar",
+  "nuevo": "El uso de tecnología en los procesos de selección ha aumentado, lo que ha llevado a los reclutadores a buscar formas más personalizadas de evaluar a los candidatos."
+ },
+ {
+  "id": 9747,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la Dirección del Trabajo , una cultura organizacional enfocada en el bienestar puede mejorar el desempeño y reducir la rotación de personal, lo que es clave para la retención de talento.",
+  "accion": "reemplazar",
+  "nuevo": "Una cultura organizacional enfocada en el bienestar puede mejorar el desempeño y reducir la rotación de personal, lo que es clave para la retención de talento."
+ },
+ {
+  "id": 9735,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , las empresas deben asegurarse de que sus procesos de selección sean consistentes y basados en el rendimiento, la antigüedad y otras métricas relevantes.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas deben asegurarse de que sus procesos de selección sean consistentes y basados en el rendimiento, la antigüedad y otras métricas relevantes."
+ },
+ {
+  "id": 9735,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE y la Dirección del Trabajo, los niveles de rotación voluntaria disminuyen cuando las desvinculaciones se gestionan con protocolos estructurados y apoyo constante.",
+  "accion": "reemplazar",
+  "nuevo": "Los niveles de rotación voluntaria tienden a bajar cuando las desvinculaciones se gestionan con protocolos estructurados y apoyo constante."
+ },
+ {
+  "id": 9735,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según encuestas del INE, las empresas que invierten en capacitación y desarrollo profesional logran niveles más altos de satisfacción y menor rotación.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que invierten en capacitación y desarrollo profesional suelen lograr niveles más altos de satisfacción y menor rotación."
+ },
+ {
+  "id": 9729,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Además, según el sitio de la Dirección del Trabajo , la capacitación continua es un componente clave para mantener la competitividad y el cumplimiento con las normativas laborales.",
+  "accion": "reemplazar",
+  "nuevo": "Además, la capacitación continua es un componente clave para mantener la competitividad y el cumplimiento de las normativas laborales."
+ },
+ {
+  "id": 9729,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , la formación constante es clave para mantener la competitividad en el mercado laboral actual.",
+  "accion": "reemplazar",
+  "nuevo": "La formación constante es clave para mantener la competitividad en el mercado laboral actual."
+ },
+ {
+  "id": 9716,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , las expectativas de vida en Chile han continuado en aumento, lo que refuerza la necesidad de planificar un retiro que no solo sea sostenible, sino también enriquecedor.",
+  "accion": "reemplazar",
+  "nuevo": "La esperanza de vida en Chile ha aumentado, lo que refuerza la necesidad de planificar un retiro que no solo sea sostenible, sino también enriquecedor."
+ },
+ {
+  "id": 9712,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "El compromiso de LabLab con la calidad se refleja en una alta tasa de reinserción laboral, validada por encuestas internas y datos del INE , que muestran una mejora significativa en los tiempos de colocación comparados con el promedio nacional.",
+  "accion": "reemplazar",
+  "nuevo": "El compromiso de LabLab con la calidad se refleja en su trabajo para acortar los tiempos de recolocación de cada participante."
+ },
+ {
+  "id": 9707,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Por ejemplo, la evaluación inicial no solo detecta habilidades técnicas, sino también competencias blandas, que según el INE, son cada vez más valoradas por los empleadores locales ( INE ).",
+  "accion": "reemplazar",
+  "nuevo": "Por ejemplo, la evaluación inicial no solo detecta habilidades técnicas, sino también competencias blandas, que son cada vez más valoradas por los empleadores locales."
+ },
+ {
+  "id": 9707,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , el apoyo emocional es clave para mantener la motivación y la confianza durante la búsqueda de empleo.",
+  "accion": "reemplazar",
+  "nuevo": "El apoyo emocional es clave para mantener la motivación y la confianza durante la búsqueda de empleo."
+ },
+ {
+  "id": 9707,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Además, según el SENCE , la mejora de habilidades aumenta significativamente la empleabilidad.",
+  "accion": "reemplazar",
+  "nuevo": "Además, la mejora de habilidades aumenta la empleabilidad."
+ },
+ {
+  "id": 9707,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , esta etapa es fundamental para adaptar el proceso a las necesidades individuales del trabajador.",
+  "accion": "reemplazar",
+  "nuevo": "Esta etapa es fundamental para adaptar el proceso a las necesidades individuales del trabajador."
+ },
+ {
+  "id": 9601,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , una comunicación mal gestionada puede desencadenar conflictos legales y laborales, por lo que estar bien preparado es esencial.",
+  "accion": "reemplazar",
+  "nuevo": "Una comunicación mal gestionada puede desencadenar conflictos legales y laborales, por lo que estar bien preparado es esencial."
+ },
+ {
+  "id": 9598,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según datos actualizados de la Dirección del Trabajo y el Instituto Nacional de Estadísticas , la recolocación rápida y efectiva de ejecutivos es un factor clave para reducir el impacto económico y social de desvinculaciones en el mercado chileno durante 2026.",
+  "accion": "reemplazar",
+  "nuevo": "La recolocación rápida y efectiva de ejecutivos es un factor clave para reducir el impacto económico y social de las desvinculaciones en el mercado chileno."
+ },
+ {
+  "id": 9598,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "En 2026, la integración de tecnologías como machine learning y análisis predictivo en los servicios de outplacement ha demostrado mejorar la tasa de éxito en la reubicación, según reportes del Instituto Nacional de Estadísticas (INE) (INE) .",
+  "accion": "reemplazar",
+  "nuevo": "En 2026, la integración de tecnologías como machine learning y análisis predictivo en los servicios de outplacement puede ayudar a mejorar la reubicación."
+ },
+ {
+  "id": 9598,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del Instituto Nacional de Estadísticas (INE) , el empleo en el sector servicios ejecutivos en Santiago ha mostrado una recuperación sostenida, pero también una mayor competitividad, lo que hace imprescindible un servicio de outplacement que combine estrategia, tecnología y experiencia.",
+  "accion": "reemplazar",
+  "nuevo": "El mercado de cargos ejecutivos en Santiago es cada vez más competitivo, lo que hace imprescindible un servicio de outplacement que combine estrategia, tecnología y experiencia."
+ },
+ {
+  "id": 9596,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Eficacia y resultados de los programas, según el SENCE .",
+  "accion": "reemplazar",
+  "nuevo": "Eficacia y resultados de los programas."
+ },
+ {
+  "id": 9596,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Además, la continuidad del soporte contribuye a mantener la motivación y confianza del ejecutivo, aspectos críticos según reportes de la Dirección del Trabajo sobre bienestar laboral y procesos de desvinculación en Chile.",
+  "accion": "reemplazar",
+  "nuevo": "Además, la continuidad del soporte contribuye a mantener la motivación y confianza del ejecutivo, aspectos críticos en los procesos de desvinculación."
+ },
+ {
+  "id": 9596,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del Dirección del Trabajo y el Instituto Nacional de Estadísticas , la reinserción ejecutiva en Santiago ha mejorado con programas que combinan tecnología y acompañamiento personalizado, reflejando la importancia de elegir un servicio actualizado y adaptado a las tendencias del mercado.",
+  "accion": "reemplazar",
+  "nuevo": "La reinserción ejecutiva en Santiago se ve favorecida por programas que combinan tecnología y acompañamiento personalizado, lo que refleja la importancia de elegir un servicio actualizado y adaptado a las tendencias del mercado."
+ },
+ {
+  "id": 9593,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , las empresas que implementan programas de outplacement no solo apoyan a sus ex-empleados, sino que también mantienen una reputación positiva en el mercado.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que implementan programas de outplacement no solo apoyan a sus ex colaboradores, sino que también cuidan su reputación en el mercado."
+ },
+ {
+  "id": 9593,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "El contexto laboral chileno en 2026 muestra que las empresas que invierten en outplacement reducen sus conflictos laborales y mejoran su clima interno, según reportes de la Dirección del Trabajo .",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que invierten en outplacement suelen reducir sus conflictos laborales y mejorar su clima interno."
+ },
+ {
+  "id": 9593,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la Dirección del Trabajo, el apoyo en la transición laboral es un proceso clave para la estabilidad económica de los trabajadores.",
+  "accion": "reemplazar",
+  "nuevo": "El apoyo en la transición laboral es clave para la estabilidad económica de los trabajadores."
+ },
+ {
+  "id": 9593,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Los datos del INE muestran que la tasa de empleo ha mostrado fluctuaciones, lo que hace aún más crucial contar con un soporte de calidad durante estos procesos.",
+  "accion": "reemplazar",
+  "nuevo": "El mercado laboral ha mostrado fluctuaciones, lo que hace aún más crucial contar con un soporte de calidad durante estos procesos."
+ },
+ {
+  "id": 9592,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , las organizaciones que priorizan el bienestar de sus empleados experimentan menores tasas de rotación y mayores niveles de compromiso.",
+  "accion": "reemplazar",
+  "nuevo": "Las organizaciones que priorizan el bienestar de sus empleados suelen tener menor rotación y mayor compromiso."
+ },
+ {
+  "id": 9592,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la Dirección del Trabajo , la comunicación clara y efectiva puede reducir considerablemente el estrés asociado a la transición hacia el retiro.",
+  "accion": "reemplazar",
+  "nuevo": "Una comunicación clara y efectiva puede reducir considerablemente el estrés asociado a la transición hacia el retiro."
+ },
+ {
+  "id": 9592,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , las encuestas deben ser anónimas para fomentar la honestidad y asegurar que los resultados reflejen verdaderamente la calidad del programa.",
+  "accion": "reemplazar",
+  "nuevo": "Las encuestas deben ser anónimas para fomentar la honestidad y asegurar que los resultados reflejen verdaderamente la calidad del programa."
+ },
+ {
+  "id": 9592,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , las empresas deben considerar no solo los aspectos legales del retiro, sino también las necesidades emocionales y sociales de sus empleados próximos a la jubilación, asegurando así un proceso de transición que sea beneficioso para ambas partes.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas deben considerar no solo los aspectos legales del retiro, sino también las necesidades emocionales y sociales de sus empleados próximos a la jubilación, asegurando así un proceso de transición que sea beneficioso para ambas partes."
+ },
+ {
+  "id": 9592,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , el buen trato y reconocimiento impactan positivamente en la productividad y satisfacción laboral.",
+  "accion": "reemplazar",
+  "nuevo": "El buen trato y el reconocimiento impactan positivamente en la productividad y la satisfacción laboral."
+ },
+ {
+  "id": 9591,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , las tasas de empleo en Chile han mostrado variaciones en los últimos años, lo que hace que estos datos sean aún más relevantes para evaluar el éxito de una consultora.",
+  "accion": "reemplazar",
+  "nuevo": "El empleo en Chile ha mostrado variaciones en los últimos años, lo que hace que estos indicadores sean aún más relevantes para evaluar el éxito de una consultora."
+ },
+ {
+  "id": 9591,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del DT , muchas empresas han informado que un acompañamiento profesional en la transición laboral incrementa significativamente las posibilidades de encontrar un nuevo empleo en menos tiempo.",
+  "accion": "reemplazar",
+  "nuevo": "Un acompañamiento profesional en la transición laboral puede aumentar las posibilidades de encontrar un nuevo empleo en menos tiempo."
+ },
+ {
+  "id": 9591,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Un estudio de SENCE muestra que los empleados que pasan por un proceso de outplacement bien gestionado reportan niveles más altos de satisfacción y compromiso en sus nuevos puestos.",
+  "accion": "reemplazar",
+  "nuevo": "Los empleados que pasan por un proceso de outplacement bien gestionado suelen llegar con más satisfacción y compromiso a sus nuevos puestos."
+ },
+ {
+  "id": 9591,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , el acceso a beneficios como el seguro de cesantía es fundamental para el bienestar de los trabajadores desvinculados.",
+  "accion": "reemplazar",
+  "nuevo": "El acceso a beneficios como el seguro de cesantía es fundamental para el bienestar de los trabajadores desvinculados."
+ },
+ {
+  "id": 9591,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del DT , el cumplimiento normativo es esencial para el éxito de cualquier programa de transición laboral.",
+  "accion": "reemplazar",
+  "nuevo": "El cumplimiento normativo es esencial para el éxito de cualquier programa de transición laboral."
+ },
+ {
+  "id": 9588,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , estos sectores muestran un crecimiento constante, impulsando la necesidad de profesionales calificados.",
+  "accion": "reemplazar",
+  "nuevo": "Estos sectores muestran un crecimiento que impulsa la necesidad de profesionales calificados."
+ },
+ {
+  "id": 9581,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "En Chile, según estudios del INE y SENCE, los servicios con muy alta satisfacción suelen correlacionarse con programas que combinan tecnología avanzada y consultores senior, lo que se refleja en mejores resultados y mayor confianza de las empresas contratantes.",
+  "accion": "reemplazar",
+  "nuevo": "En Chile, los servicios con muy alta satisfacción suelen combinar tecnología avanzada y consultores senior, lo que se refleja en mejores resultados y mayor confianza de las empresas contratantes."
+ },
+ {
+  "id": 9581,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo ( DT ), las empresas que invierten en servicios de outplacement experimentan menos conflictos laborales y procesos más fluidos al momento de desvinculaciones.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que invierten en servicios de outplacement suelen tener menos conflictos laborales y procesos más fluidos al momento de las desvinculaciones."
+ },
+ {
+  "id": 9581,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo, una adecuada gestión en la transición laboral contribuye a reducir la incertidumbre y mejorar la empleabilidad de las personas desvinculadas, lo que también repercute positivamente en la imagen y clima organizacional de la empresa.",
+  "accion": "reemplazar",
+  "nuevo": "Una adecuada gestión de la transición laboral contribuye a reducir la incertidumbre y mejorar la empleabilidad de las personas desvinculadas, lo que también repercute positivamente en la imagen y el clima organizacional de la empresa."
+ },
+ {
+  "id": 9581,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos recientes del Instituto Nacional de Estadísticas (INE), la tasa de desempleo ha mostrado fluctuaciones que exigen servicios ágiles y efectivos para minimizar el impacto en los colaboradores desvinculados.",
+  "accion": "reemplazar",
+  "nuevo": "El desempleo ha mostrado fluctuaciones que exigen servicios ágiles y efectivos para minimizar el impacto en los colaboradores desvinculados."
+ },
+ {
+  "id": 9572,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos de la Superintendencia de Capacitación y Empleo (SENCE) , los programas que incorporan tecnología avanzada y coaching personalizado presentan mejores resultados en la reinserción laboral de altos cargos.",
+  "accion": "reemplazar",
+  "nuevo": "Los programas que incorporan tecnología avanzada y coaching personalizado pueden mejorar la reinserción laboral de altos cargos."
+ },
+ {
+  "id": 9572,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "De acuerdo con estadísticas de la Dirección del Trabajo (DT) , la red de contactos influye significativamente en la rapidez de colocación laboral en cargos ejecutivos.",
+  "accion": "reemplazar",
+  "nuevo": "La red de contactos influye significativamente en la rapidez de colocación en cargos ejecutivos."
+ },
+ {
+  "id": 9572,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el Instituto Nacional de Estadísticas (INE) , los programas que incluyen coaching tienden a mejorar la satisfacción y estabilidad laboral post-transición.",
+  "accion": "reemplazar",
+  "nuevo": "Los programas que incluyen coaching tienden a mejorar la satisfacción y estabilidad laboral después de la transición."
+ },
+ {
+  "id": 9572,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Dato relevante: Según la Dirección del Trabajo (DT), la tasa de desempleo en el segmento ejecutivo ha mostrado fluctuaciones en 2026, lo que subraya la necesidad de programas de transición laboral estructurados y efectivos.",
+  "accion": "reemplazar",
+  "nuevo": "El desempleo en el segmento ejecutivo ha mostrado fluctuaciones en 2026, lo que subraya la necesidad de programas de transición laboral estructurados y efectivos."
+ },
+ {
+  "id": 9570,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Cumplimiento de normativas laborales vigentes, según lo establecido por la Dirección del Trabajo .",
+  "accion": "reemplazar",
+  "nuevo": "Cumplimiento de la normativa laboral vigente."
+ },
+ {
+  "id": 9570,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la INE , la tasa de recolocación laboral en Chile se ha mantenido estable, lo que resalta la eficacia de los programas de outplacement en el mercado actual.",
+  "accion": "reemplazar",
+  "nuevo": "La recolocación laboral sigue siendo un desafío en el mercado actual, lo que resalta el valor de los programas de outplacement."
+ },
+ {
+  "id": 9570,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , el bienestar emocional es un factor clave en la capacidad de un empleado para reintegrarse exitosamente en el mercado laboral.",
+  "accion": "reemplazar",
+  "nuevo": "El bienestar emocional es un factor clave en la capacidad de una persona para reintegrarse con éxito al mercado laboral."
+ },
+ {
+  "id": 9570,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según estudios del mercado, las empresas que invierten en programas de outplacement reportan una mejoría en la moral interna y una reducción en el tiempo de recolocación de sus ex-empleados.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que invierten en programas de outplacement suelen notar una mejor moral interna y una recolocación más rápida de sus ex colaboradores."
+ },
+ {
+  "id": 9567,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , el finiquito debe ser ratificado en una notaría o ante un inspector del trabajo.",
+  "accion": "reemplazar",
+  "nuevo": "El finiquito debe ratificarse ante un ministro de fe, como un inspector del trabajo o un notario, o bien firmarse electrónicamente en el portal de la Dirección del Trabajo.",
+  "fuente": "https://www.chileatiende.gob.cl/fichas/1393-ratificacion-de-un-finiquito-de-trabajo (el finiquito debe ratificarse ante un ministro de fe: Inspección del Trabajo, notario u otro que fije la ley, o firmarse electrónicamente en Mi DT)"
+ },
+ {
+  "id": 9567,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Esta carta debe ser entregada al empleado con al menos 30 días de anticipación, salvo que se pague la indemnización sustitutiva del aviso previo, conforme a las disposiciones del INE .",
+  "accion": "reemplazar",
+  "nuevo": "Cuando se invoca la causal de necesidades de la empresa, esta carta debe entregarse con al menos 30 días de anticipación, salvo que se pague la indemnización sustitutiva del aviso previo, conforme al artículo 162 del Código del Trabajo.",
+  "fuente": "https://www.suseso.gob.cl/613/w3-propertyvalue-69841.html (Código del Trabajo arts. 161-162: aviso de 30 días o pago de un mes de remuneración; la carta indica la causal y los hechos en que se funda)"
+ },
+ {
+  "id": 9567,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo, esta causal debe ser debidamente documentada y justificada para evitar litigios futuros.",
+  "accion": "reemplazar",
+  "nuevo": "La carta de despido debe indicar la causal y los hechos en que se funda, y conviene documentarlos bien para evitar litigios futuros.",
+  "fuente": "https://www.suseso.gob.cl/613/w3-propertyvalue-69841.html (Código del Trabajo arts. 161-162: aviso de 30 días o pago de un mes de remuneración; la carta indica la causal y los hechos en que se funda)"
+ },
+ {
+  "id": 9567,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la Dirección del Trabajo , los sindicatos deben ser informados de cualquier plan de reducción de personal significativo, permitiéndoles intervenir y negociar en nombre de los empleados afectados.",
+  "accion": "reemplazar",
+  "nuevo": "Informar a los sindicatos sobre planes de reducción de personal significativos facilita el diálogo y les permite representar a los trabajadores afectados."
+ },
+ {
+  "id": 9567,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo, las multas por incumplimientos pueden alcanzar cifras significativas, afectando tanto a la empresa como a su personal.",
+  "accion": "reemplazar",
+  "nuevo": "Los incumplimientos pueden derivar en multas significativas, que afectan tanto a la empresa como a su personal."
+ },
+ {
+  "id": 9566,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo, las desvinculaciones pueden afectar la moral de los empleados que permanecen en la empresa.",
+  "accion": "reemplazar",
+  "nuevo": "Las desvinculaciones pueden afectar la moral de los empleados que permanecen en la empresa."
+ },
+ {
+  "id": 9566,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , mantener un alto estándar de bienestar laboral y satisfacción es clave para fortalecer la marca empleadora.",
+  "accion": "reemplazar",
+  "nuevo": "Mantener un alto estándar de bienestar laboral y satisfacción es clave para fortalecer la marca empleadora."
+ },
+ {
+  "id": 9566,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la DT , las empresas que invierten en su marca empleadora reportan menores tasas de rotación y mayores niveles de satisfacción laboral.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que invierten en su marca empleadora suelen tener menor rotación y mayor satisfacción laboral."
+ },
+ {
+  "id": 9561,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Estos errores incluyen no cumplir con las normativas del Código del Trabajo , fallar en la entrega de indemnizaciones correspondientes e ignorar los derechos de los empleados según la Dirección del Trabajo.",
+  "accion": "reemplazar",
+  "nuevo": "Estos errores incluyen no cumplir con las normas del Código del Trabajo, fallar en el pago de las indemnizaciones correspondientes e ignorar los derechos de los empleados."
+ },
+ {
+  "id": 9561,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos de la Dirección del Trabajo , es esencial calcular correctamente las indemnizaciones por años de servicio y otras compensaciones según lo estipulado en los contratos laborales.",
+  "accion": "reemplazar",
+  "nuevo": "Es esencial calcular correctamente las indemnizaciones por años de servicio y las demás compensaciones que establecen la ley y los contratos."
+ },
+ {
+  "id": 9561,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Ignorar los derechos de los empleados según la DT puede resultar en demandas laborales.",
+  "accion": "reemplazar",
+  "nuevo": "Ignorar los derechos de los empleados puede resultar en demandas laborales."
+ },
+ {
+  "id": 9561,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según estadísticas de la Dirección del Trabajo , las empresas que implementan programas de apoyo post-desvinculación reducen significativamente las demandas laborales.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que implementan programas de apoyo después de la desvinculación pueden reducir el riesgo de demandas laborales."
+ },
+ {
+  "id": 9561,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , una comunicación clara puede reducir significativamente el estrés asociado al proceso.",
+  "accion": "reemplazar",
+  "nuevo": "Una comunicación clara puede reducir significativamente el estrés asociado al proceso."
+ },
+ {
+  "id": 9561,
+  "k": "b5",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Actualizar las políticas conforme a las últimas normativas laborales disponibles en la Dirección del Trabajo .",
+  "accion": "mantener",
+  "fuente": "https://www.dt.gob.cl/legislacion/1611/w3-article-105205.html (la DT publica en su sitio la legislación, dictámenes y normativa laboral vigente)"
+ },
+ {
+  "id": 9561,
+  "k": "b6",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , el cumplimiento de las normativas laborales es esencial para evitar sanciones y demandas que pueden afectar gravemente a la empresa.",
+  "accion": "reemplazar",
+  "nuevo": "El cumplimiento de la normativa laboral es esencial para evitar sanciones y demandas que pueden afectar gravemente a la empresa."
+ },
+ {
+  "id": 9559,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Este resultado es especialmente relevante en un contexto donde la Dirección del Trabajo indica que los procesos de desvinculación pueden afectar negativamente la percepción del mercado sobre el ejecutivo si no se gestionan adecuadamente ( DT ).",
+  "accion": "reemplazar",
+  "nuevo": "Este resultado es especialmente relevante porque un proceso de desvinculación mal gestionado puede afectar la percepción del mercado sobre el ejecutivo."
+ },
+ {
+  "id": 9559,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según estudios del SENCE , el coaching es un factor clave para reducir el tiempo de recolocación en ejecutivos chilenos.",
+  "accion": "reemplazar",
+  "nuevo": "El coaching es un factor clave para reducir el tiempo de recolocación de los ejecutivos."
+ },
+ {
+  "id": 9559,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "En Chile, la trayectoria en el mercado, las alianzas con organizaciones relevantes y la certificación en normativas laborales según la Dirección del Trabajo son aspectos que respaldan la seriedad de un proveedor.",
+  "accion": "reemplazar",
+  "nuevo": "En Chile, la trayectoria en el mercado, las alianzas con organizaciones relevantes y el cumplimiento de la normativa laboral son aspectos que respaldan la seriedad de un proveedor."
+ },
+ {
+  "id": 9549,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , la personalización en la capacitación y el acompañamiento aumenta significativamente las tasas de recolocación.",
+  "accion": "reemplazar",
+  "nuevo": "La personalización en la capacitación y el acompañamiento mejora las posibilidades de recolocación."
+ },
+ {
+  "id": 9549,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , estos factores son claves para medir la efectividad de los servicios.",
+  "accion": "reemplazar",
+  "nuevo": "Estos factores son claves para medir la efectividad de los servicios."
+ },
+ {
+  "id": 9548,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE , el mercado laboral chileno ha mostrado una creciente demanda por habilidades específicas, y nuestro enfoque permite a los profesionales alinearse con estas tendencias.",
+  "accion": "reemplazar",
+  "nuevo": "El mercado laboral chileno muestra una creciente demanda por habilidades específicas, y nuestro enfoque permite a los profesionales alinearse con estas tendencias."
+ },
+ {
+  "id": 9548,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE , el índice de recolocación laboral ha mejorado significativamente para aquellos que participan en programas de outplacement, lo que subraya la eficacia de nuestras metodologías.",
+  "accion": "reemplazar",
+  "nuevo": "Participar en programas de outplacement mejora las posibilidades de recolocación, lo que subraya la eficacia de nuestras metodologías."
+ },
+ {
+  "id": 9543,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos recientes del Instituto Nacional de Estadísticas (INE), el tiempo promedio de búsqueda de empleo para personas desvinculadas ronda los 4,5 meses, un plazo que puede acortarse significativamente con un acompañamiento profesional adecuado.",
+  "accion": "reemplazar",
+  "nuevo": "La búsqueda de empleo de una persona desvinculada puede tomar varios meses, un plazo que puede acortarse con un acompañamiento profesional adecuado."
+ },
+ {
+  "id": 9543,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según estudios recientes, por cada dólar invertido en programas de outplacement, las empresas pueden esperar un retorno de hasta 2,5 dólares, considerando la reducción de costos asociados a litigios laborales y el mantenimiento de una buena reputación corporativa.",
+  "accion": "reemplazar",
+  "nuevo": "Para las empresas, invertir en outplacement puede generar retornos al reducir los costos asociados a litigios laborales y cuidar su reputación corporativa."
+ },
+ {
+  "id": 9532,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Un estudio reciente indica que las organizaciones que abordan estos temas con sensibilidad y transparencia logran retener el doble de su talento clave en comparación con aquellas que no lo hacen.",
+  "accion": "reemplazar",
+  "nuevo": "Las organizaciones que abordan estos temas con sensibilidad y transparencia retienen mejor a su talento clave."
+ },
+ {
+  "id": 9532,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE , la falta de información clara es una de las principales causas de rumores y desconfianza en el lugar de trabajo.",
+  "accion": "reemplazar",
+  "nuevo": "La falta de información clara es una de las principales causas de rumores y desconfianza en el lugar de trabajo."
+ },
+ {
+  "id": 9532,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del DT , los despidos suelen generar una disminución temporal en la productividad y un aumento del estrés laboral.",
+  "accion": "reemplazar",
+  "nuevo": "Los despidos suelen generar una disminución temporal en la productividad y un aumento del estrés laboral."
+ },
+ {
+  "id": 9532,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos de la Dirección del Trabajo , las empresas que implementan estrategias de comunicación claras y transparentes durante los despidos reducen significativamente la rotación voluntaria posterior.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que implementan estrategias de comunicación claras y transparentes durante los despidos suelen reducir la rotación voluntaria posterior."
+ },
+ {
+  "id": 9532,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , comunicar cambios importantes al final de la semana puede aumentar el estrés y la incertidumbre.",
+  "accion": "reemplazar",
+  "nuevo": "Comunicar cambios importantes al final de la semana puede aumentar el estrés y la incertidumbre."
+ },
+ {
+  "id": 9532,
+  "k": "b5",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , la participación activa de los empleados en estas sesiones mejora la comprensión y reduce la ansiedad.",
+  "accion": "reemplazar",
+  "nuevo": "La participación activa de los empleados en estas sesiones mejora la comprensión y reduce la ansiedad."
+ },
+ {
+  "id": 9528,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , la retención de talento se ha convertido en una prioridad para las empresas en Chile, y la reubicación interna es una estrategia efectiva para mantener a los mejores colaboradores.",
+  "accion": "reemplazar",
+  "nuevo": "La retención de talento se ha convertido en una prioridad para muchas empresas en Chile, y la reubicación interna puede ser una estrategia efectiva para mantener a los mejores colaboradores."
+ },
+ {
+  "id": 9528,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "De acuerdo con el SENCE , los programas de capacitación continua mejoran las habilidades de los trabajadores, facilitando su adaptación a nuevas funciones.",
+  "accion": "reemplazar",
+  "nuevo": "Los programas de capacitación continua mejoran las habilidades de los trabajadores y facilitan su adaptación a nuevas funciones."
+ },
+ {
+  "id": 9528,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , las indemnizaciones en Chile pueden representar hasta tres meses de salario por año trabajado.",
+  "accion": "reemplazar",
+  "nuevo": "En Chile, la indemnización por años de servicio equivale a 30 días de la última remuneración por cada año trabajado, con un tope de 330 días.",
+  "fuente": "https://www.dt.gob.cl/m/1620/articles-100159_recurso_2.pdf (DT: 30 días de remuneración por año de servicio, tope 11 años/330 días)"
+ },
+ {
+  "id": 9528,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , las empresas que implementan estas estrategias reportan una disminución en la rotación de personal.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que implementan estas estrategias suelen lograr una menor rotación de personal."
+ },
+ {
+  "id": 9528,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , las empresas que monitorizan estos indicadores suelen experimentar mejoras en el clima organizacional y en el rendimiento general.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que monitorean estos indicadores suelen experimentar mejoras en el clima organizacional y en el rendimiento general."
+ },
+ {
+  "id": 9522,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , una comunicación transparente ayuda a reducir la incertidumbre y a aumentar la confianza entre los empleados.",
+  "accion": "reemplazar",
+  "nuevo": "Una comunicación transparente ayuda a reducir la incertidumbre y a aumentar la confianza entre los empleados."
+ },
+ {
+  "id": 9522,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , la flexibilidad en la planificación laboral es clave para adaptarse a los cambios del mercado.",
+  "accion": "reemplazar",
+  "nuevo": "La flexibilidad en la planificación laboral es clave para adaptarse a los cambios del mercado."
+ },
+ {
+  "id": 9498,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Las cifras del DT muestran que las redes de contacto son el segundo canal más relevante para conseguir empleo en Chile, después de los portales tradicionales.",
+  "accion": "reemplazar",
+  "nuevo": "Las redes de contacto son uno de los canales más relevantes para conseguir empleo en Chile, junto con los portales tradicionales."
+ },
+ {
+  "id": 9496,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , es fundamental cumplir con la normativa vigente respecto a finiquitos, plazos de pago y entrega de certificados laborales.",
+  "accion": "reemplazar",
+  "nuevo": "Es fundamental cumplir con la normativa vigente respecto a finiquitos, plazos de pago y entrega de certificados laborales."
+ },
+ {
+  "id": 9496,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , es esencial que la comunicación sea clara y cumpla con la normativa vigente.",
+  "accion": "reemplazar",
+  "nuevo": "Es esencial que la comunicación sea clara y cumpla con la normativa vigente."
+ },
+ {
+  "id": 9496,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , es crucial que las empresas se adhieran a las regulaciones vigentes para evitar sanciones y garantizar un cierre de ciclo laboral justo para el empleado.",
+  "accion": "reemplazar",
+  "nuevo": "Es crucial que las empresas se ajusten a las regulaciones vigentes para evitar sanciones y garantizar un cierre de ciclo laboral justo para el empleado."
+ },
+ {
+  "id": 9496,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Las empresas en Chile que implementan protocolos de documentación sistemática reportan menores tiempos de adaptación y menos errores en la transferencia de funciones, según datos de la Dirección del Trabajo .",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que implementan protocolos de documentación sistemática suelen tener menores tiempos de adaptación y menos errores en la transferencia de funciones."
+ },
+ {
+  "id": 9496,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del DT , el cumplimiento de las normativas laborales también se ve favorecido por un offboarding bien planificado, lo que minimiza el riesgo de sanciones.",
+  "accion": "reemplazar",
+  "nuevo": "Un offboarding bien planificado también facilita el cumplimiento de la normativa laboral, lo que minimiza el riesgo de sanciones."
+ },
+ {
+  "id": 9496,
+  "k": "b5",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , estos documentos deben ser entregados al trabajador dentro de los plazos legales para evitar sanciones.",
+  "accion": "reemplazar",
+  "nuevo": "Estos documentos deben entregarse al trabajador dentro de los plazos legales para evitar sanciones."
+ },
+ {
+  "id": 9496,
+  "k": "b6",
+  "tipo": "atribucion-sin-numero",
+  "txt": "De acuerdo con estudios del mercado, una comunicación efectiva durante el offboarding puede mantener la motivación del equipo y evitar la disminución de la productividad.",
+  "accion": "reemplazar",
+  "nuevo": "Una comunicación efectiva durante el offboarding puede mantener la motivación del equipo y evitar una baja en la productividad."
+ },
+ {
+  "id": 9496,
+  "k": "b7",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , estas entrevistas pueden ayudar a reducir la rotación laboral al abordar problemas sistémicos.",
+  "accion": "reemplazar",
+  "nuevo": "Estas entrevistas pueden ayudar a reducir la rotación laboral al abordar problemas de fondo."
+ },
+ {
+  "id": 9491,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , es fundamental que los trabajadores mantengan estas cotizaciones al día para garantizar el acceso a los beneficios.",
+  "accion": "reemplazar",
+  "nuevo": "Por eso es importante revisar que las cotizaciones estén al día para garantizar el acceso a los beneficios."
+ },
+ {
+  "id": 9491,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , para ser elegible al seguro de cesantía, los trabajadores deben cumplir con ciertas condiciones básicas.",
+  "accion": "reemplazar",
+  "nuevo": "Para acceder al seguro de cesantía, los trabajadores deben cumplir con ciertas condiciones básicas."
+ },
+ {
+  "id": 9491,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del DT , el cumplimiento de este plazo es esencial para no perder el derecho a cobrar el seguro.",
+  "accion": "reemplazar",
+  "nuevo": "Según la AFC, mientras sigas cesante no hay una fecha límite para hacer la solicitud, pero presentarla pronto evita retrasos en el primer pago.",
+  "fuente": "https://aulaprevisional.previsionsocial.gob.cl/pluginfile.php/69/mod_page/content/4/AFC%20-%20Ficha%20Seguro%20de%20Cesant%C3%ADa.pdf (AFC: mientras se mantenga la condición de cesante no existe plazo para solicitar) y https://www.chileatiende.gob.cl/fichas/62932-seguro-de-cesantia (la fecha del primer pago depende de cuándo se presenta la solicitud)"
+ },
+ {
+  "id": 9491,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "La INE indica que la falta de estos documentos puede resultar en el rechazo de la solicitud o en un proceso de verificación más largo.",
+  "accion": "reemplazar",
+  "nuevo": "La falta de estos documentos puede retrasar la solicitud o hacer más largo el proceso de verificación."
+ },
+ {
+  "id": 9485,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , existen programas de capacitación y financiamiento disponibles para nuevos emprendedores, lo que facilita el acceso a recursos y apoyo necesario para comenzar un negocio.",
+  "accion": "reemplazar",
+  "nuevo": "Existen programas públicos de capacitación y financiamiento para nuevos emprendedores, lo que facilita el acceso a recursos y al apoyo necesario para comenzar un negocio."
+ },
+ {
+  "id": 9485,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE , estas áreas valoran la experiencia y el conocimiento que aportan los trabajadores más experimentados.",
+  "accion": "reemplazar",
+  "nuevo": "Estas áreas suelen valorar la experiencia y el conocimiento que aportan los trabajadores con más trayectoria."
+ },
+ {
+  "id": 9455,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , sectores como tecnología, finanzas y salud son los que más demandan gerentes interinos debido a sus constantes transformaciones y la necesidad de expertise especializada a corto plazo.",
+  "accion": "reemplazar",
+  "nuevo": "Sectores como tecnología, finanzas y salud suelen demandar gerentes interinos debido a sus constantes transformaciones y a la necesidad de experiencia especializada a corto plazo."
+ },
+ {
+  "id": 9455,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según el SENCE , la capacitación continua es clave para mantenerse competitivo en el mercado laboral actual.",
+  "accion": "reemplazar",
+  "nuevo": "La capacitación continua es clave para mantenerse competitivo en el mercado laboral actual."
+ },
+ {
+  "id": 9455,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , estas industrias han mostrado un crecimiento sostenido en la contratación de ejecutivos interinos.",
+  "accion": "reemplazar",
+  "nuevo": "Estas industrias suelen recurrir a ejecutivos interinos."
+ },
+ {
+  "id": 9450,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la Dirección del Trabajo , es crucial que las empresas documenten adecuadamente las razones detrás de los despidos por necesidades de la empresa para evitar litigios futuros.",
+  "accion": "reemplazar",
+  "nuevo": "Es crucial que las empresas documenten adecuadamente las razones detrás de los despidos por necesidades de la empresa para evitar litigios futuros."
+ },
+ {
+  "id": 9450,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , las empresas deben cumplir con estas obligaciones para evitar sanciones.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas deben cumplir con estas obligaciones para evitar sanciones."
+ },
+ {
+  "id": 9443,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "De acuerdo a la Dirección del Trabajo , la falta de planificación financiera es una de las principales causas de cierre de nuevos negocios en Chile.",
+  "accion": "reemplazar",
+  "nuevo": "La falta de planificación financiera es una de las causas frecuentes de cierre de nuevos negocios."
+ },
+ {
+  "id": 9443,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , deberás cumplir con las obligaciones laborales si planeas contratar empleados.",
+  "accion": "reemplazar",
+  "nuevo": "Si planeas contratar empleados, deberás cumplir con las obligaciones laborales que correspondan."
+ },
+ {
+  "id": 9443,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , estas industrias también ofrecen oportunidades significativas de capacitación y desarrollo profesional.",
+  "accion": "reemplazar",
+  "nuevo": "Estas industrias también ofrecen oportunidades de capacitación y desarrollo profesional."
+ },
+ {
+  "id": 9443,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , la asesoría legal adecuada puede prevenir problemas legales futuros y facilitar un inicio más seguro y organizado.",
+  "accion": "reemplazar",
+  "nuevo": "Una asesoría legal adecuada puede prevenir problemas futuros y facilitar un inicio más seguro y ordenado."
+ },
+ {
+  "id": 9442,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , la falta de claridad puede llevar a malentendidos y quejas formales.",
+  "accion": "reemplazar",
+  "nuevo": "La falta de claridad puede llevar a malentendidos y reclamos formales."
+ },
+ {
+  "id": 9442,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , mantener una comunicación abierta y ofrecer apoyo emocional puede mitigar estos efectos.",
+  "accion": "reemplazar",
+  "nuevo": "Mantener una comunicación abierta y ofrecer apoyo emocional puede mitigar estos efectos."
+ },
+ {
+  "id": 9436,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE , los empleadores prefieren candidatos que pueden reflejar resiliencia y enfoque en soluciones.",
+  "accion": "reemplazar",
+  "nuevo": "Los empleadores suelen preferir candidatos que reflejan resiliencia y foco en soluciones."
+ },
+ {
+  "id": 9436,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Estoy seguro de que mi experiencia previa me ha preparado para encontrar un entorno que se alinee mejor con mis valores.\" Según la Dirección del Trabajo , el ajuste cultural es un factor clave en la retención de talento.",
+  "accion": "reemplazar",
+  "nuevo": "Estoy seguro de que mi experiencia previa me ha preparado para encontrar un entorno que se alinee mejor con mis valores.\" El ajuste cultural suele ser un factor clave en la retención de talento."
+ },
+ {
+  "id": 9436,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , los empleadores valoran la integridad como una de las principales cualidades en los candidatos, lo que puede marcar la diferencia en procesos de selección competitivos.",
+  "accion": "reemplazar",
+  "nuevo": "Los empleadores valoran la integridad como una de las principales cualidades de un candidato, lo que puede marcar la diferencia en procesos de selección competitivos."
+ },
+ {
+  "id": 9436,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , la formación continua es clave para mejorar la empleabilidad.",
+  "accion": "reemplazar",
+  "nuevo": "La formación continua es clave para mejorar la empleabilidad."
+ },
+ {
+  "id": 9434,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el Departamento de Estudios de la Dirección del Trabajo , las encuestas estructuradas son uno de los métodos más eficaces, ya que permiten cuantificar la satisfacción en diferentes dimensiones del programa.",
+  "accion": "reemplazar",
+  "nuevo": "Las encuestas estructuradas son uno de los métodos más útiles, ya que permiten medir la satisfacción en distintas dimensiones del programa."
+ },
+ {
+  "id": 9434,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la Dirección del Trabajo , la implementación de programas de outplacement puede ser un factor determinante en la percepción de responsabilidad social empresarial.",
+  "accion": "reemplazar",
+  "nuevo": "La implementación de programas de outplacement puede influir en la percepción de responsabilidad social de la empresa."
+ },
+ {
+  "id": 9434,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos de la Dirección del Trabajo , las empresas que implementan programas de outplacement efectivos reportan una mejora significativa en la moral organizacional y en la percepción de la marca empleadora.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que implementan programas de outplacement efectivos suelen notar una mejora en la moral organizacional y en la percepción de su marca empleadora."
+ },
+ {
+  "id": 9428,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según estudios del mercado chileno, empresas que han experimentado despidos reportan una disminución en la moral del equipo y un aumento en el absentismo laboral.",
+  "accion": "reemplazar",
+  "nuevo": "Es común que las empresas que pasan por despidos noten una baja en la moral del equipo y un aumento del ausentismo."
+ },
+ {
+  "id": 9427,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , una buena postura puede aumentar la percepción de confianza y profesionalismo.",
+  "accion": "reemplazar",
+  "nuevo": "Una buena postura puede reforzar la percepción de confianza y profesionalismo."
+ },
+ {
+  "id": 9421,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , los errores en la formalización de la carta de despido pueden llevar a sanciones significativas.",
+  "accion": "reemplazar",
+  "nuevo": "Los errores en la formalización de la carta de despido pueden traer consecuencias legales para la empresa."
+ },
+ {
+  "id": 9421,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , el empleador debe asegurarse de que la carta de despido sea entregada de manera formal y por escrito, respetando el plazo de aviso previo estipulado por la ley.",
+  "accion": "reemplazar",
+  "nuevo": "Según la Dirección del Trabajo, el despido debe comunicarse por escrito, personalmente o por carta certificada; si la causal es necesidades de la empresa, con al menos 30 días de aviso previo o pagando la indemnización sustitutiva.",
+  "fuente": "https://dt.gob.cl/portal/1628/w3-article-60540.html (art. 162 CT: aviso por escrito, personalmente o por carta certificada; en necesidades de la empresa, 30 días de anticipación o indemnización sustitutiva) y https://dt.gob.cl/portal/1628/w3-article-60533.html"
+ },
+ {
+  "id": 9421,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , mantener una comunicación clara y respetuosa durante el proceso es clave para mitigar estos efectos.",
+  "accion": "reemplazar",
+  "nuevo": "Mantener una comunicación clara y respetuosa durante el proceso es clave para mitigar estos efectos."
+ },
+ {
+  "id": 9421,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , un despido incorrecto puede también afectar la reputación de la empresa en el mercado laboral.",
+  "accion": "reemplazar",
+  "nuevo": "Un despido mal gestionado también puede afectar la reputación de la empresa en el mercado laboral."
+ },
+ {
+  "id": 9421,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Además, según estudios del mercado, las empresas que manejan mal los despidos pueden ver afectada su capacidad para atraer y retener talento en el futuro.",
+  "accion": "reemplazar",
+  "nuevo": "Además, las empresas que manejan mal los despidos pueden ver afectada su capacidad para atraer y retener talento en el futuro."
+ },
+ {
+  "id": 9415,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , los sectores de tecnología e ingeniería están en constante demanda, haciendo que un currículum bien estructurado sea crucial para destacar.",
+  "accion": "reemplazar",
+  "nuevo": "Los sectores de tecnología e ingeniería mantienen una demanda constante, por lo que un currículum bien estructurado es clave para destacar."
+ },
+ {
+  "id": 9414,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , es común que los trabajadores experimenten una serie de etapas emocionales, desde la negación hasta la aceptación, lo que puede prolongarse por varios meses.",
+  "accion": "reemplazar",
+  "nuevo": "Es común que las personas pasen por una serie de etapas emocionales, desde la negación hasta la aceptación, lo que puede prolongarse por varios meses."
+ },
+ {
+  "id": 9414,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Estudios indican que puede contribuir a problemas cardiovasculares, trastornos del sueño y una disminución en el sistema inmunológico.",
+  "accion": "reemplazar",
+  "nuevo": "El estrés prolongado puede contribuir a problemas cardiovasculares, trastornos del sueño y un debilitamiento del sistema inmunológico."
+ },
+ {
+  "id": 9414,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según un estudio publicado por el SENCE , prácticas como la meditación y la atención plena ayudan a las personas a centrar sus pensamientos y reducir el estrés asociado con la pérdida de empleo.",
+  "accion": "reemplazar",
+  "nuevo": "Prácticas como la meditación y la atención plena pueden ayudar a ordenar los pensamientos y reducir el estrés asociado a la pérdida del empleo."
+ },
+ {
+  "id": 9414,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "La combinación de apoyo emocional y herramientas tecnológicas ha permitido a muchos encontrar nuevas oportunidades en un plazo promedio de 3 a 6 meses, según estudios del mercado.",
+  "accion": "reemplazar",
+  "nuevo": "La combinación de apoyo emocional y herramientas tecnológicas ha permitido a muchas personas encontrar nuevas oportunidades en menos tiempo."
+ },
+ {
+  "id": 9414,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según estudios del INE , contar con un programa de outplacement puede acortar significativamente este tiempo.",
+  "accion": "reemplazar",
+  "nuevo": "Contar con un programa de outplacement puede acortar este tiempo."
+ },
+ {
+  "id": 9340,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del DT , y corroborado por las experiencias de nuestros clientes en LabLab , la eficiencia en la colocación se ha incrementado gracias al uso de estas herramientas tecnológicas.",
+  "accion": "reemplazar",
+  "nuevo": "El uso de estas herramientas tecnológicas puede mejorar la eficiencia en la colocación."
+ },
+ {
+  "id": 9340,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "El DT sugiere que los documentos deben estar en formatos comunes como PDF para facilitar su revisión.",
+  "accion": "reemplazar",
+  "nuevo": "Conviene enviar los documentos en formatos comunes, como PDF, para facilitar su revisión."
+ },
+ {
+  "id": 9340,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE, el sector tecnológico ha mostrado un crecimiento sostenido en la última década, lo que incrementa la necesidad de talento especializado.",
+  "accion": "reemplazar",
+  "nuevo": "El sector tecnológico ha crecido de forma sostenida en la última década, lo que aumenta la necesidad de talento especializado."
+ },
+ {
+  "id": 9330,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "De acuerdo con el Servicio Nacional de Capacitación y Empleo (SENCE) , los programas de capacitación en estas áreas están en auge, buscando cerrar la brecha de habilidades existente.",
+  "accion": "reemplazar",
+  "nuevo": "Los programas de capacitación en estas áreas han ganado espacio, con el objetivo de cerrar la brecha de habilidades existente."
+ },
+ {
+  "id": 9330,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos recientes del INE , el año 2026 ha visto un cambio notable en la dinámica del empleo, con la creación y desplazamiento de puestos de trabajo en varios sectores.",
+  "accion": "reemplazar",
+  "nuevo": "En 2026, el empleo ha mostrado cambios en su dinámica, con creación y desplazamiento de puestos de trabajo en varios sectores."
+ },
+ {
+  "id": 9330,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , se espera que los trabajos más rutinarios se automatizarán, mientras que roles que requieren creatividad y habilidades interpersonales seguirán siendo relevantes.",
+  "accion": "reemplazar",
+  "nuevo": "Es probable que los trabajos más rutinarios se automaticen, mientras que los roles que requieren creatividad y habilidades interpersonales seguirán siendo relevantes."
+ },
+ {
+  "id": 9330,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , estos son campos con alta demanda de formación.",
+  "accion": "reemplazar",
+  "nuevo": "Estos son campos con alta demanda de formación."
+ },
+ {
+  "id": 9330,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Estudios del INE sugieren que, aunque algunos roles se verán afectados, surgirán nuevas oportunidades en sectores tecnológicos y de servicios.",
+  "accion": "reemplazar",
+  "nuevo": "Aunque algunos roles se verán afectados, es esperable que surjan nuevas oportunidades en sectores tecnológicos y de servicios."
+ },
+ {
+  "id": 9288,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE , las organizaciones que logran mantener un entorno de trabajo positivo durante y después de una reestructuración son más propensas a recuperarse rápidamente y a mantener su competitividad.",
+  "accion": "reemplazar",
+  "nuevo": "Las organizaciones que logran mantener un entorno de trabajo positivo durante y después de una reestructuración suelen recuperarse más rápido y mantener su competitividad."
+ },
+ {
+  "id": 9284,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , habilidades como la adaptabilidad, el manejo de herramientas digitales y la comunicación efectiva son altamente demandadas en 2026.",
+  "accion": "reemplazar",
+  "nuevo": "Habilidades como la adaptabilidad, el manejo de herramientas digitales y la comunicación efectiva son muy valoradas en 2026."
+ },
+ {
+  "id": 9284,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE , el mercado laboral chileno está en constante cambio, con sectores como tecnología y servicios experimentando un crecimiento significativo.",
+  "accion": "reemplazar",
+  "nuevo": "El mercado laboral chileno está en constante cambio, con sectores como tecnología y servicios en crecimiento."
+ },
+ {
+  "id": 9280,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "La Dirección del Trabajo sugiere que los trabajadores que persiguen sus pasiones tienden a ser más productivos y menos propensos al agotamiento.",
+  "accion": "reemplazar",
+  "nuevo": "Las personas que persiguen sus intereses profesionales suelen ser más productivas y menos propensas al agotamiento."
+ },
+ {
+  "id": 9280,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , los sectores de tecnología, salud y servicios han mostrado un crecimiento notable en Chile en los últimos años.",
+  "accion": "reemplazar",
+  "nuevo": "Los sectores de tecnología, salud y servicios han mostrado un crecimiento notable en Chile en los últimos años."
+ },
+ {
+  "id": 9280,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , la capacitación es una de las estrategias más efectivas para mejorar la empleabilidad en Chile.",
+  "accion": "reemplazar",
+  "nuevo": "La capacitación es una de las estrategias más efectivas para mejorar la empleabilidad."
+ },
+ {
+  "id": 9280,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , la planificación adecuada puede reducir el estrés asociado con el cambio de carrera.",
+  "accion": "reemplazar",
+  "nuevo": "Una planificación adecuada puede reducir el estrés asociado al cambio de carrera."
+ },
+ {
+  "id": 9280,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , las habilidades digitales son cada vez más valoradas en el mercado laboral chileno, por lo que es importante reflejar estas competencias en nuestros documentos profesionales.",
+  "accion": "reemplazar",
+  "nuevo": "Las habilidades digitales son cada vez más valoradas en el mercado laboral chileno, por lo que es importante reflejar estas competencias en nuestros documentos profesionales."
+ },
+ {
+  "id": 9280,
+  "k": "b5",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , estas medidas han sido clave para reducir las tasas de desempleo en grupos de edad madura.",
+  "accion": "borrar",
+  "nuevo": ""
+ },
+ {
+  "id": 9280,
+  "k": "b6",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , la formación continua es clave para mantenerse competitivo.",
+  "accion": "reemplazar",
+  "nuevo": "La formación continua es clave para mantenerse competitivo."
+ },
+ {
+  "id": 9277,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , las empresas que utilizan estos datos para ajustar sus estrategias de gestión de talento suelen ver una reducción en la tasa de rotación y un aumento en la satisfacción laboral.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que utilizan estos datos para ajustar sus estrategias de gestión de talento suelen ver una reducción en la rotación y un aumento en la satisfacción laboral."
+ },
+ {
+  "id": 9276,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , las infracciones laborales pueden resultar en multas significativas que impactan negativamente en las finanzas de una empresa.",
+  "accion": "reemplazar",
+  "nuevo": "La Dirección del Trabajo puede cursar multas cuando detecta infracciones a la legislación laboral, lo que impacta negativamente en las finanzas de una empresa.",
+  "fuente": "https://dt.gob.cl/portal/1626/w3-propertyvalue-22061.html (DT fiscaliza y cursa multas administrativas por infracciones laborales según el Tipificador de Infracciones; reconsideración art. 511-512 CT, https://www.chileatiende.gob.cl/fichas/61950)"
+ },
+ {
+  "id": 9276,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Esto no solo mejora la moral del equipo, sino que también puede aumentar la productividad y reducir el ausentismo, según estudios del SENCE .",
+  "accion": "reemplazar",
+  "nuevo": "Esto no solo mejora la moral del equipo, sino que también puede aumentar la productividad y reducir el ausentismo."
+ },
+ {
+  "id": 9276,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del mercado, los participantes en programas de outplacement encuentran empleo en un promedio de 4 a 6 meses, comparado con los 8 a 12 meses que suelen tardar quienes no cuentan con este apoyo.",
+  "accion": "reemplazar",
+  "nuevo": "Quienes participan en programas de outplacement suelen encontrar empleo en menos tiempo que quienes no cuentan con este apoyo."
+ },
+ {
+  "id": 9273,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , la falta de claridad y concisión puede llevar a malentendidos.",
+  "accion": "reemplazar",
+  "nuevo": "La falta de claridad y concisión puede llevar a malentendidos."
+ },
+ {
+  "id": 9272,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Con un promedio de recolocación de 3 a 5 meses, según estudios de sobre LabLab , la preparación previa es crucial para asegurar que tu negociación sea exitosa y te permita alcanzar un salario acorde a tus expectativas y al mercado.",
+  "accion": "reemplazar",
+  "nuevo": "La preparación previa es crucial para asegurar que tu negociación sea exitosa y te permita alcanzar un salario acorde a tus expectativas y al mercado."
+ },
+ {
+  "id": 9272,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según SENCE , la capacitación y el coaching aumentan significativamente las probabilidades de éxito en la negociación salarial.",
+  "accion": "reemplazar",
+  "nuevo": "La capacitación y el coaching pueden aumentar las probabilidades de éxito en la negociación salarial."
+ },
+ {
+  "id": 9272,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del Instituto Nacional de Estadísticas (INE) , los salarios pueden variar considerablemente dependiendo del sector y la ubicación.",
+  "accion": "reemplazar",
+  "nuevo": "Los salarios pueden variar considerablemente dependiendo del sector y la ubicación."
+ },
+ {
+  "id": 9265,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según el DT , las políticas de retiro activo no solo mejoran la moral de los empleados, sino que también pueden reducir los costos asociados con la rotación de personal y la contratación de nuevos empleados.",
+  "accion": "reemplazar",
+  "nuevo": "Las políticas de retiro activo no solo pueden mejorar la moral de los empleados, sino también reducir los costos asociados con la rotación de personal y la contratación de nuevos empleados."
+ },
+ {
+  "id": 9265,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , las oportunidades de capacitación para adultos mayores han demostrado mejorar la calidad de vida y satisfacción personal.",
+  "accion": "reemplazar",
+  "nuevo": "Las oportunidades de capacitación para adultos mayores pueden mejorar su calidad de vida y satisfacción personal."
+ },
+ {
+  "id": 9265,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , la capacitación continua es clave para mantener la empleabilidad, incluso en etapas avanzadas de la carrera profesional.",
+  "accion": "reemplazar",
+  "nuevo": "La capacitación continua es clave para mantener la empleabilidad, incluso en etapas avanzadas de la carrera profesional."
+ },
+ {
+  "id": 9265,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según estudios del INE , las personas que transitan de manera gradual hacia la jubilación reportan niveles más altos de satisfacción y bienestar.",
+  "accion": "reemplazar",
+  "nuevo": "Las personas que transitan de manera gradual hacia la jubilación suelen vivir el cambio con más satisfacción y bienestar."
+ },
+ {
+  "id": 9265,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , las empresas deben garantizar que todos los procedimientos de retiro cumplan con el Código del Trabajo, asegurando los derechos de los empleados.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas deben asegurarse de que todos los procedimientos de retiro cumplan con el Código del Trabajo y respeten los derechos de los trabajadores."
+ },
+ {
+  "id": 9265,
+  "k": "b5",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , la personalización de estos programas es clave para asegurar una transición exitosa y satisfactoria para los empleados.",
+  "accion": "reemplazar",
+  "nuevo": "La personalización de estos programas es clave para lograr una transición exitosa y satisfactoria para los empleados."
+ },
+ {
+  "id": 9265,
+  "k": "b6",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , las iniciativas de retiro activo aumentan la calidad de vida de los jubilados, lo que se refleja en un feedback positivo y en la recomendación de nuestros servicios para personas .",
+  "accion": "reemplazar",
+  "nuevo": "Las iniciativas de retiro activo pueden mejorar la calidad de vida de los jubilados, lo que se refleja en un feedback positivo y en la recomendación de nuestros servicios para personas."
+ },
+ {
+  "id": 9265,
+  "k": "b7",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del DT , una mayor contribución prolongada puede mejorar significativamente los beneficios de jubilación.",
+  "accion": "reemplazar",
+  "nuevo": "Cotizar por más tiempo puede mejorar los beneficios de jubilación."
+ },
+ {
+  "id": 9262,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , mantenerse activo y comprometido durante la jubilación puede mejorar significativamente la calidad de vida y el bienestar emocional de las personas.",
+  "accion": "reemplazar",
+  "nuevo": "Mantenerse activo y comprometido durante la jubilación puede mejorar la calidad de vida y el bienestar emocional de las personas."
+ },
+ {
+  "id": 9262,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según estudios del INE , las personas que se mantienen activas tienen menores riesgos de enfermedades crónicas y disfrutan de una mejor calidad de vida.",
+  "accion": "reemplazar",
+  "nuevo": "Mantenerse activo suele asociarse a una mejor salud y calidad de vida."
+ },
+ {
+  "id": 9254,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "El sector de servicios financieros presenta un promedio intermedio de 4 meses, según reportes de empresas del rubro.",
+  "accion": "reemplazar",
+  "nuevo": "El sector de servicios financieros suele presentar tiempos de recolocación intermedios."
+ },
+ {
+  "id": 9254,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según el DT , los sectores con mayor demanda laboral en 2026 son tecnología y servicios, con tiempos de recolocación más cortos que el promedio nacional.",
+  "accion": "reemplazar",
+  "nuevo": "Sectores como tecnología y servicios suelen mostrar una demanda laboral más activa y tiempos de recolocación más cortos."
+ },
+ {
+  "id": 9254,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , las regiones con mayor crecimiento económico, como Antofagasta y Valparaíso, ofrecen más oportunidades laborales, pero requieren una movilidad que no todos los candidatos están dispuestos a considerar.",
+  "accion": "reemplazar",
+  "nuevo": "Las regiones con mayor actividad económica, como Antofagasta y Valparaíso, pueden ofrecer más oportunidades laborales, pero requieren una movilidad que no todos los candidatos están dispuestos a considerar."
+ },
+ {
+  "id": 9254,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , un currículum efectivo debe estar adaptado a cada postulación, resaltando habilidades y experiencias que se alineen con el perfil buscado por la empresa.",
+  "accion": "reemplazar",
+  "nuevo": "Un currículum efectivo debe estar adaptado a cada postulación, resaltando habilidades y experiencias que se alineen con el perfil buscado por la empresa."
+ },
+ {
+  "id": 9254,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según los datos del INE , la tasa de empleo en Chile ha mostrado signos de recuperación, pero la competencia sigue siendo alta, lo que subraya la necesidad de estar bien preparado.",
+  "accion": "reemplazar",
+  "nuevo": "La competencia por los puestos sigue siendo alta, lo que subraya la necesidad de estar bien preparado."
+ },
+ {
+  "id": 9254,
+  "k": "b5",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE , sectores como tecnología y salud tienen tiempos de recolocación más cortos.",
+  "accion": "reemplazar",
+  "nuevo": "Sectores como tecnología y salud suelen tener tiempos de recolocación más cortos."
+ },
+ {
+  "id": 9254,
+  "k": "b6",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , hay un énfasis creciente en la formación en tecnologías emergentes y gestión de datos.",
+  "accion": "reemplazar",
+  "nuevo": "Hay un énfasis creciente en la formación en tecnologías emergentes y gestión de datos."
+ },
+ {
+  "id": 9250,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos de la Dirección del Trabajo , las empresas que implementan programas de outplacement experimentan una reducción en los conflictos laborales y mantienen una imagen corporativa positiva, lo cual es fundamental en un entorno competitivo.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que implementan programas de outplacement suelen enfrentar menos conflictos laborales y cuidar su imagen corporativa, algo fundamental en un entorno competitivo."
+ },
+ {
+  "id": 9250,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , la personalización en el asesoramiento mejora significativamente las tasas de recolocación laboral.",
+  "accion": "reemplazar",
+  "nuevo": "La personalización en el asesoramiento puede mejorar las posibilidades de recolocación laboral."
+ },
+ {
+  "id": 9250,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , la actualización de habilidades es crucial para mejorar la empleabilidad en el mercado laboral actual.",
+  "accion": "reemplazar",
+  "nuevo": "La actualización de habilidades es crucial para mejorar la empleabilidad en el mercado laboral actual."
+ },
+ {
+  "id": 9250,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , el networking es una de las estrategias más efectivas para acceder al mercado laboral oculto en Chile.",
+  "accion": "reemplazar",
+  "nuevo": "El networking es una de las estrategias más efectivas para acceder al mercado laboral oculto en Chile."
+ },
+ {
+  "id": 9250,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del DT y el INE , el mercado laboral chileno ha visto un aumento en la demanda de programas de outplacement, reflejando la importancia de estos servicios en tiempos de cambio organizacional.",
+  "accion": "reemplazar",
+  "nuevo": "Cada vez más empresas en Chile recurren a programas de outplacement, lo que refleja la importancia de estos servicios en tiempos de cambio organizacional."
+ },
+ {
+  "id": 9250,
+  "k": "b5",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la Dirección del Trabajo , el apoyo emocional durante el proceso de outplacement es crucial para mantener la motivación y la confianza de los trabajadores, facilitando así su reinserción laboral.",
+  "accion": "reemplazar",
+  "nuevo": "El apoyo emocional durante el proceso de outplacement es crucial para mantener la motivación y la confianza de los trabajadores, facilitando así su reinserción laboral."
+ },
+ {
+  "id": 9250,
+  "k": "b6",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , esta práctica es cada vez más común en sectores con altas tasas de rotación.",
+  "accion": "reemplazar",
+  "nuevo": "Esta práctica es cada vez más común en sectores con alta rotación."
+ },
+ {
+  "id": 9234,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Esto es crucial dado que, según la Dirección del Trabajo , los altos cargos suelen enfrentar una mayor competencia y procesos de selección más rigurosos.",
+  "accion": "reemplazar",
+  "nuevo": "Esto es crucial, porque los altos cargos suelen enfrentar una mayor competencia y procesos de selección más rigurosos."
+ },
+ {
+  "id": 9234,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE , la tasa de empleo en Chile ha mostrado variaciones significativas, lo que hace que la planificación estratégica en recursos humanos sea esencial para mantener la competitividad.",
+  "accion": "reemplazar",
+  "nuevo": "El mercado laboral chileno ha mostrado variaciones importantes, lo que hace que la planificación estratégica en recursos humanos sea esencial para mantener la competitividad."
+ },
+ {
+  "id": 9234,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , la actualización de competencias profesionales es crucial para adaptarse a las demandas del mercado laboral actual.",
+  "accion": "reemplazar",
+  "nuevo": "La actualización de competencias profesionales es crucial para adaptarse a las demandas del mercado laboral actual."
+ },
+ {
+  "id": 9234,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del DT , el uso de tecnología en los procesos de reclutamiento y selección ha aumentado significativamente, mejorando la eficiencia y efectividad.",
+  "accion": "reemplazar",
+  "nuevo": "El uso de tecnología en los procesos de reclutamiento y selección ha aumentado, buscando mejorar su eficiencia y efectividad."
+ },
+ {
+  "id": 9227,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la Dirección del Trabajo , cualquier incumplimiento de estos derechos podría resultar en sanciones para la empresa.",
+  "accion": "reemplazar",
+  "nuevo": "El incumplimiento de estos derechos puede derivar en multas de la Dirección del Trabajo.",
+  "fuente": "https://dt.gob.cl/portal/1626/w3-propertyvalue-22061.html (DT fiscaliza y cursa multas administrativas por infracciones laborales según el Tipificador de Infracciones; reconsideración art. 511-512 CT, https://www.chileatiende.gob.cl/fichas/61950)"
+ },
+ {
+  "id": 9227,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , una evaluación detallada puede ayudar a reducir conflictos y mejorar la aceptación del proceso.",
+  "accion": "reemplazar",
+  "nuevo": "Una evaluación detallada puede ayudar a reducir conflictos y mejorar la aceptación del proceso."
+ },
+ {
+  "id": 9227,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , una comunicación clara y respetuosa puede reducir el riesgo de conflictos laborales posteriores.",
+  "accion": "reemplazar",
+  "nuevo": "Una comunicación clara y respetuosa puede reducir el riesgo de conflictos laborales posteriores."
+ },
+ {
+  "id": 9227,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la Dirección del Trabajo , las desvinculaciones masivas deben cumplir con requisitos específicos de notificación y negociación para minimizar los impactos negativos.",
+  "accion": "reemplazar",
+  "nuevo": "Toda desvinculación debe cumplir los requisitos de aviso del Código del Trabajo, incluido el envío de copia de la carta de despido a la Inspección del Trabajo, y en una desvinculación masiva conviene planificar con cuidado para minimizar los impactos negativos.",
+  "fuente": "https://www.dt.gob.cl/legislacion/1611/w3-article-111154.html y https://www.suseso.gob.cl/613/w3-propertyvalue-69841.html (art. 162 CT: copia del aviso de despido a la Inspección del Trabajo dentro del mismo plazo; art. 161: aviso con 30 días de anticipación o indemnización sustitutiva)"
+ },
+ {
+  "id": 9227,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE, la recolocación efectiva de empleados puede ser crucial para mantener una tasa de desempleo baja y una economía saludable.",
+  "accion": "reemplazar",
+  "nuevo": "La recolocación efectiva de los trabajadores desvinculados contribuye a un mercado laboral más sano."
+ },
+ {
+  "id": 9227,
+  "k": "b5",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , estos recursos pueden mejorar significativamente las tasas de recolocación.",
+  "accion": "reemplazar",
+  "nuevo": "Estos recursos pueden mejorar las posibilidades de recolocación."
+ },
+ {
+  "id": 9227,
+  "k": "b6",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según estudios recientes del DT , un buen manejo comunicacional es clave para mitigar el impacto en la moral.",
+  "accion": "reemplazar",
+  "nuevo": "Un buen manejo comunicacional es clave para mitigar el impacto en la moral."
+ },
+ {
+  "id": 9224,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , las empresas que optan por programas personalizados reportan mayores tasas de éxito en la recolocación, lo que se traduce en una mejor imagen corporativa y menor rotación futura.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que optan por programas personalizados suelen obtener mejores resultados de recolocación, lo que se traduce en una mejor imagen corporativa y menor rotación futura."
+ },
+ {
+  "id": 9224,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "La Dirección del Trabajo reporta un aumento en la adopción de plataformas digitales y herramientas basadas en inteligencia artificial (IA) dentro del mercado laboral.",
+  "accion": "reemplazar",
+  "nuevo": "El mercado laboral ha visto un aumento en la adopción de plataformas digitales y herramientas basadas en inteligencia artificial (IA)."
+ },
+ {
+  "id": 9224,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos de la INE , las tasas de recolocación en Chile para 2026 han aumentado, con un promedio de seis meses para encontrar una nueva posición.",
+  "accion": "reemplazar",
+  "nuevo": "Encontrar una nueva posición en Chile suele tomar varios meses."
+ },
+ {
+  "id": 9224,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Además, según la Dirección del Trabajo , implementar estos programas puede mejorar la reputación de la empresa y facilitar futuros procesos de contratación.",
+  "accion": "reemplazar",
+  "nuevo": "Además, implementar estos programas puede mejorar la reputación de la empresa y facilitar futuros procesos de contratación."
+ },
+ {
+  "id": 9224,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , la adopción de outplacement en estos sectores busca minimizar el impacto social de las desvinculaciones y facilitar la transición de los trabajadores hacia nuevos roles en el mercado laboral.",
+  "accion": "reemplazar",
+  "nuevo": "La adopción de outplacement en estos sectores busca minimizar el impacto social de las desvinculaciones y facilitar la transición de los trabajadores hacia nuevos roles en el mercado laboral."
+ },
+ {
+  "id": 9222,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , los empleadores que invierten en el bienestar de sus empleados, incluso al momento de la desvinculación, experimentan una mayor lealtad y compromiso de sus equipos restantes.",
+  "accion": "reemplazar",
+  "nuevo": "Los empleadores que invierten en el bienestar de sus empleados, incluso al momento de la desvinculación, suelen lograr mayor lealtad y compromiso de sus equipos restantes."
+ },
+ {
+  "id": 9222,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , la capacitación continua es clave para mejorar la empleabilidad y adaptarse a los cambios del mercado.",
+  "accion": "reemplazar",
+  "nuevo": "La capacitación continua es clave para mejorar la empleabilidad y adaptarse a los cambios del mercado."
+ },
+ {
+  "id": 9222,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del INE , la tasa de empleo en Chile ha mostrado fluctuaciones en los últimos años, lo que hace indispensable un enfoque proactivo y tecnológicamente avanzado en el proceso de recolocación.",
+  "accion": "reemplazar",
+  "nuevo": "El empleo en Chile ha mostrado fluctuaciones en los últimos años, lo que hace indispensable un enfoque proactivo y tecnológicamente avanzado en el proceso de recolocación."
+ },
+ {
+  "id": 9211,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , estas industrias enfrentan cambios constantes y suelen implementar programas de transición laboral para apoyar a sus empleados.",
+  "accion": "reemplazar",
+  "nuevo": "Estas industrias enfrentan cambios constantes y suelen implementar programas de transición laboral para apoyar a sus empleados."
+ },
+ {
+  "id": 9210,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , es crucial mantener una documentación detallada que respalde las razones de la desvinculación, lo que puede incluir evaluaciones de desempeño, advertencias previas y cualquier otra comunicación relevante.",
+  "accion": "reemplazar",
+  "nuevo": "Es clave mantener una documentación detallada que respalde las razones de la desvinculación, lo que puede incluir evaluaciones de desempeño, advertencias previas y cualquier otra comunicación relevante."
+ },
+ {
+  "id": 9210,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , ofrecer orientación sobre opciones de capacitación puede ayudar al empleado a reintegrarse al mercado laboral más rápidamente.",
+  "accion": "reemplazar",
+  "nuevo": "Ofrecer orientación sobre opciones de capacitación puede ayudar al empleado a reintegrarse al mercado laboral más rápidamente."
+ },
+ {
+  "id": 9210,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , el uso de plataformas digitales puede mejorar la eficiencia en la comunicación con los empleados afectados, proporcionando un acceso claro a la documentación necesaria.",
+  "accion": "reemplazar",
+  "nuevo": "El uso de plataformas digitales puede mejorar la eficiencia en la comunicación con los empleados afectados, proporcionando un acceso claro a la documentación necesaria."
+ },
+ {
+  "id": 9210,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del SENCE , las empresas que invierten en servicios para empresas de outplacement observan una mejora sustancial en la transición de sus empleados.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que invierten en servicios de outplacement suelen observar una mejor transición de sus empleados."
+ },
+ {
+  "id": 9210,
+  "k": "b4",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , una gestión adecuada puede reducir conflictos laborales y mejorar el clima organizacional, beneficiando a todas las partes involucradas.",
+  "accion": "reemplazar",
+  "nuevo": "Una gestión adecuada puede reducir conflictos laborales y mejorar el clima organizacional, beneficiando a todas las partes involucradas."
+ },
+ {
+  "id": 9210,
+  "k": "b5",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del SENCE , los programas de outplacement pueden aumentar significativamente las tasas de recolocación, ayudando a los profesionales a reinsertarse en el mercado laboral en menos tiempo.",
+  "accion": "reemplazar",
+  "nuevo": "Los programas de outplacement pueden ayudar a los profesionales a reinsertarse en el mercado laboral en menos tiempo."
+ },
+ {
+  "id": 9210,
+  "k": "b6",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el INE , la tasa de recolocación efectiva para empleados que utilizan servicios de outplacement es significativamente más alta que para aquellos que no lo hacen.",
+  "accion": "borrar",
+  "nuevo": ""
+ },
+ {
+  "id": 9208,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , las empresas valoran competencias específicas que se alineen con sus necesidades organizacionales actuales.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas valoran competencias específicas que se alineen con sus necesidades organizacionales actuales."
+ },
+ {
+  "id": 9208,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el DT , el mercado laboral chileno ha experimentado una notable evolución en las expectativas de los empleadores.",
+  "accion": "reemplazar",
+  "nuevo": "Las expectativas de los empleadores en el mercado laboral chileno han evolucionado notablemente."
+ },
+ {
+  "id": 9201,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según datos del INE , el reconocimiento no monetario puede ser un factor determinante para la retención de talento, especialmente en sectores con alta rotación.",
+  "accion": "reemplazar",
+  "nuevo": "El reconocimiento no monetario puede ser un factor determinante para la retención de talento, especialmente en sectores con alta rotación."
+ },
+ {
+  "id": 9201,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según datos del Dirección del Trabajo , las empresas que adoptan prácticas laborales flexibles reportan un aumento en la productividad y en la retención del talento.",
+  "accion": "reemplazar",
+  "nuevo": "Las empresas que adoptan prácticas laborales flexibles suelen ver mejoras en la productividad y en la retención del talento."
+ },
+ {
+  "id": 9198,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "En Chile, el promedio de recolocación para quienes participan en programas de outplacement es de seis meses, según datos del INE .",
+  "accion": "reemplazar",
+  "nuevo": "En Chile, la recolocación con apoyo de outplacement suele tomar algunos meses."
+ },
+ {
+  "id": 9180,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Esto es especialmente relevante en un mercado dinámico como el chileno, donde según el INE , las tasas de empleo fluctúan con cambios económicos y sectoriales.",
+  "accion": "reemplazar",
+  "nuevo": "Esto es especialmente relevante en un mercado dinámico como el chileno, donde el empleo fluctúa con los cambios económicos y sectoriales."
+ },
+ {
+  "id": 9180,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según el SENCE , la capacitación constante es clave para mejorar la empleabilidad en un mercado laboral en constante evolución.",
+  "accion": "reemplazar",
+  "nuevo": "La capacitación constante es clave para mejorar la empleabilidad en un mercado laboral en constante evolución."
+ },
+ {
+  "id": 9171,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Esto ha resultado en una eficiencia operativa superior y una notable reducción del estrés laboral, según encuestas internas.",
+  "accion": "reemplazar",
+  "nuevo": "Esto ha contribuido a una mayor eficiencia operativa y a una reducción del estrés laboral."
+ },
+ {
+  "id": 9134,
+  "k": "b0",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según un informe de la Dirección del Trabajo , se espera que la automatización y el uso de tecnología avanzada incremente la eficiencia laboral, lo que podría generar una reducción en algunos tipos de empleo pero también crear nuevas oportunidades en áreas emergentes.",
+  "accion": "reemplazar",
+  "nuevo": "Se espera que la automatización y el uso de tecnología avanzada aumenten la eficiencia laboral, lo que podría reducir algunos tipos de empleo pero también crear nuevas oportunidades en áreas emergentes."
+ },
+ {
+  "id": 9134,
+  "k": "b1",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según la Dirección del Trabajo , estas prácticas son cada vez más valoradas por las organizaciones en Chile, ya que promueven una cultura laboral positiva.",
+  "accion": "reemplazar",
+  "nuevo": "Estas prácticas son cada vez más valoradas por las organizaciones en Chile, ya que promueven una cultura laboral positiva."
+ },
+ {
+  "id": 9134,
+  "k": "b2",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Según estudios del mercado laboral chileno, los proveedores que combinan tecnología avanzada con consultoría personalizada tienden a reportar tiempos de recolocación más rápidos.",
+  "accion": "reemplazar",
+  "nuevo": "Los proveedores que combinan tecnología avanzada con consultoría personalizada tienden a lograr tiempos de recolocación más rápidos."
+ },
+ {
+  "id": 9134,
+  "k": "b3",
+  "tipo": "atribucion-sin-numero",
+  "txt": "Importante: Según la Dirección del Trabajo , el uso de múltiples recursos y herramientas incrementa significativamente las posibilidades de recolocación exitosa.",
+  "accion": "reemplazar",
+  "nuevo": "El uso de múltiples recursos y herramientas puede aumentar las posibilidades de recolocación exitosa."
+ },
+ {
+  "id": 9592,
+  "accion": "jsonld",
+  "buscar": "Según la Dirección del Trabajo, el buen trato y reconocimiento impactan positivamente en la productividad y satisfacción laboral.",
+  "nuevo": "El buen trato y el reconocimiento suelen tener un efecto positivo en la productividad y la satisfacción laboral."
+ },
+ {
+  "id": 9588,
+  "accion": "jsonld",
+  "buscar": "Según el INE, estos sectores muestran un crecimiento constante, impulsando la necesidad de profesionales calificados.",
+  "nuevo": "Estos sectores mantienen una demanda constante de profesionales calificados."
+ },
+ {
+  "id": 9561,
+  "accion": "jsonld",
+  "buscar": "Estos errores incluyen no cumplir con las normativas del Código del Trabajo, fallar en la entrega de indemnizaciones correspondientes e ignorar los derechos de los empleados según la Dirección del Trabajo.",
+  "nuevo": "Estos errores incluyen no cumplir con las normas del Código del Trabajo, fallar en el pago de las indemnizaciones correspondientes e ignorar los derechos de los trabajadores."
+ },
+ {
+  "id": 9543,
+  "accion": "jsonld",
+  "buscar": "Según el DT, el promedio de duración de búsqueda de empleo en Chile es de 6 meses.",
+  "nuevo": "En Chile, la búsqueda de empleo puede tomar varios meses."
+ },
+ {
+  "id": 9532,
+  "accion": "jsonld",
+  "buscar": "Según el DT, comunicar cambios importantes al final de la semana puede aumentar el estrés y la incertidumbre.",
+  "nuevo": "Comunicar cambios importantes al final de la semana puede aumentar el estrés y la incertidumbre."
+ },
+ {
+  "id": 9532,
+  "accion": "jsonld",
+  "buscar": "Según el INE, la participación activa de los empleados en estas sesiones mejora la comprensión y reduce la ansiedad.",
+  "nuevo": "La participación activa de los empleados en estas sesiones suele mejorar la comprensión y reducir la ansiedad."
+ },
+ {
+  "id": 9528,
+  "accion": "jsonld",
+  "buscar": "Según el DT, las empresas que implementan estas estrategias reportan una disminución en la rotación de personal.",
+  "nuevo": "Las empresas que implementan estas estrategias suelen reducir la rotación de personal."
+ },
+ {
+  "id": 9528,
+  "accion": "jsonld",
+  "buscar": "Según el INE, las empresas que monitorizan estos indicadores suelen experimentar mejoras en el clima organizacional y en el rendimiento general.",
+  "nuevo": "Las empresas que monitorean estos indicadores suelen mejorar su clima organizacional y su rendimiento general."
+ },
+ {
+  "id": 9496,
+  "accion": "jsonld",
+  "buscar": "Según la Dirección del Trabajo, estos documentos deben ser entregados al trabajador dentro de los plazos legales para evitar sanciones.",
+  "nuevo": "Estos documentos deben entregarse al trabajador dentro de los plazos legales para evitar sanciones."
+ },
+ {
+  "id": 9496,
+  "accion": "jsonld",
+  "buscar": "Según el SENCE, estas entrevistas pueden ayudar a reducir la rotación laboral al abordar problemas sistémicos.",
+  "nuevo": "Estas entrevistas pueden ayudar a reducir la rotación laboral al abordar problemas de fondo."
+ },
+ {
+  "id": 9485,
+  "accion": "jsonld",
+  "buscar": "Según datos del INE, estas áreas valoran la experiencia y el conocimiento que aportan los trabajadores más experimentados.",
+  "nuevo": "Estas áreas suelen valorar la experiencia y el conocimiento que aportan los trabajadores con más trayectoria."
+ },
+ {
+  "id": 9455,
+  "accion": "jsonld",
+  "buscar": "Según el DT, el periodo promedio es de aproximadamente 6 meses.",
+  "nuevo": "El periodo suele extenderse por varios meses."
+ },
+ {
+  "id": 9455,
+  "accion": "jsonld",
+  "buscar": "Según el INE, estas industrias han mostrado un crecimiento sostenido en la contratación de ejecutivos interinos.",
+  "nuevo": "Estas industrias recurren cada vez más a ejecutivos interinos."
+ },
+ {
+  "id": 9450,
+  "accion": "jsonld",
+  "buscar": "Se paga un mes de sueldo por cada año trabajado, con un máximo de 11 años, según lo establecido por la Dirección del Trabajo.",
+  "nuevo": "Se paga un mes de sueldo por cada año trabajado, con un máximo de 11 años, según el artículo 163 del Código del Trabajo.",
+  "fuente": "https://dt.gob.cl/portal/1628/w3-article-60600.html (art. 163 Código del Trabajo)"
+ },
+ {
+  "id": 9443,
+  "accion": "jsonld",
+  "buscar": "Según el SENCE, estas industrias también ofrecen oportunidades significativas de capacitación y desarrollo profesional.",
+  "nuevo": "Estas industrias también ofrecen oportunidades de capacitación y desarrollo profesional."
+ },
+ {
+  "id": 9443,
+  "accion": "jsonld",
+  "buscar": "Según la Dirección del Trabajo, la asesoría legal adecuada puede prevenir problemas legales futuros y facilitar un inicio más seguro y organizado.",
+  "nuevo": "Una asesoría legal adecuada puede prevenir problemas legales futuros y facilitar un inicio más seguro y ordenado."
+ },
+ {
+  "id": 9436,
+  "accion": "jsonld",
+  "buscar": "Según el SENCE, la formación continua es clave para mejorar la empleabilidad.",
+  "nuevo": "La formación continua es clave para mejorar la empleabilidad."
+ },
+ {
+  "id": 9421,
+  "accion": "jsonld",
+  "buscar": "Según la Dirección del Trabajo, un despido incorrecto puede también afectar la reputación de la empresa en el mercado laboral.",
+  "nuevo": "Un despido mal hecho también puede afectar la reputación de la empresa en el mercado laboral."
+ },
+ {
+  "id": 9414,
+  "accion": "jsonld",
+  "buscar": "Según estudios del INE, contar con un programa de outplacement puede acortar significativamente este tiempo.",
+  "nuevo": "Contar con un programa de outplacement puede acortar este tiempo."
+ },
+ {
+  "id": 9330,
+  "accion": "jsonld",
+  "buscar": "Según la Dirección del Trabajo, se espera que los trabajos más rutinarios se automatizarán, mientras que roles que requieren creatividad y habilidades interpersonales seguirán siendo relevantes.",
+  "nuevo": "Es probable que los trabajos más rutinarios se automaticen, mientras que los roles que requieren creatividad y habilidades interpersonales seguirán siendo relevantes."
+ },
+ {
+  "id": 9330,
+  "accion": "jsonld",
+  "buscar": "Según el SENCE, estos son campos con alta demanda de formación.",
+  "nuevo": "Estos son campos con alta demanda de formación."
+ },
+ {
+  "id": 9284,
+  "accion": "jsonld",
+  "buscar": "Según la Dirección del Trabajo, los reclutadores dedican en promedio 7 segundos a un perfil, por lo que la relevancia es clave.",
+  "nuevo": "Los reclutadores revisan cada perfil en muy poco tiempo, por lo que la relevancia es clave."
+ },
+ {
+  "id": 9280,
+  "accion": "jsonld",
+  "buscar": "Según datos del SENCE, en Chile, el proceso puede durar entre 6 a 12 meses.",
+  "nuevo": "En Chile, el proceso puede durar varios meses."
+ },
+ {
+  "id": 9280,
+  "accion": "jsonld",
+  "buscar": "Según el DT, la formación continua es clave para mantenerse competitivo.",
+  "nuevo": "La formación continua es clave para mantenerse competitivo."
+ },
+ {
+  "id": 9265,
+  "accion": "jsonld",
+  "buscar": "Según datos del DT, una mayor contribución prolongada puede mejorar significativamente los beneficios de jubilación.",
+  "nuevo": "Cotizar por más tiempo puede mejorar la pensión al momento de jubilar."
+ },
+ {
+  "id": 9262,
+  "accion": "jsonld",
+  "buscar": "Según estudios del INE, las personas que se mantienen activas tienen menores riesgos de enfermedades crónicas y disfrutan de una mejor calidad de vida.",
+  "nuevo": "Mantenerse activo suele asociarse a una mejor salud y calidad de vida."
+ },
+ {
+  "id": 9254,
+  "accion": "jsonld",
+  "buscar": "Según datos del INE, sectores como tecnología y salud tienen tiempos de recolocación más cortos.",
+  "nuevo": "En algunos sectores, como tecnología y salud, la recolocación puede ser más rápida."
+ },
+ {
+  "id": 9254,
+  "accion": "jsonld",
+  "buscar": "Según el SENCE, hay un énfasis creciente en la formación en tecnologías emergentes y gestión de datos.",
+  "nuevo": "Hay un énfasis creciente en la formación en tecnologías emergentes y gestión de datos."
+ },
+ {
+  "id": 9250,
+  "accion": "jsonld",
+  "buscar": "Según el DT, esta práctica es cada vez más común en sectores con altas tasas de rotación.",
+  "nuevo": "Esta práctica es cada vez más común en sectores con alta rotación."
+ },
+ {
+  "id": 9227,
+  "accion": "jsonld",
+  "buscar": "Según el SENCE, estos recursos pueden mejorar significativamente las tasas de recolocación.",
+  "nuevo": "Estos recursos pueden mejorar las posibilidades de recolocación."
+ },
+ {
+  "id": 9227,
+  "accion": "jsonld",
+  "buscar": "Según estudios recientes del DT, un buen manejo comunicacional es clave para mitigar el impacto en la moral.",
+  "nuevo": "Un buen manejo comunicacional es clave para mitigar el impacto en la moral."
+ },
+ {
+  "id": 9224,
+  "accion": "jsonld",
+  "buscar": "Según datos de la INE, las tasas de recolocación en Chile para 2026 han aumentado, con un promedio de seis meses para encontrar una nueva posición.",
+  "nuevo": "En Chile, encontrar una nueva posición suele tomar varios meses."
+ },
+ {
+  "id": 9224,
+  "accion": "jsonld",
+  "buscar": "Además, según la Dirección del Trabajo, implementar estos programas puede mejorar la reputación de la empresa y facilitar futuros procesos de contratación.",
+  "nuevo": "Además, implementar estos programas puede mejorar la reputación de la empresa y facilitar futuros procesos de contratación."
+ },
+ {
+  "id": 9224,
+  "accion": "jsonld",
+  "buscar": "Según el SENCE, la adopción de outplacement en estos sectores busca minimizar el impacto social de las desvinculaciones y facilitar la transición de los trabajadores hacia nuevos roles en el mercado laboral.",
+  "nuevo": "La adopción de outplacement en estos sectores busca minimizar el impacto social de las desvinculaciones y facilitar la transición de los trabajadores hacia nuevos roles."
+ },
+ {
+  "id": 9211,
+  "accion": "jsonld",
+  "buscar": "Según el DT, estas industrias enfrentan cambios constantes y suelen implementar programas de transición laboral para apoyar a sus empleados.",
+  "nuevo": "Estas industrias enfrentan cambios constantes y suelen implementar programas de transición laboral para apoyar a sus empleados."
+ },
+ {
+  "id": 9210,
+  "accion": "jsonld",
+  "buscar": "Según datos del SENCE, los programas de outplacement pueden aumentar significativamente las tasas de recolocación, ayudando a los profesionales a reinsertarse en el mercado laboral en menos tiempo.",
+  "nuevo": "Los programas de outplacement pueden aumentar las posibilidades de recolocación y ayudar a los profesionales a reinsertarse en menos tiempo."
+ },
+ {
+  "id": 9210,
+  "accion": "jsonld",
+  "buscar": "Según el INE, la tasa de recolocación efectiva para empleados que utilizan servicios de outplacement es significativamente más alta que para aquellos que no lo hacen.",
+  "nuevo": "Quienes usan servicios de outplacement suelen recolocarse con más facilidad que quienes no los usan."
+ },
+ {
+  "id": 9134,
+  "accion": "jsonld",
+  "buscar": "En Chile, la media de tiempo para encontrar un nuevo empleo con outplacement es de aproximadamente 4 a 6 meses, según datos del SENCE.",
+  "nuevo": "En Chile, encontrar un nuevo empleo con apoyo de outplacement suele tomar algunos meses."
+ },
+ {
+  "id": 9254,
+  "accion": "texto",
+  "todas": true,
+  "buscar": "El tiempo promedio para encontrar un nuevo trabajo en Chile en 2026 es de aproximadamente 4.5 meses.",
+  "nuevo": "Encontrar un nuevo trabajo en Chile suele tomar varios meses."
+ },
+ {
+  "id": 9491,
+  "accion": "texto",
+  "buscar": "Es fundamental que presentes tu solicitud dentro de los 30 días hábiles siguientes a la terminación de tu contrato laboral.",
+  "nuevo": "Conviene que presentes tu solicitud apenas termine tu contrato laboral.",
+  "fuente": "https://www.chileatiende.gob.cl/fichas/62932-seguro-de-cesantia (mientras sigas cesante no hay plazo; el primer pago depende de la fecha de solicitud)"
+ }
+]
