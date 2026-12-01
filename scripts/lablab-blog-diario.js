@@ -232,6 +232,15 @@ var TEMAS = [
   { titulo: 'Outplacement para personas: cómo elegir un programa y qué debe incluir', kw: 'outplacement personas, outplacement individual, programa de recolocación', tipo: 'educativo' }, // 18 nov: reemplaza «pago a éxito» (LabLab dejó de ofrecerlo)
   { titulo: 'Programa de liderazgo para jefaturas nuevas: qué debe incluir', kw: 'programa de liderazgo, desarrollo de liderazgo, formación de jefaturas', tipo: 'guía' }, // [30]
   { titulo: 'Plan de carrera interno: cómo diseñarlo para retener a los mejores', kw: 'plan de carrera, desarrollo de carrera, movilidad de carrera', tipo: 'guía' }, // [40]
+  // Tanda 4 (1 dic 2026): temas libres = 0. Búsquedas reales donde LabLab ya aparece en Google sin artículo propio
+  // (Search Console sc-domain:lablab.cl, 1 sep–29 nov 2026: impresiones · posición promedio). Sin temas de «qué es outplacement»:
+  // ese tema quedó consolidado en /outplacement-necesidad-2026/ para no repartir la búsqueda entre varias URL.
+  { titulo: 'Software de gestión de carrera y sucesión: qué debe tener', kw: 'software gestión de carrera, software de sucesión, gestión del talento', tipo: 'guía' }, // [GSC 35 · 7,9]
+  { titulo: 'Autoconocimiento para cambiar de trabajo: ejercicios prácticos', kw: 'autoconocimiento, autoconocimiento laboral, fortalezas profesionales', tipo: 'guía' }, // [GSC 22 · 30,8]
+  { titulo: 'Free hunter: cómo trabajan los reclutadores independientes en Chile', kw: 'free hunter, reclutador independiente, reclutamiento freelance', tipo: 'educativo' }, // [GSC 20 · 4,2]
+  { titulo: 'Entrevista por competencias: preguntas típicas y cómo responder', kw: 'entrevista por competencias, preguntas entrevista de trabajo, método STAR', tipo: 'guía' }, // [GSC «entrevista de trabajo» 40 · 59,7]
+  { titulo: 'Las mejores empresas para trabajar en Chile: qué hacen distinto al desvincular', kw: 'mejores empresas para trabajar en chile, mejores lugares para trabajar, empresas con buen clima', tipo: 'educativo' }, // [GSC 33 · 9,8] estudio 9505
+  { titulo: 'Indicadores de recursos humanos: cuáles medir y cómo', kw: 'indicadores de recursos humanos, kpi recursos humanos, métricas rrhh', tipo: 'guía' },
 ]
 
 
