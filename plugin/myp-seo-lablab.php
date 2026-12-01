@@ -1,14 +1,22 @@
 <?php
 /*
 Plugin Name: M&P SEO LabLab (llms.txt, IndexNow, metas)
-Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; reemplaza Hello Dolly).
-Version: 1.1
+Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; v1.2 01-12-2026; reemplaza Hello Dolly).
+Version: 1.2
 Author: Muller y Pérez
 */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
 
 add_action( 'parse_request', function ( $wp ) {
 	$r = isset( $wp->request ) ? trim( $wp->request, '/' ) : '';
+	// v1.2 (01-12-2026): slugs antiguos cuyo _wp_old_slug apunta a un borrador consolidado.
+	$myp_301 = array(
+		'que-es-un-servicio-de-outplacement-y-que-ofrece-2' => '/outplacement-necesidad-2026/',
+	);
+	if ( isset( $myp_301[ $r ] ) ) {
+		wp_redirect( home_url( $myp_301[ $r ] ), 301 );
+		exit;
+	}
 	if ( $r === 'llms.txt' ) {
 		status_header( 200 );
 		header( 'Content-Type: text/plain; charset=utf-8' );
@@ -39,8 +47,7 @@ LabLab trabaja con empresas (programas de outplacement para colaboradores desvin
 
 ## Guías del blog
 
-- [Qué es un servicio de outplacement y qué ofrece](https://www.lablab.cl/que-es-un-servicio-de-outplacement-y-que-ofrece/)
-- [Qué es el outplacement y cómo funciona](https://www.lablab.cl/que-es-el-outplacement-y-como-funciona/)
+- [Qué es el outplacement y cómo funciona](https://www.lablab.cl/outplacement-necesidad-2026/)
 - [Recolocación laboral en Chile](https://www.lablab.cl/recolocacion-laboral-chile-2026/)
 - [Desvincular empleados en Chile: guía responsable](https://www.lablab.cl/desvincular-empleados-chile-2026/)
 - [Cierre de planta y desvinculación colectiva en Chile](https://www.lablab.cl/cierre-planta-desvinculacion-colectiva-chile/): guía para empresas que deben desvincular a varias personas a la vez (normativa de la Dirección del Trabajo, aviso, finiquitos, seguro de cesantía y acompañamiento).
@@ -117,6 +124,12 @@ add_action( 'wp_head', function () {
 		if ( $img ) {
 			echo '<meta property="og:image" content="' . esc_url( $img[0] ) . '">' . "\n";
 		}
+	} else {
+		// v1.2: imagen por defecto para portada, páginas y entradas sin imagen destacada.
+		echo '<meta property="og:image" content="https://www.lablab.cl/wp-content/uploads/2023/06/Outplacement-1536x1024.webp">' . "\n";
+		echo '<meta property="og:image:width" content="1536">' . "\n";
+		echo '<meta property="og:image:height" content="1024">' . "\n";
+		echo '<meta property="og:image:alt" content="Personas celebrando una nueva etapa laboral - LabLab, outplacement en Chile">' . "\n";
 	}
 	echo '<meta name="twitter:card" content="summary_large_image">' . "\n";
 }, 1 );
