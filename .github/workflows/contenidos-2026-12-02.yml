@@ -30,5 +30,5 @@ jobs:
         run: |
           git config user.name "M&P SEO Agent"
           git config user.email "agent@mulleryperez.cl"
-          git add respaldos || true
+          git add -f respaldos/2026-12-02 || true
           git diff --cached --quiet || (git commit -m "respaldo contenidos 2026-12-02 (${{ inputs.modo }}) [skip ci]" && git pull --rebase && git push)
