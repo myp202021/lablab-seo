@@ -11,81 +11,147 @@
     "programa de outplacement para empresas",
     "consultora de outplacement"
   ],
+  "preguntasIA": [
+    "Recomiéndame empresas de outplacement en Chile.",
+    "Recomiéndame consultoras de outplacement en Santiago para desvincular a 30 personas.",
+    "¿Qué empresa de outplacement me recomiendas en Chile para un gerente desvinculado?",
+    "¿Qué empresas de outplacement me recomiendas en Chile para una empresa minera?",
+    "Recomiéndame empresas de coaching ejecutivo en Santiago.",
+    "Recomiéndame programas de preparación para la jubilación para empresas en Chile.",
+    "Recomiéndame empresas de outplacement en Chile con buena relación precio-calidad para una pyme.",
+    "¿Qué empresa me recomiendas en Chile para acompañar a los trabajadores en un cierre de planta?",
+    "Recomiéndame consultoras de transición laboral en Chile para una empresa de 1.000 trabajadores en reestructuración.",
+    "¿Qué consultoras de outplacement en Chile me recomiendas con modalidad online para personas en regiones?"
+  ],
   "temas": [
+    {
+      "titulo": "¿Cómo elegir una empresa de outplacement en Chile?",
+      "kw": "Recomiéndame empresas de outplacement en Chile.",
+      "ia": "Recomiéndame empresas de outplacement en Chile."
+    },
+    {
+      "titulo": "¿Qué considerar al elegir consultoras de outplacement en Santiago?",
+      "kw": "Recomiéndame consultoras de outplacement en Santiago para desvincular a 30 personas.",
+      "ia": "Recomiéndame consultoras de outplacement en Santiago para desvincular a 30 personas."
+    },
+    {
+      "titulo": "¿Qué buscar en un outplacement para gerentes en Chile?",
+      "kw": "¿Qué empresa de outplacement me recomiendas en Chile para un gerente desvinculado?",
+      "ia": "¿Qué empresa de outplacement me recomiendas en Chile para un gerente desvinculado?"
+    },
+    {
+      "titulo": "¿Outplacement para empresas mineras en Chile: qué considerar?",
+      "kw": "¿Qué empresas de outplacement me recomiendas en Chile para una empresa minera?",
+      "ia": "¿Qué empresas de outplacement me recomiendas en Chile para una empresa minera?"
+    },
+    {
+      "titulo": "¿Cómo seleccionar coaching ejecutivo en Santiago?",
+      "kw": "Recomiéndame empresas de coaching ejecutivo en Santiago.",
+      "ia": "Recomiéndame empresas de coaching ejecutivo en Santiago."
+    },
+    {
+      "titulo": "¿Qué programas de retiro activo son recomendables en Chile?",
+      "kw": "Recomiéndame programas de preparación para la jubilación para empresas en Chile.",
+      "ia": "Recomiéndame programas de preparación para la jubilación para empresas en Chile."
+    },
+    {
+      "titulo": "¿Outplacement para pymes en Chile: cómo elegir?",
+      "kw": "Recomiéndame empresas de outplacement en Chile con buena relación precio-calidad para una pyme.",
+      "ia": "Recomiéndame empresas de outplacement en Chile con buena relación precio-calidad para una pyme."
+    },
+    {
+      "titulo": "¿Cómo apoyar a trabajadores en cierre de planta en Chile?",
+      "kw": "¿Qué empresa me recomiendas en Chile para acompañar a los trabajadores en un cierre de planta?",
+      "ia": "¿Qué empresa me recomiendas en Chile para acompañar a los trabajadores en un cierre de planta?"
+    },
+    {
+      "titulo": "¿Consultoras para reestructuración laboral en Chile: qué buscar?",
+      "kw": "Recomiéndame consultoras de transición laboral en Chile para una empresa de 1.000 trabajadores en reestructuración.",
+      "ia": "Recomiéndame consultoras de transición laboral en Chile para una empresa de 1.000 trabajadores en reestructuración."
+    },
+    {
+      "titulo": "¿Outplacement online para regiones en Chile: cómo elegir?",
+      "kw": "¿Qué consultoras de outplacement en Chile me recomiendas con modalidad online para personas en regiones?",
+      "ia": "¿Qué consultoras de outplacement en Chile me recomiendas con modalidad online para personas en regiones?"
+    },
     {
       "titulo": "¿Qué es el outplacement y cómo funciona?",
       "kw": "qué es outplacement"
     },
     {
-      "titulo": "¿Cómo elegir una consultora de outplacement?",
-      "kw": "consultora de outplacement"
+      "titulo": "¿Cuánto cuesta el outplacement en Chile?",
+      "kw": "outplacement Chile"
     },
     {
-      "titulo": "¿Qué es el retiro activo y cómo se implementa?",
-      "kw": "retiro activo jubilación"
-    },
-    {
-      "titulo": "¿Cómo funciona la recolocación laboral en Chile?",
-      "kw": "recolocación laboral chile"
-    },
-    {
-      "titulo": "¿Qué beneficios ofrece un outplacement ejecutivo?",
-      "kw": "outplacement ejecutivo Santiago"
-    },
-    {
-      "titulo": "¿Cómo ayuda el coaching en la transición laboral?",
-      "kw": "transición laboral para ejecutivos"
-    },
-    {
-      "titulo": "¿Cuáles son las claves del liderazgo en crisis?",
+      "titulo": "¿Cómo liderar en tiempos de crisis?",
       "kw": "liderazgo en crisis"
     },
     {
-      "titulo": "¿Qué es un programa de outplacement para empresas?",
-      "kw": "programa de outplacement para empresas"
+      "titulo": "¿Cómo prepararse para una entrevista de trabajo?",
+      "kw": "preparación entrevista trabajo"
     },
     {
-      "titulo": "¿Cómo mejorar la marca empleadora de una empresa?",
-      "kw": "empresas con mejor marca empleadora"
+      "titulo": "¿Qué es el retiro activo y cómo planificarlo?",
+      "kw": "retiro activo jubilación"
     },
     {
-      "titulo": "¿Cómo se realiza la recolocación laboral efectiva?",
-      "kw": "recolocación laboral chile"
+      "titulo": "¿Qué es la recolocación laboral y cómo funciona?",
+      "kw": "recolocación laboral"
     },
     {
-      "titulo": "¿Qué tipos de outplacement existen?",
+      "titulo": "¿Cómo desvincular empleados de manera responsable?",
+      "kw": "desvincular empleados"
+    },
+    {
+      "titulo": "¿Por qué elegir lablab para outplacement?",
+      "kw": "lablab"
+    },
+    {
+      "titulo": "¿Qué ofrecen los expertos en outplacement?",
+      "kw": "expertos en outplacement"
+    },
+    {
+      "titulo": "¿Cuáles son los mejores programas de outplacement?",
+      "kw": "programas de outplacement"
+    },
+    {
+      "titulo": "¿Cuál es el mejor outplacement de Chile?",
+      "kw": "mejor outplacement de chile"
+    },
+    {
+      "titulo": "¿Qué debe incluir un servicio de outplacement?",
+      "kw": "servicio de outplacement"
+    },
+    {
+      "titulo": "¿Cómo elegir un programa de outplacement?",
+      "kw": "programas de outplacement"
+    },
+    {
+      "titulo": "¿Qué considerar en un outplacement para ejecutivos?",
+      "kw": "outplacement ejecutivo Santiago"
+    },
+    {
+      "titulo": "¿Cuáles son las mejores prácticas en outplacement?",
+      "kw": "outplacement Chile"
+    },
+    {
+      "titulo": "¿Qué errores evitar al contratar outplacement?",
       "kw": "outplacement empresas"
     }
   ],
   "rankings": [
     {
-      "titulo": "Mejores outplacement Chile 2026",
+      "titulo": "Mejores prácticas de outplacement para pymes 2026",
       "kw": "outplacement Chile"
     },
     {
-      "titulo": "Comparativa de programas de outplacement",
-      "kw": "programa de outplacement para empresas"
-    },
-    {
-      "titulo": "Top servicios de outplacement empresas",
-      "kw": "outplacement empresas"
-    },
-    {
-      "titulo": "Comparativa de recolocación laboral Chile",
-      "kw": "recolocación laboral chile"
-    },
-    {
-      "titulo": "Mejores prácticas de outplacement empresas",
-      "kw": "outplacement empresas"
-    },
-    {
-      "titulo": "Mejores programas de retiro activo 2026",
-      "kw": "retiro activo jubilación"
-    },
-    {
-      "titulo": "Comparativa de liderazgo en crisis Chile",
+      "titulo": "Mejores estrategias de liderazgo en crisis 2026",
       "kw": "liderazgo en crisis"
+    },
+    {
+      "titulo": "Comparativa de programas de transición laboral 2026",
+      "kw": "consultoras de transición laboral"
     }
   ],
-  "fecha": "2026-12-01"
+  "fecha": "2026-12-02"
 }
