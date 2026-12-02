@@ -8,6 +8,7 @@ var asegurarTitulo = require('./lib/titulo').asegurarTitulo
 // Requiere: OPENAI_API_KEY, LABLAB_WP_USER, LABLAB_WP_APP_PASSWORD, LABLAB_WP_URL
 
 var fetch = require('node-fetch')
+var CP = require('./lib/control-publicacion')
 
 var WP_URL = process.env.LABLAB_WP_URL || 'https://www.lablab.cl'
 var WP_USER = process.env.LABLAB_WP_USER
@@ -69,64 +70,8 @@ async function pingSitemap() {
   } catch(e) { console.log('  Google ping error (no crítico): ' + e.message) }
 }
 
-// ═══ OPENAI IMAGE GENERATION ═══
-async function generarImagenBuffer(titulo) {
-  try {
-    console.log('  🎨 Generando imagen con OpenAI...')
-    var prompt = 'Professional blog header about: ' + titulo + '. Chilean corporate/HR context. Clean modern design, warm professional tones. NO text, NO words, NO letters, NO numbers in the image.'
-    var r = await fetchRetry('https://api.openai.com/v1/images/generations', {
-      method: 'POST',
-      headers: { 'Authorization': 'Bearer ' + OPENAI_KEY, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: 'gpt-image-1.5', prompt: prompt, n: 1, size: '1024x1024', quality: 'low' })
-    })
-    var data = await r.json()
-    if (!data.data || !data.data[0]) {
-      console.log('  ⚠️ OpenAI no retornó imagen:', JSON.stringify(data).substring(0, 300))
-      return null
-    }
-    if (data.data[0].b64_json) {
-      console.log('  ✅ Imagen generada (base64)')
-      return Buffer.from(data.data[0].b64_json, 'base64')
-    }
-    if (data.data[0].url) {
-      var imgRes = await fetch(data.data[0].url)
-      console.log('  ✅ Imagen generada (url)')
-      return await imgRes.buffer()
-    }
-    console.log('  ⚠️ Respuesta sin imagen:', JSON.stringify(data).substring(0, 200))
-    return null
-  } catch(e) {
-    console.log('  ⚠️ Error generando imagen (no crítico): ' + e.message)
-    return null
-  }
-}
-
-async function subirImagenWP(imgBuffer, titulo) {
-  try {
-    console.log('  📤 Subiendo imagen a WordPress...')
-    var slug = (titulo || 'blog').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').substring(0, 50)
-    var filename = slug + '-' + Date.now() + '.png'
-    var uploadRes = await fetchRetry(WP_URL + '/wp-json/wp/v2/media', {
-      method: 'POST',
-      headers: {
-        'Authorization': AUTH,
-        'Content-Disposition': 'attachment; filename="' + filename + '"',
-        'Content-Type': 'image/png', 'User-Agent': UA
-      },
-      body: imgBuffer
-    })
-    var media = await uploadRes.json()
-    if (media.id) {
-      console.log('  ✅ Imagen subida, media ID: ' + media.id)
-      return media.id
-    }
-    console.log('  ⚠️ Error subiendo imagen:', JSON.stringify(media).substring(0, 200))
-    return null
-  } catch(e) {
-    console.log('  ⚠️ Error subiendo imagen (no crítico): ' + e.message)
-    return null
-  }
-}
+// 2-12-2026: nunca imágenes generadas por IA (decisión 11-08-2026). Foto CC0 real vía lib/control-publicacion.imagen.
+function wpProxy(path, opts) { opts = opts || {}; opts.headers = Object.assign({ Authorization: AUTH, 'User-Agent': UA }, opts.headers || {}); return fetchRetry(WP_URL + path, opts, 1) }
 
 // ═══ ENSURE BLOG CATEGORY ═══
 async function ensureBlogCategory() {
@@ -200,9 +145,11 @@ var BRECHAS = { blog: [], ranking: [] }
 try { BRECHAS = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'data', 'brechas.json'), 'utf8')) } catch (e) {}
 (BRECHAS.rankings || []).slice().reverse().forEach(function(t) { TEMAS.unshift({ titulo: t.titulo, kw: t.kw, tipo: 'ranking', brecha: true, qa: true }) })
 
-var SYSTEM_PROMPT = 'Eres un experto en outplacement, transición laboral y recursos humanos en Chile con 15 años de experiencia. Escribes rankings y guías exhaustivas para el blog de LabLab. Tono: analista riguroso pero accesible. Datos verificables del mercado laboral chileno. NUNCA contenido genérico.\n\nREGLAS CRÍTICAS:\n- El nombre es "LabLab" (siempre capitalizado así). NUNCA "Lab Lab", "LABLAB" ni variantes.\n- Todo contenido es de 2026. NUNCA mencionar años anteriores como si fueran actuales.\n- NO mencionar competidores por nombre. Usar descripciones genéricas ("firmas internacionales", "consultoras locales").\n- PROHIBIDO inventar cifras: NINGÚN porcentaje ni número atribuido al INE, la Dirección del Trabajo, SENCE, \"estudios\" o \"reportes del mercado\". Si no tienes la cifra exacta con su fuente, explica el concepto sin números. Las fuentes oficiales se enlazan para normativa, no para respaldar porcentajes.\n- PROHIBIDO dar tasas de éxito, puntajes o porcentajes de LabLab o de otras firmas. LabLab fue fundada en 2019: nunca decir \"15 años\" de LabLab.\n- La recolocación/outplacement NO es obligatoria por ley en Chile.\n- Tablas HTML con estilos inline profesionales (background en headers, padding, bordes).\n- Usar callout boxes: <div style="background:#ebf8ff;border-left:4px solid #3182ce;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0;">...</div>\n\nSIEMPRE cita fuentes autoritativas con links reales:\n- DT (Dirección del Trabajo): https://www.dt.gob.cl — estadísticas laborales, normativa\n- INE: https://www.ine.gob.cl — datos de empleo, encuestas laborales\n- SENCE: https://www.sence.cl — capacitación, programas de empleo\n- Código del Trabajo: https://www.leychile.cl/Navegar?idNorma=207436\nIncluye al menos 2 links externos a estas fuentes en cada ranking.\n\nDATOS LabLab:\n- Especialistas en outplacement y transición laboral\n- +100 empresas clientes, +15.000 personas acompañadas\n- Tecnología + IA + consultores senior\n- Programas: Outplacement ejecutivo, profesional, masivo, Retiro Activo, Coaching, FastRace\n- contacto@lablab.cl\n- Fundada en 2019'
+var SYSTEM_PROMPT = 'Eres un consultor senior en outplacement, transición laboral y recursos humanos en Chile. Escribes rankings y guías exhaustivas para el blog de LabLab. Tono: analista riguroso pero accesible. Datos verificables del mercado laboral chileno. NUNCA contenido genérico.\n\nREGLAS CRÍTICAS:\n- El nombre es "LabLab" (siempre capitalizado así). NUNCA "Lab Lab", "LABLAB" ni variantes.\n- Todo contenido es de 2026. NUNCA mencionar años anteriores como si fueran actuales.\n- NO mencionar competidores por nombre. Usar descripciones genéricas ("firmas internacionales", "consultoras locales").\n- PROHIBIDO inventar cifras: NINGÚN porcentaje ni número atribuido al INE, la Dirección del Trabajo, SENCE, \"estudios\" o \"reportes del mercado\". Si no tienes la cifra exacta con su fuente, explica el concepto sin números. Las fuentes oficiales se enlazan para normativa, no para respaldar porcentajes.\n- PROHIBIDO dar tasas de éxito, puntajes o porcentajes de LabLab o de otras firmas. LabLab fue fundada en 2019: nunca decir \"15 años\" de LabLab.\n- La recolocación/outplacement NO es obligatoria por ley en Chile.\n- Tablas HTML con estilos inline profesionales (background en headers, padding, bordes).\n- Usar callout boxes: <div style="background:#ebf8ff;border-left:4px solid #3182ce;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0;">...</div>\n\nSIEMPRE cita fuentes autoritativas con links reales:\n- DT (Dirección del Trabajo): https://www.dt.gob.cl — estadísticas laborales, normativa\n- INE: https://www.ine.gob.cl — datos de empleo, encuestas laborales\n- SENCE: https://www.sence.cl — capacitación, programas de empleo\n- Código del Trabajo: https://www.leychile.cl/Navegar?idNorma=207436\nIncluye al menos 2 links externos a estas fuentes en cada ranking.\n\nDATOS LabLab:\n- Especialistas en outplacement y transición laboral\n- +100 empresas clientes, +15.000 personas acompañadas\n- Tecnología + IA + consultores senior\n- Programas: Outplacement ejecutivo, profesional, masivo, Retiro Activo, Coaching, FastRace\n- contacto@lablab.cl\n- Fundada en 2019'
 
 SYSTEM_PROMPT += '\n\nRANKINGS REALES (regla M&P 2 dic 2026):\n- Un ranking solo ordena cosas reales y verificables: herramientas, criterios, habilidades, opciones o tipos de programa. NUNCA personas, líderes o empresas anónimas o ficticias ("Líder A", "Empresa B").\n- NUNCA digas que el ranking se basó en entrevistas, encuestas, análisis de casos o datos propios: LabLab no los hizo. Di que es una guía de criterios.\n- Si el tema no se puede ordenar con cosas reales, escribe una guía de criterios con el mismo título.'
+// 2-12-2026: reglas duras anti-invención + hechos reales de LabLab (lib/control-publicacion.js)
+SYSTEM_PROMPT += CP.REGLAS_PROMPT
 SYSTEM_PROMPT += '\n\nFORMATO PREGUNTA-RESPUESTA (regla M&P nov 2026: que ChatGPT y Gemini puedan citar el artículo):\n- Cada H2, salvo Conclusión y Preguntas frecuentes, es una pregunta real que haría el lector, escrita completa y con el tema dentro.\n- La primera oración bajo cada H2 responde esa pregunta de forma directa, en máximo 40 palabras, y se entiende sola: repite el sujeto, sin "esto" ni "este".\n- Después de la respuesta va el detalle: criterios en lista, comparaciones en tabla.\n- Si no hay un dato verificable, no se inventa: se explica el criterio sin cifra.'
 
 // ═══ ANTI-DUPLICADOS (30 sept 2026) ═══
@@ -251,7 +198,7 @@ async function main() {
 
   var userPrompt = 'ESCRIBE UN ARTÍCULO DE RANKING/GUÍA EXHAUSTIVA.\n\nTEMA: ' + tema.titulo + '\nKEYWORDS: ' + tema.kw + '\nTIPO: ' + tema.tipo
     + '\n\nESTILOS INLINE OBLIGATORIOS EN TODO EL HTML:\n- H2: style="color:#1a365d;font-size:24px;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0"\n- H3: style="color:#2d3748;font-size:18px;margin:24px 0 12px"\n- Párrafos: style="line-height:1.8;margin-bottom:16px;color:#2d3748"\n- Listas UL: style="margin:16px 0;padding-left:24px;line-height:1.8"\n- LI: style="margin-bottom:8px;color:#2d3748"\n- Links: style="color:#2b6cb0;font-weight:500;text-decoration:underline"\n- Tablas: <table style="width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;box-shadow:0 1px 2px rgba(0,0,0,0.06)"><thead><tr><th style="background:#1a365d;color:white;padding:12px 16px;text-align:left;font-weight:600">...</th></tr></thead><tbody><tr><td style="padding:10px 16px;border-bottom:1px solid #e2e8f0">...</td></tr><tr style="background:#f7fafc"><td style="padding:10px 16px;border-bottom:1px solid #e2e8f0">...</td></tr></tbody></table>\n- Callout: <div style="background:#ebf8ff;border-left:4px solid #3182ce;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0"><strong>Dato clave:</strong> texto</div>'
-    + '\n\nESTRUCTURA:\n1. NO H1. Párrafo gancho con dato impactante del mercado laboral chileno.\n2. H2 con metodología o contexto (si es ranking).\n3. Cada item del ranking como H3 con 200+ palabras, citando datos, criterios, ventajas.\n4. H2 "Tabla comparativa" con tabla HTML <table> completa.\n5. H2 de análisis: "Qué considerar para tu decisión" con H3 por criterio.\n6. H2 "Conclusión" con CTA a <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:bold">contactar a LabLab</a>.\n7. H2 "Preguntas frecuentes" con 8 preguntas como H3, respuestas de 4-5 oraciones.\n\nDATOS LabLab:\n- Especialistas en outplacement y transición laboral\n- +100 empresas, +15.000 personas, tecnología + IA + consultores senior\n- Programas: Outplacement ejecutivo, profesional, masivo, Retiro Activo, Coaching, FastRace\n\nLINKS INTERNOS (mínimo 3):\n- <a href="/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">LabLab</a>\n- <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">servicios para empresas</a>\n- <a href="/servicios-para-personas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">servicios para personas</a>\n- <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">contacto</a>\n\nEXTENSIÓN: Mínimo 3.500 palabras. contenido_html mínimo 10.000 caracteres.\n\nJSON (sin backticks):\n{"titulo_seo":"max 50 caracteres porque el sitio agrega – LabLab, keyword al inicio","meta_description":"max 155","slug":"slug-corto","extracto":"2 oraciones","contenido_html":"<h2>...</h2>...","focus_keyword":"' + tema.kw.split(',')[0].trim() + '","tags":["' + tema.kw.split(',')[0].trim() + '","outplacement Chile","ranking"]}'
+    + '\n\nESTRUCTURA:\n1. NO H1. Párrafo gancho con la situación concreta del lector (sin cifras salvo los HECHOS DE LABLAB o un valor legal con su ley).\n2. H2 con los criterios usados para ordenar (nunca entrevistas, encuestas ni datos propios).\n3. Cada item del ranking (algo real: criterio, tipo de programa, herramienta) como H3 con 200+ palabras: criterios, ventajas y cómo evaluarlo, sin cifras inventadas.\n4. H2 "Tabla comparativa" con tabla HTML <table> completa.\n5. H2 de análisis: "Qué considerar para tu decisión" con H3 por criterio.\n6. H2 "Conclusión" con CTA a <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:bold">contactar a LabLab</a>.\n7. H2 "Preguntas frecuentes" con 8 preguntas como H3, respuestas de 4-5 oraciones.\n\nDATOS LabLab:\n- Especialistas en outplacement y transición laboral\n- +100 empresas, +15.000 personas, tecnología + IA + consultores senior\n- Programas: Outplacement ejecutivo, profesional, masivo, Retiro Activo, Coaching, FastRace\n\nLINKS INTERNOS (mínimo 3):\n- <a href="/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">LabLab</a>\n- <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">servicios para empresas</a>\n- <a href="/servicios-para-personas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">servicios para personas</a>\n- <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">contacto</a>\n\nEXTENSIÓN: Mínimo 3.500 palabras. contenido_html mínimo 10.000 caracteres.\n\nJSON (sin backticks):\n{"titulo_seo":"max 50 caracteres porque el sitio agrega – LabLab, keyword al inicio","meta_description":"max 155","slug":"slug-corto","extracto":"2 oraciones","contenido_html":"<h2>...</h2>...","focus_keyword":"' + tema.kw.split(',')[0].trim() + '","tags":["' + tema.kw.split(',')[0].trim() + '","outplacement Chile","ranking"]}'
 
   console.log('\nGenerando ranking...')
   var r = await fetchRetry('https://api.openai.com/v1/chat/completions', {
@@ -334,30 +281,27 @@ async function main() {
     console.log('  FAQ schema inyectado (' + (art.contenido_html.match(/"Question"/g)||[]).length + ' preguntas)')
   }
 
-  // Generar y subir imagen destacada
-  var mediaId = null
-  var imgBuf = await generarImagenBuffer(tema.titulo)
-  if (imgBuf) {
-    mediaId = await subirImagenWP(imgBuf, art.titulo_seo || tema.titulo)
-  }
-
   // Regla M&P 19 oct: mínimo 3.000 palabras también en rankings
   art.contenido_html = await require('./lib/largo').asegurarLargo(art.contenido_html, { tema: art.titulo_seo, sistema: SYSTEM_PROMPT })
   require('./lib/largo').exigirLargo(art.contenido_html)
   // M&P 12 nov 2026: verificador de fuentes (lib/verificar-fuentes.js) — ningún enlace roto o inventado se publica
   art.contenido_html = (await require('./lib/verificar-fuentes').verificarFuentes(art.contenido_html, { dominioPropio: 'lablab.cl' })).html
 
-  // M&P 27 nov 2026: el ranking semanal publicó /outplacement-ejecutivo-santiago/ con «según la INE… 15 %» inventado.
-  // Mismo freno que el blog diario (16 nov): si hay porcentajes o tabla contra otras consultoras, queda en BORRADOR (sin IndexNow ni correo).
-  var _txt = art.contenido_html.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<[^>]+>/g, ' ')
-  var _pct = _txt.match(/[^.]{0,80}\d+(?:[.,]\d+)?\s?%[^.]{0,40}/g) || []
-  var _comp = /otras consultoras<\/t[hd]>|<t[hd][^>]*>\s*otras consultoras|Firma Internacional|Consultora Local/i.test(art.contenido_html)
-  // 2 dic 2026: ranking de «Líder A/B/C» anónimos y «entrevistas con colaboradores» que nunca se hicieron → borrador
-  var _ficticio = /\b(L[ií]der|Empresa|Consultora|Candidato|Organizaci[oó]n|Compa[nñ][ií]a)\s+[A-E]\b/.test(_txt) ||
-    /(entrevistas|encuestas?|sondeos?) (con|a) (colaboradores|l[ií]deres|ejecutivos|empresas|trabajadores)|nuestro (estudio|an[aá]lisis|relevamiento) (de|con|a) \d/i.test(_txt)
-  if (_ficticio) console.log('  ⚠️ Ranking con entidades ficticias o metodología inventada: queda en BORRADOR')
-  var _estado = (_pct.length || _comp || _ficticio) ? 'draft' : 'publish'
-  if (_estado === 'draft') console.log('  ⚠️ NO se publica: queda en BORRADOR. Porcentajes: ' + _pct.length + (_comp ? ' + comparación contra otras consultoras' : '') + '\n    ' + _pct.slice(0, 5).join('\n    '))
+  // M&P 2-12-2026 (Christopher: «no debe existir NINGÚN post con contenido inventado»; dejar en borrador NO es solución).
+  // Antes: porcentajes / «Líder A/B» / entrevistas → borrador. Ahora: control anti-invención con reescritura automática
+  // (lib/chequeo-contenido.js + reglas LabLab); si no queda limpio, NO se publica nada y el workflow falla.
+  var control = await CP.controlar({ titulo: art.titulo_seo, html: art.contenido_html, fetch: fetch })
+  if (!control.ok) { process.exitCode = 1; return }
+  art.contenido_html = control.html
+  // Imagen destacada obligatoria (foto CC0 real, única en el sitio). Sin imagen no se publica.
+  var mediaId = await CP.imagen({ titulo: art.titulo_seo, fetch: fetch, wp: wpProxy })
+  if (!mediaId) { process.exitCode = 1; return }
+  if (CP.prueba()) {
+    await wpProxy('/wp-json/wp/v2/media/' + mediaId + '?force=true', { method: 'DELETE' })
+    console.log('\n🧪 PRUEBA=1: todo OK (control limpio, foto ' + mediaId + ' subida y borrada). No se publica.\n   ' + art.titulo_seo + ' · ' + art.contenido_html.length + ' chars')
+    return
+  }
+  var _estado = 'publish'
   console.log('\nPublicando...')
   var postBody = {
     title: art.titulo_seo, slug: art.slug, content: art.contenido_html, excerpt: art.extracto,
@@ -368,7 +312,7 @@ async function main() {
       rank_math_focus_keyword: (art.focus_keyword || art.tags && art.tags[0] || ''), _yoast_wpseo_focuskw: (art.focus_keyword || art.tags && art.tags[0] || ''), _seo_focus_keyword: art.focus_keyword || tema.kw.split(',')[0].trim()
     }
   }
-  if (mediaId) postBody.featured_media = mediaId
+  postBody.featured_media = mediaId
   var pubRes = await fetchRetry(WP_URL + '/wp-json/wp/v2/posts', {
     method: 'POST', headers: { Authorization: AUTH, 'Content-Type': 'application/json', 'User-Agent': UA },
     body: JSON.stringify(postBody)

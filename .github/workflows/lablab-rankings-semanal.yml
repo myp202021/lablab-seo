@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: '0 11 * * 2,5'  # 08:00 Chile, martes y viernes (regla 2 nov 2026: más rankings)
   workflow_dispatch:
+    inputs:
+      prueba:
+        description: 'PRUEBA=1: hace todo (texto, control anti-invención, foto) menos publicar'
+        required: false
+        default: '0'
 
 concurrency:
   group: lablab-blog
@@ -17,7 +22,7 @@ env:
 jobs:
   ranking:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -35,6 +40,7 @@ jobs:
           RESEND: ${{ secrets.RESEND }}
           PROXY_URL: ${{ secrets.PROXY_URL }}
           PROXY_SECRET: ${{ secrets.PROXY_SECRET }}
+          PRUEBA: ${{ github.event.inputs.prueba }}
 
       - name: "Alerta si falla"
         if: failure()

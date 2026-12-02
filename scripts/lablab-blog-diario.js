@@ -11,6 +11,7 @@ var temaPublicado = require('./lib/duplicados').temaPublicado
 
 var fetch = require('node-fetch')
 var largo = require('./lib/largo')
+var CP = require('./lib/control-publicacion')
 
 var WP_URL = process.env.LABLAB_WP_URL || 'https://www.lablab.cl'
 var WP_USER = process.env.LABLAB_WP_USER
@@ -64,64 +65,9 @@ async function pingSitemap() {
   } catch(e) { console.log('  Google ping error (no crítico): ' + e.message) }
 }
 
-// ═══ OPENAI IMAGE GENERATION ═══
-async function generarImagenBuffer(titulo) {
-  try {
-    console.log('  🎨 Generando imagen con OpenAI...')
-    var prompt = 'Professional blog header about: ' + titulo + '. Chilean corporate/HR context. Clean modern design, warm professional tones. NO text, NO words, NO letters, NO numbers in the image.'
-    var r = await fetchRetry('https://api.openai.com/v1/images/generations', {
-      method: 'POST',
-      headers: { 'Authorization': 'Bearer ' + OPENAI_KEY, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: 'gpt-image-1.5', prompt: prompt, n: 1, size: '1024x1024', quality: 'low' })
-    })
-    var data = await r.json()
-    if (!data.data || !data.data[0]) {
-      console.log('  ⚠️ OpenAI no retornó imagen:', JSON.stringify(data).substring(0, 300))
-      return null
-    }
-    if (data.data[0].b64_json) {
-      console.log('  ✅ Imagen generada (base64)')
-      return Buffer.from(data.data[0].b64_json, 'base64')
-    }
-    if (data.data[0].url) {
-      var imgRes = await fetch(data.data[0].url)
-      console.log('  ✅ Imagen generada (url)')
-      return await imgRes.buffer()
-    }
-    console.log('  ⚠️ Respuesta sin imagen:', JSON.stringify(data).substring(0, 200))
-    return null
-  } catch(e) {
-    console.log('  ⚠️ Error generando imagen (no crítico): ' + e.message)
-    return null
-  }
-}
-
-async function subirImagenWP(imgBuffer, titulo) {
-  try {
-    console.log('  📤 Subiendo imagen a WordPress...')
-    var slug = (titulo || 'blog').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').substring(0, 50)
-    var filename = slug + '-' + Date.now() + '.png'
-    var uploadRes = await fetchRetry(WP_URL + '/wp-json/wp/v2/media', {
-      method: 'POST',
-      headers: {
-        'Authorization': AUTH,
-        'Content-Disposition': 'attachment; filename="' + filename + '"',
-        'Content-Type': 'image/png', 'User-Agent': UA
-      },
-      body: imgBuffer
-    })
-    var media = await uploadRes.json()
-    if (media.id) {
-      console.log('  ✅ Imagen subida, media ID: ' + media.id)
-      return media.id
-    }
-    console.log('  ⚠️ Error subiendo imagen:', JSON.stringify(media).substring(0, 200))
-    return null
-  } catch(e) {
-    console.log('  ⚠️ Error subiendo imagen (no crítico): ' + e.message)
-    return null
-  }
-}
+// ═══ IMAGEN DESTACADA ═══
+// 2-12-2026: nunca imágenes generadas por IA (decisión 11-08-2026, commit 4e045fc). Foto CC0 real vía lib/foto-cc0 (control-publicacion.imagen).
+function wpProxy(path, opts) { opts = opts || {}; opts.headers = Object.assign({ Authorization: AUTH, 'User-Agent': UA }, opts.headers || {}); return fetchRetry(WP_URL + path, opts, 1) }
 
 // ═══ ENSURE BLOG CATEGORY ═══
 async function ensureBlogCategory() {
@@ -250,10 +196,13 @@ try { BRECHAS = JSON.parse(require('fs').readFileSync(require('path').join(__dir
 // 2-12-2026: los temas con "ia" (pregunta de IA donde LabLab no aparece) van primero; la keyword es el título (la pregunta de IA es larga) y la pregunta va como contexto
 (BRECHAS.temas || []).slice().reverse().forEach(function(t) { TEMAS.unshift({ titulo: t.titulo, kw: t.ia ? t.titulo.replace(/[¿?,]/g, '').trim().toLowerCase() : t.kw, ia: t.ia || null, tipo: 'pregunta', brecha: true, qa: true }) })
 
-var SYSTEM_PROMPT = 'Eres un experto en outplacement, transición laboral y recursos humanos en Chile con 15 años de experiencia. Escribes para el blog de LabLab. Tu escritura es empática, profesional y basada en datos reales del mercado laboral chileno.\n\nREGLAS CRÍTICAS:\n- El nombre de la empresa es "LabLab" (siempre capitalizado así). NUNCA escribir "Lab Lab", "LABLAB", "lab lab" ni ninguna otra variante.\n- Todo el contenido debe ser actual: año 2026. NUNCA mencionar años anteriores (2023, 2024, 2025) como si fueran actuales.\n- NUNCA mencionar competidores por nombre. Si necesitas comparar, usa descripciones genéricas ("otras consultoras", "firmas internacionales").\n- Párrafos cortos (3-4 oraciones). La gente que lee esto está en un momento de transición profesional.\n- PROHIBIDO inventar cifras: NINGÚN porcentaje ni número atribuido al INE, la Dirección del Trabajo, SENCE, \"estudios\" o \"reportes del mercado\". Si no tienes la cifra exacta con su fuente, explica el concepto sin números. Las fuentes oficiales se enlazan para normativa o para que el lector consulte, no para respaldar porcentajes.\n- PROHIBIDO tablas o comparaciones de LabLab contra \"otras consultoras\". LabLab fue fundada en 2019: nunca decir \"15 años\" de LabLab.\n- La recolocación/outplacement NO es obligatoria por ley en Chile: nunca decir que evita multas o asegura cumplimiento legal.\n- Tutear siempre al lector (tú), nunca usted.\n- Tono: como un consultor senior empático. Profesional pero cercano. Sin jerga innecesaria.\n- CERO frases vacías: nada de "en el complejo mundo de", "cabe señalar", "es importante destacar".\n' +
+var SYSTEM_PROMPT = 'Eres un consultor senior en outplacement, transición laboral y recursos humanos en Chile. Escribes para el blog de LabLab. Tu escritura es empática, profesional y basada en datos reales del mercado laboral chileno.\n\nREGLAS CRÍTICAS:\n- El nombre de la empresa es "LabLab" (siempre capitalizado así). NUNCA escribir "Lab Lab", "LABLAB", "lab lab" ni ninguna otra variante.\n- Todo el contenido debe ser actual: año 2026. NUNCA mencionar años anteriores (2023, 2024, 2025) como si fueran actuales.\n- NUNCA mencionar competidores por nombre. Si necesitas comparar, usa descripciones genéricas ("otras consultoras", "firmas internacionales").\n- Párrafos cortos (3-4 oraciones). La gente que lee esto está en un momento de transición profesional.\n- PROHIBIDO inventar cifras: NINGÚN porcentaje ni número atribuido al INE, la Dirección del Trabajo, SENCE, \"estudios\" o \"reportes del mercado\". Si no tienes la cifra exacta con su fuente, explica el concepto sin números. Las fuentes oficiales se enlazan para normativa o para que el lector consulte, no para respaldar porcentajes.\n- PROHIBIDO tablas o comparaciones de LabLab contra \"otras consultoras\". LabLab fue fundada en 2019: nunca decir \"15 años\" de LabLab.\n- La recolocación/outplacement NO es obligatoria por ley en Chile: nunca decir que evita multas o asegura cumplimiento legal.\n- Tutear siempre al lector (tú), nunca usted.\n- Tono: como un consultor senior empático. Profesional pero cercano. Sin jerga innecesaria.\n- CERO frases vacías: nada de "en el complejo mundo de", "cabe señalar", "es importante destacar".\n' +
 '- NUNCA inventar testimonios, citas textuales o casos de éxito ficticios. NO usar frases como "María comentó que...", "Juan, gerente de X, nos dijo...". Si mencionas resultados, descríbelos sin cifras ni porcentajes.\n- Cita fuentes autoritativas reales con links:\n  * DT (Dirección del Trabajo): https://www.dt.gob.cl — estadísticas laborales, normativa\n  * INE: https://www.ine.gob.cl — datos de empleo, encuestas laborales\n  * SENCE: https://www.sence.cl — capacitación, programas de empleo\n  * Código del Trabajo: https://www.leychile.cl/Navegar?idNorma=207436\n- Incluye al menos 1 link externo a fuentes autoritativas en cada artículo.\n\nDATOS LabLab:\n- Especialistas en outplacement y transición laboral\n- +100 empresas clientes, +15.000 personas acompañadas\n- Tecnología + IA + consultores senior\n- Programas: Outplacement ejecutivo, profesional, masivo, Retiro Activo, Coaching, FastRace\n- Programas para personas (Ejecutivo y Profesional): precio fijo, se pueden pagar con tarjeta de crédito en hasta 12 cuotas sin interés. NUNCA mencionar "pago a éxito", "outplacement a éxito" ni pago por resultado (LabLab dejó de ofrecerlo el 18 nov 2026). No publicar precios.\n- contacto@lablab.cl\n- Fundada en 2019'
 
 SYSTEM_PROMPT += '\n\nFORMATO PREGUNTA-RESPUESTA (regla M&P nov 2026: que ChatGPT y Gemini puedan citar el artículo):\n- Cada H2, salvo Conclusión y Preguntas frecuentes, es una pregunta real que haría el lector, escrita completa y con el tema dentro.\n- La primera oración bajo cada H2 responde esa pregunta de forma directa, en máximo 40 palabras, y se entiende sola: repite el sujeto, sin "esto" ni "este".\n- Después de la respuesta va el detalle: criterios en lista, comparaciones en tabla.\n- Si no hay un dato verificable, no se inventa: se explica el criterio sin cifra.'
+
+// 2-12-2026: reglas duras anti-invención + hechos reales de LabLab (lib/control-publicacion.js)
+SYSTEM_PROMPT += CP.REGLAS_PROMPT
 
 var ESTILOS_INLINE = 'ESTILOS INLINE OBLIGATORIOS EN TODO EL HTML:\n- H2: style="color:#1a365d;font-size:24px;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0"\n- H3: style="color:#2d3748;font-size:18px;margin:24px 0 12px"\n- Párrafos: style="line-height:1.8;margin-bottom:16px;color:#2d3748"\n- Listas UL: style="margin:16px 0;padding-left:24px;line-height:1.8"\n- LI: style="margin-bottom:8px;color:#2d3748"\n- Links: style="color:#2b6cb0;font-weight:500;text-decoration:underline"\n- Tablas: <table style="width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;box-shadow:0 1px 2px rgba(0,0,0,0.06)">\n  <thead><tr><th style="background:#1a365d;color:white;padding:12px 16px;text-align:left;font-weight:600">...</th></tr></thead>\n  <tbody><tr><td style="padding:10px 16px;border-bottom:1px solid #e2e8f0">...</td></tr>\n  <tr style="background:#f7fafc"><td style="padding:10px 16px;border-bottom:1px solid #e2e8f0">...</td></tr></tbody></table>\n- Callout: <div style="background:#ebf8ff;border-left:4px solid #3182ce;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0"><strong>Importante:</strong> texto</div>'
 
@@ -452,7 +401,7 @@ async function main() {
 
   // 18 nov 2026: el vigilante dispara este workflow con workflow_dispatch todos los días, así que «manual» ya no
   // significa «forzar». Solo se salta el chequeo de «ya se publicó hoy» con FORZAR=1 (input del workflow).
-  var forceRun = process.env.FORZAR === '1' || process.env.FORZAR === 'true'
+  var forceRun = process.env.FORZAR === '1' || process.env.FORZAR === 'true' || CP.prueba()
   var hoy = new Date().toISOString().split('T')[0]
   var res0 = await fetchRetry(WP_URL + '/wp-json/wp/v2/posts?after=' + hoy + 'T00:00:00&status=publish&per_page=5', { headers: { Authorization: AUTH, 'User-Agent': UA } })
   var hoyPosts = await res0.json()
@@ -589,25 +538,25 @@ async function main() {
     console.log('  FAQ schema inyectado (' + (art.contenido_html.match(/"Question"/g)||[]).length + ' preguntas)')
   }
 
-  // Imagen destacada DESACTIVADA — cliente no quiere imágenes IA
-  var mediaId = null
-  // var imgBuf = await generarImagenBuffer(tema.titulo)
-  // if (imgBuf) {
-  //   mediaId = await subirImagenWP(imgBuf, art.titulo_seo || tema.titulo)
-  // }
-
   // M&P 19 oct 2026, regla para TODOS los agentes de blog: mínimo 3.000 palabras; si falta, se escribe por secciones y se une (lib/largo.js).
   art.contenido_html = await largo.asegurarLargo(art.contenido_html, { tema: art.titulo_seo, sistema: typeof SYSTEM_PROMPT !== 'undefined' ? SYSTEM_PROMPT : '' })
   largo.exigirLargo(art.contenido_html)
   // M&P 12 nov 2026: verificador de fuentes (lib/verificar-fuentes.js) — ningún enlace roto o inventado se publica
   art.contenido_html = (await require('./lib/verificar-fuentes').verificarFuentes(art.contenido_html, { dominioPropio: 'lablab.cl' })).html
-  // M&P 16 nov 2026 (Christopher: "léelos y compruébalo bien"): el agente inventaba porcentajes atribuidos a INE/DT/SENCE.
-  // Si quedan porcentajes o comparativas contra otras consultoras, NO se publica: queda en borrador para revisión.
-  var _txt = art.contenido_html.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<[^>]+>/g, ' ')
-  var _pct = _txt.match(/[^.]{0,80}\d+(?:[.,]\d+)?\s?%[^.]{0,40}/g) || []
-  var _comp = /otras consultoras<\/t[hd]>|<t[hd][^>]*>\s*otras consultoras/i.test(art.contenido_html)
-  var _estado = (_pct.length || _comp) ? 'draft' : 'publish'
-  if (_estado === 'draft') console.log('  ⚠️ NO se publica: queda en BORRADOR. Porcentajes: ' + _pct.length + (_comp ? ' + tabla contra otras consultoras' : '') + '\n    ' + _pct.slice(0, 5).join('\n    '))
+  // M&P 2-12-2026 (Christopher: «no debe existir NINGÚN post con contenido inventado»; dejar en borrador NO es solución):
+  // control anti-invención con reescritura automática (lib/chequeo-contenido.js, hasta 3 vueltas). Si no queda limpio, NO se publica y el workflow falla.
+  var control = await CP.controlar({ titulo: art.titulo_seo, html: art.contenido_html, fetch: fetch })
+  if (!control.ok) { process.exitCode = 1; return }
+  art.contenido_html = control.html
+  // Imagen destacada obligatoria (foto CC0 real, única en el sitio). Sin imagen no se publica.
+  var mediaId = await CP.imagen({ titulo: art.titulo_seo, fetch: fetch, wp: wpProxy })
+  if (!mediaId) { process.exitCode = 1; return }
+  if (CP.prueba()) {
+    await wpProxy('/wp-json/wp/v2/media/' + mediaId + '?force=true', { method: 'DELETE' })
+    console.log('\n🧪 PRUEBA=1: todo OK (control limpio, foto ' + mediaId + ' subida y borrada). No se publica.\n   ' + art.titulo_seo + ' · ' + art.contenido_html.length + ' chars')
+    return
+  }
+  var _estado = 'publish'
   var choque = await chequeoFinal(art)
   if (choque) {
     console.log('  ❌ Otro proceso publicó el mismo tema hace poco (ID ' + choque.id + ', /' + choque.slug + '/). No se publica.')
@@ -624,7 +573,7 @@ async function main() {
       rank_math_focus_keyword: (art.focus_keyword || art.tags && art.tags[0] || ''), _yoast_wpseo_focuskw: (art.focus_keyword || art.tags && art.tags[0] || ''), _seo_focus_keyword: art.focus_keyword || (art.tags||[])[0] || ''
     }
   }
-  if (mediaId) postBody.featured_media = mediaId
+  postBody.featured_media = mediaId
   var pubRes = await fetchRetry(WP_URL + '/wp-json/wp/v2/posts', {
     method: 'POST', headers: { Authorization: AUTH, 'Content-Type': 'application/json', 'User-Agent': UA },
     body: JSON.stringify(postBody)

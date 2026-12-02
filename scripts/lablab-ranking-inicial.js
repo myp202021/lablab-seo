@@ -7,6 +7,7 @@
 // Requiere: OPENAI_API_KEY, LABLAB_WP_USER, LABLAB_WP_APP_PASSWORD, LABLAB_WP_URL
 
 var fetch = require('node-fetch')
+var CP = require('./lib/control-publicacion')
 
 var WP_URL = process.env.LABLAB_WP_URL || 'https://www.lablab.cl'
 var WP_USER = process.env.LABLAB_WP_USER
@@ -68,64 +69,8 @@ async function pingSitemap() {
   } catch(e) { console.log('  Google ping error (no crítico): ' + e.message) }
 }
 
-// ═══ OPENAI IMAGE GENERATION ═══
-async function generarImagenBuffer(titulo) {
-  try {
-    console.log('  🎨 Generando imagen con OpenAI...')
-    var prompt = 'Professional blog header about: ' + titulo + '. Chilean corporate/HR context. Clean modern design, warm professional tones, business people in modern office. NO text, NO words, NO letters, NO numbers in the image.'
-    var r = await fetchRetry('https://api.openai.com/v1/images/generations', {
-      method: 'POST',
-      headers: { 'Authorization': 'Bearer ' + OPENAI_KEY, 'Content-Type': 'application/json' },
-      body: JSON.stringify({ model: 'gpt-image-1.5', prompt: prompt, n: 1, size: '1024x1024', quality: 'low' })
-    })
-    var data = await r.json()
-    if (!data.data || !data.data[0]) {
-      console.log('  ⚠️ OpenAI no retornó imagen:', JSON.stringify(data).substring(0, 300))
-      return null
-    }
-    if (data.data[0].b64_json) {
-      console.log('  ✅ Imagen generada (base64)')
-      return Buffer.from(data.data[0].b64_json, 'base64')
-    }
-    if (data.data[0].url) {
-      var imgRes = await fetch(data.data[0].url)
-      console.log('  ✅ Imagen generada (url)')
-      return await imgRes.buffer()
-    }
-    console.log('  ⚠️ Respuesta sin imagen:', JSON.stringify(data).substring(0, 200))
-    return null
-  } catch(e) {
-    console.log('  ⚠️ Error generando imagen (no crítico): ' + e.message)
-    return null
-  }
-}
-
-async function subirImagenWP(imgBuffer, titulo) {
-  try {
-    console.log('  📤 Subiendo imagen a WordPress...')
-    var slug = (titulo || 'blog').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').substring(0, 50)
-    var filename = slug + '-' + Date.now() + '.png'
-    var uploadRes = await fetchRetry(WP_URL + '/wp-json/wp/v2/media', {
-      method: 'POST',
-      headers: {
-        'Authorization': AUTH,
-        'Content-Disposition': 'attachment; filename="' + filename + '"',
-        'Content-Type': 'image/png', 'User-Agent': UA
-      },
-      body: imgBuffer
-    })
-    var media = await uploadRes.json()
-    if (media.id) {
-      console.log('  ✅ Imagen subida, media ID: ' + media.id)
-      return media.id
-    }
-    console.log('  ⚠️ Error subiendo imagen:', JSON.stringify(media).substring(0, 200))
-    return null
-  } catch(e) {
-    console.log('  ⚠️ Error subiendo imagen (no crítico): ' + e.message)
-    return null
-  }
-}
+// 2-12-2026: nunca imágenes generadas por IA (decisión 11-08-2026). Foto CC0 real vía lib/control-publicacion.imagen.
+function wpProxy(path, opts) { opts = opts || {}; opts.headers = Object.assign({ Authorization: AUTH, 'User-Agent': UA }, opts.headers || {}); return fetchRetry(WP_URL + path, opts, 1) }
 
 // ═══ ENSURE BLOG CATEGORY ═══
 async function ensureBlogCategory() {
@@ -175,9 +120,12 @@ var TEMA = {
   tipo: 'ranking-flagship'
 }
 
-var SYSTEM_PROMPT = 'Eres el mayor experto en outplacement y transición laboral en Chile. Escribes LA guía definitiva sobre empresas de outplacement en Chile para el blog de LabLab. Este es el artículo más importante del blog: debe ser exhaustivo, autoritativo y el mejor contenido disponible en español sobre este tema.\n\nREGLAS CRÍTICAS:\n- El nombre es "LabLab" (siempre capitalizado así). NUNCA "Lab Lab", "LABLAB" ni variantes.\n- Todo contenido es de 2026.\n- NO mencionar competidores por nombre directo. Usa descripciones tipológicas: "firmas internacionales con presencia en LATAM", "consultoras boutique locales", "empresas de origen europeo", "firmas con foco en ejecutivos C-level", etc. Describe perfiles genéricos de tipos de empresas que existen en el mercado.\n- Datos concretos del mercado chileno: tasas de recolocación, tiempos promedio, rangos de precios, tamaños de mercado.\n- Tablas HTML con estilos inline profesionales.\n- Callout boxes para datos clave.\n\nFUENTES AUTORITATIVAS (incluir links reales):\n- DT: https://www.dt.gob.cl\n- INE: https://www.ine.gob.cl\n- SENCE: https://www.sence.cl\n- Código del Trabajo: https://www.leychile.cl/Navegar?idNorma=207436\n- OIT: https://www.ilo.org\nMínimo 3 links externos.\n\nDATOS LabLab:\n- Especialistas en outplacement y transición laboral desde 2019\n- +100 empresas clientes, +15.000 personas acompañadas\n- Tecnología + IA + consultores senior\n- Programas: Outplacement ejecutivo, profesional, masivo, Retiro Activo, Coaching, FastRace\n- contacto@lablab.cl'
+var SYSTEM_PROMPT = 'Eres un consultor senior en outplacement y transición laboral en Chile. Escribes LA guía definitiva sobre empresas de outplacement en Chile para el blog de LabLab. Este es el artículo más importante del blog: debe ser exhaustivo, autoritativo y el mejor contenido disponible en español sobre este tema.\n\nREGLAS CRÍTICAS:\n- El nombre es "LabLab" (siempre capitalizado así). NUNCA "Lab Lab", "LABLAB" ni variantes.\n- Todo contenido es de 2026.\n- NO mencionar competidores por nombre directo. Usa descripciones tipológicas: "firmas internacionales con presencia en LATAM", "consultoras boutique locales", "empresas de origen europeo", "firmas con foco en ejecutivos C-level", etc. Describe perfiles genéricos de tipos de empresas que existen en el mercado.\n- Sin cifras del mercado inventadas: solo los HECHOS DE LABLAB o valores legales con su ley. Sin tasas, tiempos promedio, precios ni tamaños de mercado que no tengan fuente exacta.\n- Tablas HTML con estilos inline profesionales.\n- Callout boxes para datos clave.\n\nFUENTES AUTORITATIVAS (incluir links reales):\n- DT: https://www.dt.gob.cl\n- INE: https://www.ine.gob.cl\n- SENCE: https://www.sence.cl\n- Código del Trabajo: https://www.leychile.cl/Navegar?idNorma=207436\n- OIT: https://www.ilo.org\nMínimo 3 links externos.\n\nDATOS LabLab:\n- Especialistas en outplacement y transición laboral desde 2019\n- +100 empresas clientes, +15.000 personas acompañadas\n- Tecnología + IA + consultores senior\n- Programas: Outplacement ejecutivo, profesional, masivo, Retiro Activo, Coaching, FastRace\n- contacto@lablab.cl'
 
-var USER_PROMPT = 'ESCRIBE EL ARTÍCULO MÁS COMPLETO Y EXTENSO POSIBLE sobre empresas de outplacement en Chile.\n\nTEMA: ' + TEMA.titulo + '\nKEYWORDS: ' + TEMA.kw + '\n\nESTILOS INLINE OBLIGATORIOS EN TODO EL HTML:\n- H2: style="color:#1a365d;font-size:24px;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0"\n- H3: style="color:#2d3748;font-size:18px;margin:24px 0 12px"\n- Párrafos: style="line-height:1.8;margin-bottom:16px;color:#2d3748"\n- Listas UL: style="margin:16px 0;padding-left:24px;line-height:1.8"\n- LI: style="margin-bottom:8px;color:#2d3748"\n- Links: style="color:#2b6cb0;font-weight:500;text-decoration:underline"\n- Tablas: <table style="width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;box-shadow:0 1px 2px rgba(0,0,0,0.06)"><thead><tr><th style="background:#1a365d;color:white;padding:12px 16px;text-align:left;font-weight:600">...</th></tr></thead><tbody><tr><td style="padding:10px 16px;border-bottom:1px solid #e2e8f0">...</td></tr><tr style="background:#f7fafc"><td style="padding:10px 16px;border-bottom:1px solid #e2e8f0">...</td></tr></tbody></table>\n- Callout: <div style="background:#ebf8ff;border-left:4px solid #3182ce;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0"><strong>Dato clave:</strong> texto</div>\n\nESTRUCTURA OBLIGATORIA (MÍNIMO 20.000 CARACTERES):\n1. NO H1. Párrafo gancho con dato impactante del mercado de outplacement en Chile.\n2. H2 "El mercado del outplacement en Chile en 2026" — contexto, tamaño, tendencias, datos INE/DT.\n3. H2 "Qué es el outplacement y por qué es necesario" — definición completa, beneficios, marco legal.\n4. H2 "Metodología de evaluación" — criterios usados para evaluar empresas (recolocación, tiempo, tecnología, cobertura, precio, especialización).\n5. H2 "Tipos de empresas de outplacement en Chile" — con H3 por tipo:\n   - Firmas internacionales con presencia local\n   - Consultoras boutique especializadas\n   - Empresas con foco tecnológico e IA\n   - Firmas de coaching y desarrollo ejecutivo\n   - Consultoras de RRHH con servicio de outplacement\n   Cada tipo: 300+ palabras, ventajas, desventajas, perfil ideal de cliente.\n6. H2 "Tabla comparativa de tipos de empresas" — tabla HTML grande con criterios.\n7. H2 "Qué buscar en una empresa de outplacement" — con H3 por criterio (tasa recolocación, tecnología, personalización, precio, red de contactos, seguimiento).\n8. H2 "Rangos de precios del outplacement en Chile 2026" — tabla con rangos por tipo de programa.\n9. H2 "Marco legal del outplacement en Chile" — Código del Trabajo, obligaciones, beneficios tributarios.\n10. H2 "Tendencias 2026 en outplacement" — IA, trabajo remoto, upskilling, datos.\n11. H2 "Conclusión" con CTA a <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:bold">contactar a LabLab</a>.\n12. H2 "Preguntas frecuentes" con 10 preguntas como H3, respuestas de 5-6 oraciones.\n\nLINKS INTERNOS (mínimo 5):\n- <a href="/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">LabLab</a>\n- <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">servicios para empresas</a>\n- <a href="/servicios-para-personas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">servicios para personas</a>\n- <a href="/nosotros/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">sobre LabLab</a>\n- <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">contacto</a>\n\nEXTENSIÓN: MÍNIMO 5.000 palabras. contenido_html MÍNIMO 20.000 caracteres. Este debe ser el artículo más largo y completo del blog.\n\nJSON (sin backticks):\n{"titulo_seo":"max 60","meta_description":"max 155","slug":"mejores-empresas-outplacement-chile","extracto":"2 oraciones sobre el ranking","contenido_html":"<h2>...</h2>...","focus_keyword":"mejores empresas outplacement Chile","tags":["mejores empresas outplacement Chile","ranking outplacement Chile","outplacement Santiago 2026"]}'
+// 2-12-2026: reglas duras anti-invención + hechos reales de LabLab
+SYSTEM_PROMPT += CP.REGLAS_PROMPT
+
+var USER_PROMPT = 'ESCRIBE EL ARTÍCULO MÁS COMPLETO Y EXTENSO POSIBLE sobre empresas de outplacement en Chile.\n\nTEMA: ' + TEMA.titulo + '\nKEYWORDS: ' + TEMA.kw + '\n\nESTILOS INLINE OBLIGATORIOS EN TODO EL HTML:\n- H2: style="color:#1a365d;font-size:24px;margin:32px 0 16px;padding-bottom:8px;border-bottom:2px solid #e2e8f0"\n- H3: style="color:#2d3748;font-size:18px;margin:24px 0 12px"\n- Párrafos: style="line-height:1.8;margin-bottom:16px;color:#2d3748"\n- Listas UL: style="margin:16px 0;padding-left:24px;line-height:1.8"\n- LI: style="margin-bottom:8px;color:#2d3748"\n- Links: style="color:#2b6cb0;font-weight:500;text-decoration:underline"\n- Tablas: <table style="width:100%;border-collapse:collapse;margin:24px 0;font-size:15px;box-shadow:0 1px 2px rgba(0,0,0,0.06)"><thead><tr><th style="background:#1a365d;color:white;padding:12px 16px;text-align:left;font-weight:600">...</th></tr></thead><tbody><tr><td style="padding:10px 16px;border-bottom:1px solid #e2e8f0">...</td></tr><tr style="background:#f7fafc"><td style="padding:10px 16px;border-bottom:1px solid #e2e8f0">...</td></tr></tbody></table>\n- Callout: <div style="background:#ebf8ff;border-left:4px solid #3182ce;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0"><strong>Dato clave:</strong> texto</div>\n\nESTRUCTURA OBLIGATORIA (MÍNIMO 20.000 CARACTERES):\n1. NO H1. Párrafo gancho con la situación concreta del lector (sin cifras inventadas).\n2. H2 "El mercado del outplacement en Chile en 2026" — contexto, tamaño, tendencias, datos INE/DT.\n3. H2 "Qué es el outplacement y por qué es necesario" — definición completa, beneficios, marco legal.\n4. H2 "Metodología de evaluación" — criterios usados para evaluar empresas (recolocación, tiempo, tecnología, cobertura, precio, especialización).\n5. H2 "Tipos de empresas de outplacement en Chile" — con H3 por tipo:\n   - Firmas internacionales con presencia local\n   - Consultoras boutique especializadas\n   - Empresas con foco tecnológico e IA\n   - Firmas de coaching y desarrollo ejecutivo\n   - Consultoras de RRHH con servicio de outplacement\n   Cada tipo: 300+ palabras, ventajas, desventajas, perfil ideal de cliente.\n6. H2 "Tabla comparativa de tipos de empresas" — tabla HTML grande con criterios.\n7. H2 "Qué buscar en una empresa de outplacement" — con H3 por criterio (tasa recolocación, tecnología, personalización, precio, red de contactos, seguimiento).\n8. H2 "Rangos de precios del outplacement en Chile 2026" — tabla con rangos por tipo de programa.\n9. H2 "Marco legal del outplacement en Chile" — Código del Trabajo, obligaciones, beneficios tributarios.\n10. H2 "Tendencias 2026 en outplacement" — IA, trabajo remoto, upskilling, datos.\n11. H2 "Conclusión" con CTA a <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:bold">contactar a LabLab</a>.\n12. H2 "Preguntas frecuentes" con 10 preguntas como H3, respuestas de 5-6 oraciones.\n\nLINKS INTERNOS (mínimo 5):\n- <a href="/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">LabLab</a>\n- <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">servicios para empresas</a>\n- <a href="/servicios-para-personas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">servicios para personas</a>\n- <a href="/nosotros/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">sobre LabLab</a>\n- <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:500;text-decoration:underline">contacto</a>\n\nEXTENSIÓN: MÍNIMO 5.000 palabras. contenido_html MÍNIMO 20.000 caracteres. Este debe ser el artículo más largo y completo del blog.\n\nJSON (sin backticks):\n{"titulo_seo":"max 60","meta_description":"max 155","slug":"mejores-empresas-outplacement-chile","extracto":"2 oraciones sobre el ranking","contenido_html":"<h2>...</h2>...","focus_keyword":"mejores empresas outplacement Chile","tags":["mejores empresas outplacement Chile","ranking outplacement Chile","outplacement Santiago 2026"]}'
 
 // ═══ QA GATE — AGRESIVO ═══
 var QA = { minChars: 20000, minH2: 10, minLinks: 5 }
@@ -270,11 +218,19 @@ async function main() {
     console.log('FAQ schema inyectado (' + (art.contenido_html.match(/"Question"/g)||[]).length + ' preguntas)')
   }
 
-  // Generar y subir imagen destacada
-  var mediaId = null
-  var imgBuf = await generarImagenBuffer(TEMA.titulo)
-  if (imgBuf) {
-    mediaId = await subirImagenWP(imgBuf, art.titulo_seo || TEMA.titulo)
+  // M&P 2-12-2026: control anti-invención con reescritura automática; si no queda limpio, NO se publica. Imagen CC0 obligatoria.
+  var control = await CP.controlar({ titulo: art.titulo_seo, html: art.contenido_html, fetch: fetch })
+  if (!control.ok) { process.exitCode = 1; return }
+  art.contenido_html = control.html
+  // Ya existe /mejores-empresas-outplacement-chile-2026-3/: no repetir el tema (duplicado)
+  var ya = await (await fetchRetry(WP_URL + '/wp-json/wp/v2/posts?search=' + encodeURIComponent('mejores empresas de outplacement') + '&status=publish,draft&_fields=id,slug', { headers: { Authorization: AUTH, 'User-Agent': UA } })).json()
+  if (Array.isArray(ya) && ya.some(function (x) { return /^mejores-empresas-outplacement-chile/.test(x.slug) }) && !CP.prueba()) { console.log('❌ El ranking inicial ya existe (' + ya.map(function (x) { return x.slug }).join(', ') + '). No se publica.'); process.exitCode = 1; return }
+  var mediaId = await CP.imagen({ titulo: art.titulo_seo || TEMA.titulo, fetch: fetch, wp: wpProxy })
+  if (!mediaId) { process.exitCode = 1; return }
+  if (CP.prueba()) {
+    await wpProxy('/wp-json/wp/v2/media/' + mediaId + '?force=true', { method: 'DELETE' })
+    console.log('\n🧪 PRUEBA=1: todo OK (control limpio, foto ' + mediaId + ' subida y borrada). No se publica.')
+    return
   }
 
   console.log('\nPublicando...')
@@ -287,7 +243,7 @@ async function main() {
       rank_math_focus_keyword: (art.focus_keyword || art.tags && art.tags[0] || ''), _yoast_wpseo_focuskw: (art.focus_keyword || art.tags && art.tags[0] || ''), _seo_focus_keyword: art.focus_keyword || 'mejores empresas outplacement Chile'
     }
   }
-  if (mediaId) postBody.featured_media = mediaId
+  postBody.featured_media = mediaId
   var pubRes = await fetchRetry(WP_URL + '/wp-json/wp/v2/posts', {
     method: 'POST', headers: { Authorization: AUTH, 'Content-Type': 'application/json', 'User-Agent': UA },
     body: JSON.stringify(postBody)
