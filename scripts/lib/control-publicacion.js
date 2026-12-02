@@ -16,8 +16,9 @@ var REGLAS_PROMPT = C.REGLAS_PROMPT +
 function revisarLabLab(html) {
   var t = C.texto(html), out = []
   if (/(pago|cobro|modalidad|trabaj\w*|cobra\w*)\s+a\s+[ée]xito|\ba\s+[ée]xito\b/i.test(t)) out.push({ tipo: 'a éxito', frase: (t.match(/.{0,60}a [ée]xito.{0,60}/i) || [''])[0] })
-  if (/\b1[0-9]\s+años\s+de\s+(experiencia|trayectoria)/i.test(t) && /LabLab/.test((t.match(/.{0,80}\b1[0-9]\s+años\s+de\s+(experiencia|trayectoria).{0,80}/i) || [''])[0])) out.push({ tipo: 'antigüedad falsa', frase: (t.match(/.{0,80}\b1[0-9]\s+años\s+de\s+(experiencia|trayectoria).{0,80}/i) || [''])[0] })
-  if (/otras consultoras<\/t[hd]>|<t[hd][^>]*>\s*otras consultoras|Firma Internacional|Consultora Local/i.test(html)) out.push({ tipo: 'comparación contra otras consultoras', frase: 'tabla o ranking contra «otras consultoras» / «Firma Internacional»' })
+  var ant = t.match(/LabLab[^.]{0,80}\b(1[0-9]|[2-9][0-9])\s+años|\b(1[0-9]|[2-9][0-9])\s+años\s+de\s+(experiencia|trayectoria)[^.]{0,40}LabLab/)
+  if (ant) out.push({ tipo: 'antigüedad falsa (LabLab es de 2019)', frase: ant[0] })
+  if (/otras consultoras<\/t[hd]>|<t[hd][^>]*>\s*otras consultoras/i.test(html) || /Firma Internacional Reconocida|Consultora Local [A-Z]/.test(html)) out.push({ tipo: 'comparación contra otras consultoras', frase: 'tabla o ranking contra «otras consultoras» / «Firma Internacional»' })
   return out
 }
 

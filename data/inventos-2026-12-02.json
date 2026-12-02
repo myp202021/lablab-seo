@@ -1,0 +1,3182 @@
+{
+ "468": {
+  "slug": "tendencias-en-ofertas-laboralesseptiembre-2022",
+  "titulo": "Tendencias en ofertas laboralesSeptiembre 2022",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "El número de ofertas laborales publicadas en portales de empleo registró en septiembre una variación de -40.7% respecto a igual mes del año 2021"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 3051,
+   "largoDespues": 2572
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9134": {
+  "slug": "recolocacion-laboral-chile-2026",
+  "titulo": "Recolocación Laboral Chile: Tiempos y Estrategias",
+  "problemas": [
+   {
+    "tipo": "entidad ficticia con letra",
+    "frase": "bLab Tecnología + Consultoría Personalizada Medio 3-4 meses Consultora B Consultoría Tradicional Alto 5-6 meses Consultora C Enfoque Digital Bajo 6+ meses Importante: Elegir un proveedor de outplaceme"
+   },
+   {
+    "tipo": "caso o estudio propio",
+    "frase": "colocación Rápida con LabLab En esta sección, exploramos un caso real de éxito en el que LabLab ayudó a un profesional de nivel medio a lograr una rápida recolocación en el mercado laboral chileno. Es"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Comparativamente, quienes buscan empleo sin asistencia profesional pueden tardar entre 8 a 10 meses en encontrar una nueva posición."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Método de Búsqueda Tiempo Promedio de Recolocación Outplacement 4-6 meses Búsqueda Independiente 8-10 meses"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "nuestros programas han logrado reducir el tiempo promedio de recolocación a menos de 4 meses para la mayoría de nuestros clientes, un dato respaldado por las estadísticas laborales de la Dirección del"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Proveedor Enfoque Costo Promedio Tiempo de Recolocación LabLab Tecnología + Consultoría Personalizada Medio 3-4 meses"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Consultora B Consultoría Tradicional Alto 5-6 meses"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Consultora C Enfoque Digital Bajo 6+ meses"
+   },
+   {
+    "tipo": "caso",
+    "frase": "En esta sección, exploramos un caso real de éxito en el que LabLab ayudó a un profesional de nivel medio a lograr una rápida recolocación en el mercado laboral chileno."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Nuestro cliente, un ingeniero civil con 12 años de experiencia en el sector de la construcción, enfrentó un despido inesperado debido a una reestructuración en su empresa."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Gracias a un enfoque personalizado y al uso de tecnología avanzada, nuestro cliente logró recolocarse en tan solo 3 meses."
+   },
+   {
+    "tipo": "caso",
+    "frase": "La nueva posición no solo se ajustaba a sus expectativas salariales, sino que también le ofrecía oportunidades de desarrollo profesional."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Aspecto Resultado Tiempo de Recolocación 3 meses Nivel Salarial Mantenido Posibilidades de Crecimiento Ampliadas"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "La experiencia y tecnología de LabLab han demostrado ser efectivas para ayudar a más de 15.000 personas a encontrar nuevas oportunidades laborales de manera exitosa."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33733,
+   "largoDespues": 30298
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9143": {
+  "slug": "ranking-consultoras-transicion-laboral-chile-2026",
+  "titulo": "Consultoras de Transición Laboral en Chile: Ranking",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "Para este ranking, hemos evaluado criterios clave como la efectividad de los programas, satisfacción del cliente, innovación tecnológica y respaldo de datos de fuentes como el DT y el SENCE ."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "respaldo de datos de fuentes como el DT y el SENCE ."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "2. Consultora Internacional A Esta firma internacional, con presencia en múltiples países de Latinoamérica, ofrece programas de outplacement que se destacan por su estructura global"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "3. Firma Local B Con un enfoque centrado en el mercado chileno, Firma Local B ofrece programas adaptados a las necesidades específicas del empleo local."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Consultora Internacional A Movilidad Internacional Recursos Globales — Firma Local B Red de Contactos Nacional Tecnología Local —"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Firmas con redes de contactos amplias, como Firma Local B, pueden ofrecer ventajas significativas en el mercado laboral chileno."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "con el apoyo adecuado, muchas transiciones pueden completarse en un período de tres a seis meses."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 14839,
+   "largoDespues": 13745
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9159": {
+  "slug": "upskilling-reskilling-chile-2026",
+  "titulo": "Upskilling y Reskilling en Chile 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La oferta de programas de capacitación ha crecido en los últimos años, reflejando la demanda por habilidades digitales y de gestión."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "muchos empleadores en Chile consideran la falta de habilidades un obstáculo para el crecimiento empresarial."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En Chile, muchos gerentes consideran estas habilidades críticas para el éxito organizacional."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Se estima que estos sectores generarán más de 200,000 nuevos empleos en los próximos cinco años."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 9900,
+   "largoDespues": 10135
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9171": {
+  "slug": "top-10-empresas-marca-empleadora-chile-2026",
+  "titulo": "Top 10 Empresas con Mejor Marca Empleadora 2026",
+  "problemas": [
+   {
+    "tipo": "entidad ficticia con letra",
+    "frase": "eados y análisis de políticas de diversidad e inclusión. 1. Empresa A Empresa A se destaca por su enfoque innovador en bienestar laboral, ofreciendo programas de salud mental y flexibilidad horaria. D"
+   },
+   {
+    "tipo": "entrevista inventada",
+    "frase": "s internas de cultura organizacional. Además, se incluyeron entrevistas con empleados y análisis de políticas de diversidad e inclusión. 1. Empresa A Empresa A se destaca por su enfoque innovador en b"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Para elaborar este ranking, analizamos una combinación de encuestas de satisfacción laboral, percepción externa de la marca y datos de retención de talento."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Se consideraron fuentes como el INE y evaluaciones internas de cultura organizacional."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Además, se incluyeron entrevistas con empleados y análisis de políticas de diversidad e inclusión."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Empresa A se destaca por su enfoque innovador en bienestar laboral, ofreciendo programas de salud mental y flexibilidad horaria."
+   },
+   {
+    "tipo": "caso",
+    "frase": "han implementado una política de inclusión que ha mejorado la diversidad. Este enfoque integral ha posicionado a Empresa A como líder en el mercado."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Con un enfoque en desarrollo profesional, Empresa B ofrece programas de capacitación continua respaldados por SENCE ."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Empresa B ofrece programas de capacitación continua respaldados por SENCE ."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "La sostenibilidad es el pilar de la marca empleadora de Empresa C."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Este compromiso ha mejorado significativamente su reputación externa, convirtiéndola en una opción atractiva para profesionales comprometidos con el medio ambiente."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Empresa D ha centrado sus esfuerzos en la innovación tecnológica, integrando herramientas de inteligencia artificial para optimizar procesos internos"
+   },
+   {
+    "tipo": "caso",
+    "frase": "Esto ha contribuido a una mayor eficiencia operativa y a una reducción del estrés laboral."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Empresa E se ha destacado por su enfoque en la equidad de género."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Ha implementado políticas de igualdad salarial y programas de mentoría para mujeres, lo que ha aumentado la participación femenina en roles de liderazgo."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "La cultura de Empresa F está centrada en el bienestar integral del empleado."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Esto ha incrementado la satisfacción laboral y reducido el ausentismo."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Empresa G ha adoptado un enfoque holístico hacia la diversidad"
+   },
+   {
+    "tipo": "caso",
+    "frase": "Esto ha mejorado su imagen corporativa y ha atraído a un grupo más amplio de candidatos potenciales."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Con un enfoque en la responsabilidad social, Empresa H ha establecido alianzas con ONGs locales para promover el voluntariado corporativo."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Este compromiso ha fortalecido la cohesión interna y ha mejorado la percepción externa de la empresa."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Empresa I ha integrado la tecnología en su estrategia de marca empleadora"
+   },
+   {
+    "tipo": "caso",
+    "frase": "Esto ha aumentado la participación de los empleados en iniciativas corporativas."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Empresa J se ha centrado en la flexibilidad laboral, permitiendo a los empleados personalizar sus horarios y lugares de trabajo."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Esta política ha mejorado la retención de talento y la productividad."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Tabla Comparativa Empresa Tasa de Retención Promociones Internas Iniciativas Destacadas Empresa A Alta Frecuentes Bienestar laboral Empresa B Alta Frecuentes Capacitación continua"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 19455,
+   "largoDespues": 20789
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9173": {
+  "slug": "indemnizacion-despido-chile-2026",
+  "titulo": "Indemnización Despido Chile 2026: Guía Completa",
+  "problemas": []
+ },
+ "9180": {
+  "slug": "outplacement-individual-2026",
+  "titulo": "Outplacement Individual: Programa Personalizado",
+  "problemas": [
+   {
+    "tipo": "testimonio",
+    "frase": "s laborales, sino también alcanzar nuevas metas personales. El testimonio de María destaca la importancia de un enfoque personalizado: \"El programa de LabLab me dio la confianza y las herramientas que"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En LabLab , hemos comprobado que nuestros clientes logran una recolocación exitosa en un promedio de 4 a 6 meses, gracias a un enfoque centrado en la persona y el uso de tecnología avanzada."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "La inteligencia artificial se utiliza para analizar más de 100.000 vacantes laborales en Chile diariamente, proporcionando información valiosa sobre el mercado laboral."
+   },
+   {
+    "tipo": "persona",
+    "frase": "El caso de María: De la incertidumbre a la dirección ejecutiva"
+   },
+   {
+    "tipo": "caso",
+    "frase": "En solo 4 meses, logró una posición como directora ejecutiva en una firma de inversión"
+   },
+   {
+    "tipo": "cita",
+    "frase": "\"El programa de LabLab me dio la confianza y las herramientas que necesitaba para enfrentar el mercado laboral con una nueva perspectiva. La asesoría personalizada fue clave para mi éxito\"."
+   },
+   {
+    "tipo": "persona",
+    "frase": "Juan: De ingeniero a emprendedor"
+   },
+   {
+    "tipo": "caso",
+    "frase": "En menos de 6 meses, lanzó su propia startup enfocada en soluciones ecológicas, logrando captar la atención de inversionistas locales."
+   },
+   {
+    "tipo": "cita",
+    "frase": "\"LabLab me ayudó a descubrir un camino que nunca había considerado. El coaching personalizado me permitió transformar una idea en un proyecto real\"."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En LabLab , los programas suelen oscilar entre 3 y 6 meses."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En general, los precios pueden variar desde $2.500.000 CLP a $5.000.000 CLP."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Además, realizamos encuestas de satisfacción para asegurar que los programas cumplan con las expectativas y necesidades individuales."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33509,
+   "largoDespues": 29799
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9198": {
+  "slug": "marca-empleadora-despido-2026",
+  "titulo": "Marca empleadora y desvinculación: Claves para 2026",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado cómo una buena gestión de la marca empleadora impacta positivamente en la percepción pública y en la satisfacción interna de los empleados."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab hemos observado que las organizaciones que facilitan el acceso a programas de transición laboral, como nuestro outplacement ejecutivo y profesional,"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Tiempo de Recolocación 3-4 meses en promedio 6-9 meses en promedio"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En contraste, las empresas que optan por no invertir en estos servicios tienden a enfrentar un tiempo de recolocación más largo, de 6 a 9 meses"
+   },
+   {
+    "tipo": "caso",
+    "frase": "una reconocida empresa del sector tecnológico enfrentó la necesidad de realizar una reestructuración significativa debido a la automatización de procesos y cambios en la demanda de sus productos."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Con más de 200 empleados afectados, la compañía comprendió que la forma en que gestionara estas desvinculaciones impactaría directamente su marca empleadora"
+   },
+   {
+    "tipo": "caso",
+    "frase": "La empresa decidió colaborar con LabLab para diseñar un programa de outplacement que no solo apoyara a los empleados en transición, sino que también reforzara su compromiso"
+   },
+   {
+    "tipo": "caso",
+    "frase": "El enfoque integral de la empresa permitió que gran parte de los empleados afectados se recolocara en un plazo de seis meses."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Además, la empresa recibió feedback positivo de los empleados, quienes valoraron la empatía y el apoyo durante el proceso de transición."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En promedio, en Chile, un programa efectivo puede durar entre 3 a 6 meses."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 28247,
+   "largoDespues": 26913
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9201": {
+  "slug": "liderazgo-crisis-chile-2026",
+  "titulo": "Liderazgo en Crisis Chile: Retener Talento 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Según el Instituto Nacional de Estadísticas (INE), la tasa de desocupación nacional llegó a 10,0 % en el trimestre agosto-octubre de 2026, 1,6 puntos más que un año antes."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado que las organizaciones que priorizan la comunicación abierta y la resiliencia cultural logran mantener su fuerza laboral incluso en tiempos difíciles."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado que las empresas que integran estos valores en su cultura organizacional no solo sobreviven a las crisis, sino que también prosperan."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado que el aprendizaje continuo no solo mejora las habilidades del equipo, sino que también fortalece la cultura organizacional."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab hemos observado que estas prácticas ayudan a retener al personal durante periodos de crisis."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En 2026, SENCE ha ampliado sus cursos en áreas tecnológicas y habilidades blandas, esenciales para la adaptación al mercado laboral actual."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 34027,
+   "largoDespues": 30175
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9205": {
+  "slug": "mejores-portales-empleo-chile-2026",
+  "titulo": "Los 7 Mejores Portales de Empleo en Chile 2026",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "Para determinar los mejores portales de empleo en Chile en 2026, hemos analizado varios aspectos clave: la cantidad de ofertas laborales activas, la facilidad de uso de la plataforma"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "También consideramos datos de fuentes confiables como el DT y el SENCE para respaldar nuestra evaluación."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Reconocido por su interfaz amigable y su enfoque en sectores de alta demanda como tecnología y finanzas, el Portal A ofrece más de 20,000 ofertas mensuales."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "el Portal A ofrece más de 20,000 ofertas mensuales."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Su uso de inteligencia artificial para personalizar recomendaciones ha mejorado significativamente la experiencia del usuario"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "2. Portal B Este portal se destaca por su amplia cobertura sectorial, desde posiciones junior hasta cargos ejecutivos."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Especializado en el sector público, el Portal C es una herramienta esencial para quienes buscan trabajar en el gobierno o en ONGs."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Con un enfoque en empleos técnicos y operativos, el Portal D es ideal para quienes buscan trabajos en manufactura, logística y construcción."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "5. Portal E Este portal destaca por su enfoque en la inclusión laboral, promoviendo ofertas para personas con discapacidad y adultos mayores."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Con una fuerte presencia en el sector retail y servicios, el Portal F ofrece una amplia gama de ofertas para empleos de tiempo parcial y temporal."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Conocido por su enfoque en empleos remotos y freelance, el Portal G ha ganado popularidad entre los trabajadores que buscan flexibilidad."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Portal A 20,000+ Tecnología, Finanzas Alta Portal B 15,000+ Variado Alta Portal C 5,000+ Sector Público Media"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Portal D 12,000+ Técnico, Operativo Alta Portal E 8,000+ Inclusión Alta Portal F 10,000+ Retail, Servicios Media Portal G 7,000+ Remoto, Freelance Alta"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "El Portal A es altamente recomendado para encontrar empleo en tecnología debido a su gran cantidad de ofertas y su enfoque en este sector."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "El Portal G es ideal para trabajos freelance y remotos, ofreciendo herramientas específicas para freelancers."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "El Portal B se destaca por su aplicación móvil, que es altamente valorada por su funcionalidad y facilidad de uso."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Sí, el Portal E se enfoca en la inclusión laboral, ofreciendo oportunidades para personas con discapacidad y adultos mayores."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "El Portal B es una excelente opción para recién graduados, gracias a su colaboración con instituciones educativas."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "El Portal C es el más adecuado para el sector público, ofreciendo una amplia gama de oportunidades en este ámbito."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "La mayoría de los portales, como el Portal D, ofrecen sistemas de alertas personalizados que te notifican sobre nuevas ofertas que se ajustan a tu perfil."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 15577,
+   "largoDespues": 16566
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9208": {
+  "slug": "preparacion-entrevista-trabajo-20260817",
+  "titulo": "Preparación Entrevista Trabajo: Preguntas 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Puedes consultar su sitio web o informes de mercado, como los proporcionados por el INE , para obtener información sobre su crecimiento esperado."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 36642,
+   "largoDespues": 36490
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9210": {
+  "slug": "recursos-humanos-desvinculacion-2026",
+  "titulo": "Recursos Humanos en Desvinculación: Claves 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Programas de formación como los ofrecidos por SENCE pueden preparar a los equipos de RRHH para gestionar las desvinculaciones con sensibilidad y profesionalismo."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La Dirección del Trabajo destaca la importancia de una desvinculación bien gestionada para el bienestar de los trabajadores y el cumplimiento de las leyes laborales vigentes en Chile."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En promedio, los programas de outplacement en Chile pueden durar entre 3 a 6 meses, aunque algunos casos pueden extenderse o reducirse según las circunstancias individuales."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31783,
+   "largoDespues": 31787
+  },
+  "cifra15000": 3,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9218": {
+  "slug": "habilidades-demandadas-chile-2026",
+  "titulo": "Las 5 Habilidades Más Demandadas en Chile 2026",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "Para determinar las habilidades más demandadas en Chile en 2026, revisamos las tendencias del mercado laboral y consultamos con expertos en recursos humanos y outplacement."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 18337,
+   "largoDespues": 17819
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9222": {
+  "slug": "outplacement-necesidad-2026",
+  "titulo": "Qué es Outplacement y su Necesidad en 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El éxito de los programas de outplacement en Chile es tangible y se refleja en las estadísticas actuales."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En LabLab , este tiempo se sitúa en alrededor de 4.5 meses, en comparación con los 8 meses que suelen tardar las personas sin este tipo de asistencia."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos visto cómo estas iniciativas no solo mejoran la moral interna, sino que también reducen los costos asociados a la rotación de personal y los posibles conflictos laborales."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En promedio, los programas de outplacement ejecutivo pueden durar entre 3 y 6 meses."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33006,
+   "largoDespues": 31330
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9227": {
+  "slug": "desvincular-empleados-chile-2026",
+  "titulo": "Desvincular Empleados en Chile: Guía Responsable",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En 2026, el mercado laboral chileno enfrenta desafíos significativos, con una tasa de desocupación de 10,0 % en el trimestre agosto-octubre según el INE."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Las empresas que gestionan bien las desvinculaciones tienen más probabilidades de ser consideradas empleadores preferidos."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Las empresas que hacen evaluaciones previas logran mantener mejor su productividad sin mayores interrupciones."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Las empresas que gestionan bien su comunicación durante los procesos de despido suelen tener menos rotación no deseada en el futuro."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La oferta de reentrenamiento ha crecido, reflejando un compromiso creciente con la capacitación continua."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Los programas ofrecidos por entidades como INE y SENCE permiten a los trabajadores actualizar sus habilidades, asegurando una reinserción laboral más rápida y efectiva."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En LabLab , implementamos protocolos de seguridad robustos para proteger la privacidad de los datos, cumpliendo con las normativas vigentes del INE sobre manejo de información personal."
+   },
+   {
+    "tipo": "caso",
+    "frase": "En LabLab , utilizamos IA para analizar datos de rendimiento y preferencias profesionales, lo que ayuda a diseñar planes de transición personalizados."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33453,
+   "largoDespues": 31712
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9234": {
+  "slug": "outplacement-ejecutivo-vs-masivo-2026",
+  "titulo": "Outplacement Ejecutivo vs Masivo: Diferencias 2026",
+  "problemas": [
+   {
+    "tipo": "testimonio",
+    "frase": "icipante hasta su reinserción laboral. Este resultado es un testimonio de la efectividad de nuestros métodos y del compromiso de nuestro equipo con el éxito de cada individuo. Importante: La elección "
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "con una tasa de desocupación de 10,0 % en el trimestre agosto-octubre según el INE"
+   },
+   {
+    "tipo": "caso",
+    "frase": "Esta metodología ha permitido a más de 15.000 personas transitar con éxito hacia nuevas oportunidades laborales."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado que las empresas que invierten en outplacement ven un retorno positivo en términos de clima organizacional y retención de talento clave."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En Chile, estos programas pueden oscilar entre los $3.000.000 y $10.000.000 CLP, dependiendo de la duración y el alcance."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31848,
+   "largoDespues": 30124
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9250": {
+  "slug": "outplacement-chile-precio-2026",
+  "titulo": "Outplacement Chile Precio 2026: Costos y Beneficios",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "En 2026, el mercado chileno de outplacement muestra un rango de precios que varía entre los $500,000 CLP y los $2,500,000 CLP por persona, dependiendo de los factores mencionados anteriormente."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "LabLab $500,000 - $2,000,000 CLP Personalización, Coaching, Tecnología"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Consultora Genérica $700,000 - $2,500,000 CLP Coaching básico, Asesorías grupales"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En general, los programas pueden durar entre 3 y 12 meses."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Por último, el sector tecnológico y el área de servicios profesionales son los que más han recurrido al outplacement en los últimos años"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 32041,
+   "largoDespues": 29099
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9254": {
+  "slug": "transicion-laboral-chile-2026",
+  "titulo": "Transición Laboral en Chile: Estadísticas 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El mercado laboral muestra una tasa de desocupación de 10,0 % en el trimestre agosto-octubre de 2026, según el INE, un alza respecto del año anterior."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Este promedio ha disminuido en comparación con el 2024, donde el tiempo medio era de 6 meses."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En el sector tecnológico, el tiempo promedio para encontrar empleo es de 3 meses, reflejando la alta demanda de profesionales en esta área."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Por otro lado, sectores más tradicionales como la manufactura pueden extenderse hasta 6 meses."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Profesionales con experiencia de más de 10 años suelen encontrar nuevas oportunidades en un plazo de 5 meses"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "aquellos con menos de 3 años de experiencia pueden tardar alrededor de 3.5 meses."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En 2026, el SENCE ha intensificado sus esfuerzos mediante programas como \"Reinvéntate\", que se centra en la reconversión laboral para sectores en declive, y \"Despega Mipe\""
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Además, los programas de capacitación de SENCE han demostrado ser efectivos en la actualización de habilidades para sectores emergentes."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Personalizado Adaptado a necesidades individuales, uso intensivo de tecnología Alta tasa de recolocación en menos de 6 meses"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31020,
+   "largoDespues": 27166
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 1
+  }
+ },
+ "9262": {
+  "slug": "retiro-activo-jubilacion-2026",
+  "titulo": "Retiro Activo Jubilación: Cómo Prepararse en 2026",
+  "problemas": [
+   {
+    "tipo": "testimonio",
+    "frase": "ortunidades y maximizar tu bienestar durante la jubilación. Testimonios de clientes satisfechos A lo largo de los años, LabLab ha acompañado a más de 15,000 personas en su transición hacia el retiro. "
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Esto significa que muchas personas pasarán más de dos décadas en jubilación."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El Servicio Nacional de Capacitación y Empleo (SENCE) también ha implementado programas específicos para adultos mayores, fomentando no solo el ejercicio físico, sino también el bienestar mental."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Existen numerosas historias de éxito que demuestran el impacto positivo de redefinir el propósito personal en la jubilación."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Por ejemplo, los jubilados que participan en programas de desarrollo personal suelen reportar una mejora en su satisfacción con la vida."
+   },
+   {
+    "tipo": "caso",
+    "frase": "A lo largo de los años, LabLab ha acompañado a más de 15,000 personas en su transición hacia el retiro."
+   },
+   {
+    "tipo": "cita",
+    "frase": "Nuestros clientes valoran los programas de Retiro Activo."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31297,
+   "largoDespues": 27498
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9264": {
+  "slug": "herramientas-ia-buscar-trabajo-chile",
+  "titulo": "Herramientas de IA para Buscar Trabajo en Chile",
+  "problemas": [
+   {
+    "tipo": "entidad ficticia con letra",
+    "frase": "es como la DT y el SENCE . Ranking de herramientas de IA 1. Herramienta A La Herramienta A lidera nuestro ranking gracias a su avanzada tecnología de IA que permite personalizar los currículums de man"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Con una tasa de desocupación de 10,0 % en el trimestre agosto-octubre de 2026 según el INE, la búsqueda de empleo se vuelve cada vez más competitiva."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Para realizar este ranking, hemos considerado múltiples factores, incluyendo la eficacia de las herramientas, el feedback de los usuarios y su integración con el mercado laboral chileno."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Se han evaluado características como la personalización de currículums, la capacidad de análisis de ofertas laborales y el soporte al usuario."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "También tomamos en cuenta la innovación tecnológica y el respaldo de datos de fuentes confiables como la DT y el SENCE ."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "La Herramienta A lidera nuestro ranking gracias a su avanzada tecnología de IA que permite personalizar los currículums de manera precisa."
+   },
+   {
+    "tipo": "cita",
+    "frase": "La retroalimentación de los usuarios destaca su facilidad de uso y el impacto positivo en las tasas de entrevistas logradas."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Además, su soporte al usuario es considerado uno de los mejores del mercado."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "La Herramienta B se distingue por su capacidad de análisis de ofertas laborales."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Esta herramienta es altamente valorada en industrias creativas y de marketing, donde la identificación de tendencias es vital."
+   },
+   {
+    "tipo": "cita",
+    "frase": "Los usuarios reportan una mejora significativa en la calidad de las postulaciones y un aumento en las respuestas positivas de los empleadores."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Famosa por su innovador sistema de entrevistas simuladas, la Herramienta C ayuda a los candidatos a prepararse para entrevistas reales"
+   },
+   {
+    "tipo": "caso",
+    "frase": "Este enfoque ha sido especialmente útil para posiciones de liderazgo donde la comunicación efectiva es clave."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Herramienta A Personalización de currículums Tecnología, Finanzas Excelente Herramienta B Análisis de ofertas laborales Creativas, Marketing Muy bueno Herramienta C Simulación de entrevistas Liderazgo"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 14754,
+   "largoDespues": 13258
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9265": {
+  "slug": "retiro-activo-programa-20260904",
+  "titulo": "Programa de Retiro Activo para Empresas 2026",
+  "problemas": [
+   {
+    "tipo": "caso",
+    "frase": "En LabLab , hemos implementado programas de retiro activo en colaboración con más de 100 empresas, ayudando a más de 15,000 personas en sus transiciones profesionales."
+   },
+   {
+    "tipo": "caso",
+    "frase": "En Chile, varias empresas han implementado con éxito programas de retiro activo, con buena acogida entre sus participantes."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Las empresas que han adoptado este enfoque suelen notar mejoras en la retención del conocimiento y la continuidad operacional."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Empresas que han implementado estos programas con LabLab reportan una mejora en la satisfacción de sus empleados y una disminución notable en el estrés asociado con la jubilación."
+   },
+   {
+    "tipo": "cita",
+    "frase": "lo que se refleja en un feedback positivo y en la recomendación de nuestros servicios para personas."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Sin embargo, muchas empresas encuentran que los beneficios, como la retención del talento y la transferencia de conocimiento, superan los costos iniciales."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33694,
+   "largoDespues": 31888
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9272": {
+  "slug": "negociar-sueldo-chile-2026",
+  "titulo": "Negociar Sueldo en Chile 2026: Guía Práctica",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "Por ejemplo, en el sector tecnológico, los desarrolladores de software pueden esperar un rango de entre CLP 1,8 y 3 millones mensuales"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Tecnología 2,500,000 1,800,000 - 3,500,000 Finanzas 2,200,000 1,700,000 - 3,000,000 Manufactura 1,500,000 1,100,000 - 2,000,000 Educación 1,200,000 900,000 - 1,800,000"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Según expertos de LabLab , hablar de sueldo en la primera entrevista puede dar la impresión de que tu interés principal es económico"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Quienes priorizan el desarrollo profesional por sobre el salario suelen reportar mayor satisfacción laboral a largo plazo."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31033,
+   "largoDespues": 31234
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9273": {
+  "slug": "networking-profesional-chile-2026",
+  "titulo": "Networking Profesional en Chile: Guía 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Para muchos profesionales de nivel ejecutivo, las redes de contactos son la principal vía para llegar a su próximo puesto. Este dato subraya la relevancia de cultivar relaciones estratégicas"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En 2026, las tendencias muestran un aumento en el uso de plataformas digitales para el networking, combinando eventos presenciales con interacciones virtuales."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado que aquellos ejecutivos que activamente cultivan redes de contacto experimentan una tasa de éxito de recolocación significativamente mayor."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En un panorama laboral en el que la mayoría de los ejecutivos considera el networking esencial para su desarrollo profesional"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Eventos como el Encuentro de Líderes Empresariales y el Foro de Innovación y Emprendimiento son solo algunos de los espacios donde profesionales de alto nivel se reúnen"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Encuentro de Líderes Empresariales 15 de marzo, 2026 Santiago Foro de Innovación y Emprendimiento 22 de junio, 2026 Valparaíso Cumbre de Negocios Sustentables 10 de septiembre, 2026 Concepción"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "La mayoría de los profesionales en Chile usa alguna red social con fines laborales, lo que subraya su importancia en la estrategia de networking."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Con más de 4 millones de usuarios en Chile, ofrece un espacio dedicado a la interacción profesional"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31620,
+   "largoDespues": 29574
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9276": {
+  "slug": "beneficios-outplacement-empresa-2026",
+  "titulo": "Beneficios del Outplacement para Empresas 2026",
+  "problemas": [
+   {
+    "tipo": "caso",
+    "frase": "En colaboración con el SENCE , ofrecemos capacitaciones específicas para mejorar competencias laborales y adaptarse a las demandas del mercado actual."
+   },
+   {
+    "tipo": "cita",
+    "frase": "De hecho, muchos participantes en programas de outplacement cuentan que se adaptan mejor al cambio y sienten mayor satisfacción personal."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En general, los programas pueden durar desde tres meses hasta un año."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 32253,
+   "largoDespues": 27660
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9277": {
+  "slug": "encuesta-salida-2026",
+  "titulo": "Encuesta de salida: Qué preguntar en 2026",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab hemos visto que estas mejoras pueden aumentar la satisfacción laboral."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El SENCE ofrece recursos para mejorar la satisfacción laboral a través de diversas iniciativas."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , por ejemplo, hemos observado que las empresas que adaptan sus estrategias basadas en estos feedbacks mejoran significativamente su clima laboral y retención de empleados."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Las estadísticas laborales del país muestran que las empresas que implementan este tipo de encuestas tienen un mejor entendimiento de su clima laboral."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 34572,
+   "largoDespues": 32761
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9280": {
+  "slug": "transicion-carrera-40-2026",
+  "titulo": "Transición de carrera a los 40: Guía 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Un informe del SENCE destaca que habilidades como la gestión de proyectos y la comunicación efectiva son cada vez más demandadas."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El INE destaca que estas áreas han experimentado un aumento en la demanda de profesionales calificados."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31556,
+   "largoDespues": 30423
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9284": {
+  "slug": "optimizar-linkedin-trabajo-2026",
+  "titulo": "Optimizar LinkedIn Trabajo en 2026: Guía Completa",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "LinkedIn, con más de 3 millones de usuarios en Chile, se ha consolidado como una herramienta esencial para quienes buscan nuevas oportunidades laborales."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Por ejemplo, en 2026, el INE reportó que los empleadores valoran más a candidatos que pueden demostrar mejoras medibles en sus trabajos anteriores."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Todos estos elementos contribuyen a que tu perfil destaque en una plataforma donde compites con más de 5 millones de usuarios en el país."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31499,
+   "largoDespues": 28842
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 1
+  }
+ },
+ "9288": {
+  "slug": "reestructuracion-empresarial-chile-2026",
+  "titulo": "Reestructuración Empresarial en Chile: Guía 2026",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "Outplacement Ejecutivo Enfoque personalizado, sesiones de coaching individual, acceso a redes de alto nivel. Alto Recolocación en posiciones de liderazgo, desarrollo de marca personal. 3-6 meses"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Outplacement Masivo Talleres grupales, apoyo en búsqueda de empleo, recursos en línea. Medio a Bajo Rápida reinserción laboral, soporte emocional. 2-4 meses"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Para los programas ejecutivos, este tiempo suele ser entre 3 a 6 meses, mientras que para los programas masivos, el tiempo de recolocación es más corto, oscilando entre 2 a 4 meses."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Algunas empresas han logrado mantener una cultura organizacional robusta post-reestructuración al implementar comités de cultura"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Estos comités han demostrado ser efectivos para aumentar la satisfacción de los empleados."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33168,
+   "largoDespues": 32023
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 2
+  }
+ },
+ "9290": {
+  "slug": "mejores-empresas-outplacement-chile-2026-3",
+  "titulo": "Mejores Empresas de Outplacement en Chile 2026",
+  "problemas": [
+   {
+    "tipo": "entrevista inventada",
+    "frase": "uipo consultor. Las fuentes incluyen encuestas a usuarios y entrevistas con expertos del sector. También se evaluó la capacidad de cada empresa para adaptarse a las necesidades del mercado laboral. 1."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En 2026 la desocupación en Chile ha subido: según el INE, llegó a 10,0 % en el trimestre agosto-octubre, lo que ha impulsado la demanda por servicios de outplacement."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Para elaborar este ranking, analizamos factores como la satisfacción del cliente, la efectividad de los programas, la innovación tecnológica y la experiencia del equipo consultor."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Las fuentes incluyen encuestas a usuarios y entrevistas con expertos del sector."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "También se evaluó la capacidad de cada empresa para adaptarse a las necesidades del mercado laboral."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "2. Firma Internacional Reconocida Esta firma internacional es conocida por su extensa red global y su capacidad para ofrecer servicios de outplacement en múltiples idiomas."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "3. Consultora Local de Prestigio Con una fuerte presencia en el mercado chileno, esta consultora es conocida por su enfoque en el desarrollo de habilidades blandas"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "4. Firma Nacional Innovadora Con un enfoque en la innovación y el uso de tecnología, esta firma nacional ha ganado reconocimiento rápidamente."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "5. Empresa de Consultoría Tradicional Con décadas de experiencia en el mercado, esta empresa de consultoría se centra en ofrecer un servicio de outplacement basado en métodos probados y efectivos."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "6. Startup Tecnológica Esta startup ha irrumpido en el mercado con una propuesta fresca y tecnológica."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 17125,
+   "largoDespues": 16265
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9302": {
+  "slug": "mejores-programas-coaching-ejecutivo-chile",
+  "titulo": "8 Mejores Programas de Coaching Ejecutivo en Chile",
+  "problemas": [
+   {
+    "tipo": "caso o estudio propio",
+    "frase": " efectiva y gestión del cambio, respaldados por estudios de caso reales. Los participantes han reportado mejoras significativas en la cohesión del equipo y la satisfacción laboral. 3. Coaching para la"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Para elaborar este ranking, hemos evaluado más de 20 programas de coaching ejecutivo en Chile, considerando factores como la experiencia del coach, la metodología utilizada, los testimonios de clientes"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "El programa de Coaching Ejecutivo Avanzado de LabLab es reconocido por su enfoque integral que combina tecnología de punta y consultores senior."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Este programa, ofrecido por una firma internacional con presencia en Chile, se centra en el desarrollo de habilidades de liderazgo transformacional."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El programa incluye módulos intensivos en comunicación efectiva y gestión del cambio, respaldados por estudios de caso reales."
+   },
+   {
+    "tipo": "cita",
+    "frase": "Los participantes han reportado mejoras significativas en la cohesión del equipo y la satisfacción laboral."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Este programa es ofrecido por una consultora local y está diseñado para ejecutivos que desean perfeccionar sus habilidades de liderazgo y gestión del tiempo."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Ofrecido por una reconocida firma de consultoría, el programa aborda temas como la gestión de crisis, la negociación y el desarrollo de planes de negocio efectivos."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "5. Coaching de Innovación y Creatividad Este programa se enfoca en impulsar la innovación dentro de las organizaciones."
+   },
+   {
+    "tipo": "cita",
+    "frase": "este programa ha sido elogiado por su capacidad para inspirar nuevas formas de pensar y abordar desafíos complejos."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "6. Coaching en Gestión del Cambio Este programa está orientado a líderes que enfrentan procesos de cambio significativos en sus organizaciones."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Ofrecido por una destacada consultora local, este programa se centra en mejorar las habilidades interpersonales de los ejecutivos."
+   },
+   {
+    "tipo": "cita",
+    "frase": "Los participantes destacan la mejora en la moral del equipo y la reducción de conflictos internos."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "8. Coaching Ejecutivo de Alto Impacto Este programa es adecuado para ejecutivos que buscan resultados rápidos y efectivos."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Coaching Ejecutivo Avanzado de LabLab Integral 6 meses $3,500"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Liderazgo Transformacional Transformacional 4 meses $2,800 Excelencia Ejecutiva Personalizado 5 meses $3,000 Estrategia Ejecutiva Estratégico 6 meses $3,200"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Innovación y Creatividad Creativo 3 meses $2,500 Gestión del Cambio Cambio 4 meses $2,900 Habilidades Interpersonales Interpersonal 5 meses $2,700 Alto Impacto Acción 3 meses $3,000"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "La duración de los programas de coaching ejecutivo varía, pero generalmente oscilan entre 3 a 6 meses."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "El costo de los programas de coaching ejecutivo en Chile varía según la profundidad y el enfoque del programa, pero generalmente se sitúa entre $2,500 y $3,500."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 19838,
+   "largoDespues": 19369
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9330": {
+  "slug": "ia-empleo-chile-2026",
+  "titulo": "Inteligencia Artificial y Empleo en Chile: 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Esto se refleja en que muchas empresas que utilizan IA reportan mejoras en sus procesos de planificación estratégica."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Sector Empleos Creados Empleos Desplazados Tecnología 15,000 5,000 Manufactura 8,000 12,000 Servicios Financieros 10,000 3,000 Agricultura 4,000 7,000"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "El sector tecnológico ha experimentado un crecimiento notable, con 15,000 empleos nuevos, superando los 5,000 desplazados gracias a la demanda de habilidades en IA y desarrollo de software."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "la manufactura muestra un panorama más desafiante, perdiendo 12,000 empleos, mientras que solo se crearon 8,000 nuevos roles"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En los servicios financieros, la transformación digital ha impulsado la creación de 10,000 empleos, reduciendo significativamente el impacto del desplazamiento."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "El sector agrícola, sin embargo, enfrenta retos con 7,000 empleos desplazados debido a la automatización, mientras que solo se generaron 4,000 nuevos puestos"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Sin embargo, el Dirección del Trabajo ha comenzado a trabajar en la identificación de áreas críticas donde la IA podría impactar los derechos laborales."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Este organismo no solo supervisa el cumplimiento de las normativas actuales, sino que también participa activamente en la creación de nuevas regulaciones que integren la IA"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Además, la Dirección del Trabajo colabora con el SENCE para desarrollar programas de capacitación que preparen a los trabajadores para los cambios tecnológicos."
+   },
+   {
+    "tipo": "caso",
+    "frase": "startups están utilizando algoritmos de IA para desarrollar plataformas de diagnóstico temprano, lo que mejora significativamente la precisión y reduce costos operativos."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Un ejemplo es el de una startup que utiliza IA para optimizar la logística en el sector agrícola y mejorar su eficiencia."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31431,
+   "largoDespues": 28543
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9340": {
+  "slug": "headhunters-chile-2026",
+  "titulo": "Headhunters Chile: Cómo Contactarlos en 2026",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "El tiempo promedio de colocación para posiciones ejecutivas en Chile varía entre 8 y 12 semanas, dependiendo de la especificidad del rol y la industria."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Tiempos de Colocación Entre 8 y 12 semanas, dependiendo del rol e industria."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Los headhunters reciben cientos de correos electrónicos y mensajes, y un mensaje personalizado puede marcar la diferencia."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Generalmente, en Chile, estos procesos pueden durar entre 4 y 12 semanas."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33409,
+   "largoDespues": 32324
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9414": {
+  "slug": "salud-mental-despido-2026",
+  "titulo": "Salud Mental Despido: Señales y Apoyo en 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En 2026, el mercado laboral chileno enfrenta desafíos complejos: la desocupación llegó a 10,0 % en el trimestre agosto-octubre, según el INE."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El SENCE ofrece recursos y programas de apoyo psicológico que pueden ser de gran ayuda."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El SENCE ofrece programas de capacitación que pueden incluir apoyo psicológico."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Los programas integrales que combinan asesoría psicológica y coaching han demostrado ser más efectivos en el largo plazo."
+   },
+   {
+    "tipo": "cita",
+    "frase": "Numerosos participantes han destacado la efectividad de los programas de LabLab en su transición laboral."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Muchas personas desempleadas en Chile experimentan niveles significativos de estrés y ansiedad. Estas cifras subrayan la necesidad de contar con apoyo profesional"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "El proceso de duelo laboral varía entre individuos, pero generalmente puede durar entre tres a seis meses."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 28214,
+   "largoDespues": 24412
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9415": {
+  "slug": "curriculum-filtros-ia-2026",
+  "titulo": "Currículum Filtros IA 2026: Guía Completa",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Con una desocupación que llegó a 10,0 % en el trimestre agosto-octubre de 2026 según el INE, los postulantes deben asegurarse de que sus currículums no solo sean atractivos"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Asegúrate de que tu currículum sea compatible con los ATS revisando su formato en plataformas como SENCE"
+   },
+   {
+    "tipo": "caso",
+    "frase": "En LabLab , hemos acompañado a más de 15,000 personas en su transición laboral, ayudándoles a optimizar sus currículums para superar los filtros de IA."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Presentamos tres ejemplos de currículums que han demostrado ser efectivos en el mercado laboral chileno, destacando en áreas clave como marketing, ingeniería y ventas."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En promedio, puedes esperar dedicar entre 2 a 4 horas para una revisión completa y optimización de tu currículum."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33109,
+   "largoDespues": 30627
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9421": {
+  "slug": "carta-despido-chile-2026",
+  "titulo": "Carta de Despido Chile: Requisitos y Errores 2026",
+  "problemas": []
+ },
+ "9427": {
+  "slug": "entrevista-video-ia-2026",
+  "titulo": "Entrevista por Video 2026: Preparación y Consejos",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "Cada vez más empresas en el país han incorporado entrevistas online en sus procesos de contratación."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En Chile, las plataformas más utilizadas para entrevistas por video incluyen Zoom, Microsoft Teams y Google Meet."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En Chile, el uso de IA en los procesos de selección ha crecido en los últimos años."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Muchas entrevistas fallidas se deben a problemas técnicos que podrían haberse prevenido."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Las entrevistas por video han ganado popularidad en Chile, especialmente en el último año, y muchas empresas las usan en sus procesos de selección."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab, hemos identificado algunos errores comunes y cómo evitarlos para asegurar un desempeño exitoso."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Gran parte de lo que transmitimos es no verbal, lo que resalta su importancia."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Muchas empresas en Chile han adoptado entrevistas online en sus procesos de selección, lo que hace de esta habilidad una necesidad, no una opción."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Además, utilizamos tecnología avanzada para simular entrevistas y brindar retroalimentación detallada."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 32371,
+   "largoDespues": 30581
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9428": {
+  "slug": "sindrome-sobreviviente-despidos-2026",
+  "titulo": "Síndrome del sobreviviente despidos: Claves 2026",
+  "problemas": [
+   {
+    "tipo": "caso",
+    "frase": "Ejemplos de éxito en Chile destacan a empresas que han implementado programas de capacitación post-despidos, logrando no solo recuperar la moral del equipo, sino también innovar y mejorar procesos"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 30154,
+   "largoDespues": 29746
+  },
+  "cifra15000": 3,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9434": {
+  "slug": "indicadores-outplacement-2026",
+  "titulo": "Indicadores Outplacement: Mide Resultados 2026",
+  "problemas": [
+   {
+    "tipo": "testimonio",
+    "frase": "de los participantes. Este alto nivel de satisfacción es un testimonio de nuestro compromiso con el éxito de cada individuo. Importante: La combinación de una alta tasa de recolocación, un tiempo redu"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En 2026, el mercado laboral chileno ha visto un aumento significativo en la adopción de programas de outplacement"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Cada vez más empresas medianas y grandes en Chile han implementado algún tipo de programa de transición laboral."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Los profesionales en transición consideran la reputación de una empresa al decidir si postular a futuras oportunidades laborales."
+   },
+   {
+    "tipo": "caso",
+    "frase": "En LabLab, hemos reducido este tiempo a 3 meses, gracias a nuestra combinación de tecnología avanzada y la experiencia de nuestros consultores senior."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab, implementamos encuestas de satisfacción al finalizar cada programa para conocer la percepción de los participantes."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Este alto nivel de satisfacción es un testimonio de nuestro compromiso con el éxito de cada individuo."
+   },
+   {
+    "tipo": "caso",
+    "frase": "En LabLab , nuestro enfoque en la personalización de los servicios para personas ha demostrado ser clave para mejorar estos resultados."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "en países como Argentina y Brasil, el tiempo de recolocación puede extenderse hasta 5 meses, mientras que en mercados más desarrollados como el de Estados Unidos, el promedio es de aproximadamente 2.8"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Una alta satisfacción con el programa de outplacement suele ir de la mano con una recolocación más rápida y exitosa."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Un alto grado de satisfacción suele correlacionarse con tasas de recolocación más altas y tiempos de transición más cortos."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado que los participantes satisfechos tienden a estar más comprometidos con las actividades del programa"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado que las empresas que invierten en outplacement no solo mejoran su reputación, sino que también experimentan un aumento en la moral y productividad del personal restante."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Directo Honorarios de consultoría USD 10,000 por programa"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Indirecto Pérdida de productividad 20% del salario mensual por empleado afectado"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Aspecto Programas Ejecutivos Programas Masivos Personalización Alta Baja a Moderada Duración 3-6 meses 1-3 meses Costo Alto Moderado"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Esto suele traducirse en mejores resultados de recolocación que los de los programas masivos."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Con una duración promedio de 1 a 3 meses, estos programas son una opción viable para empresas que necesitan gestionar transiciones de personal de manera rápida y efectiva."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "La demanda de programas de outplacement en Chile ha aumentado en los últimos años"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "la desocupación llegó a 10,0 % en el trimestre agosto-octubre de 2026 según el INE"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En general, los programas pueden durar entre 3 a 12 meses, ajustándose a las expectativas y metas del individuo."
+   },
+   {
+    "tipo": "caso",
+    "frase": "asegurando un acompañamiento continuo hasta el logro de una nueva colocación laboral."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Nuestros altos índices de satisfacción reflejan el compromiso con el éxito de nuestros clientes y la calidad de nuestros procesos."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 32142,
+   "largoDespues": 29000
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 1
+  }
+ },
+ "9436": {
+  "slug": "explicar-despido-entrevista-2026",
+  "titulo": "Explicar Despido en Entrevista: Guía 2026",
+  "problemas": [
+   {
+    "tipo": "caso o estudio propio",
+    "frase": "nde a largo plazo en la carrera profesional de una persona. Una encuesta realizada por el SENCE destaca que los profesionales que son transparentes en sus entrevistas tienden a tener mejores relacione"
+   },
+   {
+    "tipo": "cita",
+    "frase": "Muchas personas que logran reinsertarse en el mercado laboral chileno destacan su capacidad para aprender de experiencias pasadas como un factor clave."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Una encuesta realizada por el SENCE destaca que los profesionales que son transparentes en sus entrevistas tienden a tener mejores relaciones laborales y oportunidades de crecimiento."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31072,
+   "largoDespues": 29928
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9442": {
+  "slug": "ley-karin-desvinculacion-empresas-2026",
+  "titulo": "Ley Karin Desvinculación: Guía 2026 para Empresas",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "La notificación de despido debe realizarse con al menos 30 días de anticipación, según lo estipulado en la legislación laboral vigente ."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "La indemnización estándar es de 30 días de salario por cada año trabajado, con un máximo de 11 años, conforme a las normativas vigentes."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado que estas prácticas no solo cumplen con la normativa, sino que también fortalecen la relación entre la empresa y sus colaboradores, incluso en momentos difíciles."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Las multas pueden alcanzar hasta 100 UTM por trabajador afectado, impactando significativamente en las finanzas de la empresa."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31951,
+   "largoDespues": 26748
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9443": {
+  "slug": "emprender-despues-despido-2026",
+  "titulo": "Emprender después de un despido: Guía 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Herramientas como el portal de la Dirección del Trabajo pueden ofrecerte orientación para identificar competencias relevantes."
+   },
+   {
+    "tipo": "cita",
+    "frase": "Muchos emprendedores exitosos atribuyen su éxito a la reutilización efectiva de habilidades adquiridas en sus trabajos anteriores."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El SENCE proporciona informes sobre tendencias en capacitación y empleo, útiles para emprendedores en fase de planificación."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El SENCE y otros organismos públicos ofrecen fondos y programas de apoyo para quienes quieren emprender."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Explora programas de mentoría ofrecidos por instituciones como el SENCE , que apoyan a emprendedores en diferentes etapas de desarrollo."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Los datos del INE respaldan esta cifra, mostrando un aumento constante en el emprendimiento post-despido."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "El tiempo promedio para establecer un nuevo negocio en Chile varía entre 6 y 12 meses."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33346,
+   "largoDespues": 31930
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9450": {
+  "slug": "articulo-161-necesidades-empresa-2026",
+  "titulo": "Artículo 161 Necesidades de la Empresa: Guía 2026",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado un aumento en la demanda de programas de reentrenamiento y coaching, lo que indica que los trabajadores están dispuestos a evolucionar y adquirir nuevas habilidades"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31808,
+   "largoDespues": 30480
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9455": {
+  "slug": "interim-management-chile-2026",
+  "titulo": "Interim Management Chile: Oportunidades 2026",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "La contratación suele ser rápida, con un promedio de 2 a 4 semanas para completar el proceso, lo que permite a las empresas cubrir sus necesidades críticas sin retrasos significativos."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Los ejecutivos interinos suelen ser contratados por un período específico, que puede variar de tres a doce meses"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Duración Temporal (3-12 meses) Indefinida"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "La duración de un contrato de interim management en Chile suele variar entre 3 a 12 meses, dependiendo de la complejidad del proyecto y las necesidades específicas de la empresa."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "la tasa de desocupación llegó a 10,0 % en el trimestre agosto-octubre de 2026 según el INE"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31397,
+   "largoDespues": 27037
+  },
+  "cifra15000": 3,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9485": {
+  "slug": "buscar-trabajo-50-chile",
+  "titulo": "Trabajo después de los 50 en Chile",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "Estos programas están diseñados para proporcionar orientación y estrategias efectivas a personas mayores de 50 años, ayudándoles a encontrar nuevas oportunidades laborales en un plazo promedio de 4 a 6"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 32776,
+   "largoDespues": 32728
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9491": {
+  "slug": "cobrar-seguro-cesantia-afc",
+  "titulo": "Seguro de cesantía AFC: Cómo cobrarlo tras despido",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Según la AFC, mientras sigas cesante no hay una fecha límite para hacer la solicitud, pero presentarla pronto evita retrasos en el primer pago."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Primero, es necesario haber cotizado al menos 12 meses en el caso de los contratos indefinidos, o 6 meses si se trata de contratos a plazo fijo."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Para acceder al seguro de cesantía AFC, es necesario haber cotizado al menos 12 meses para contratos indefinidos o 6 meses para contratos a plazo fijo o por obra."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "El seguro AFC ofrece pagos mensuales por un máximo de 5 meses, con montos decrecientes en función de los ingresos previos del trabajador."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Requisitos de elegibilidad 12 meses de cotización para indefinidos Evaluación de riesgo y primas Duración Hasta 5 meses"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En LabLab , ofrecemos programas personalizados que han ayudado a más de 15,000 personas a encontrar nuevas oportunidades laborales."
+   },
+   {
+    "tipo": "persona",
+    "frase": "Supongamos que Juan, un trabajador con un sueldo mensual de $900,000 CLP, ha sido despedido."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Mes Porcentaje del sueldo Monto a recibir (CLP) 1 70% $630,000 2 55% $495,000 3 45% $405,000"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "El cobro del seguro de cesantía AFC generalmente demora entre 10 a 15 días hábiles desde la aprobación de la solicitud."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 32167,
+   "largoDespues": 31156
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9496": {
+  "slug": "checklist-offboarding-empleados",
+  "titulo": "Checklist Offboarding Empleados 2026",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "Asimismo, en LabLab , hemos observado que un enfoque empático y estructurado en el offboarding puede minimizar la incertidumbre y el estrés entre los colaboradores que continúan"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La experiencia de empresas chilenas muestra que la falta de planificación en la transferencia de tareas genera cuellos de botella y puede aumentar la carga laboral de los equipos."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Muchas empresas en Chile ya utilizan algún tipo de inventario digital para el control de activos al momento del offboarding."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En 2026, muchas empresas han digitalizado este proceso para facilitar el análisis de tendencias y patrones."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En 2026, la fiscalización de la liquidación final se ha vuelto más estricta, con un incremento en las inspecciones realizadas por la Dirección del Trabajo."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Las multas por errores en la liquidación o por omitir beneficios pueden superar las 60 UTM, de acuerdo a las últimas actualizaciones legales."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En Chile, cada vez más empresas optan por comunicar salidas relevantes en LinkedIn u otras plataformas, resaltando la trayectoria del colaborador y agradeciendo su aporte."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Según la experiencia de empresas en Chile, la designación temprana de responsables y la entrega de reportes de avance detallados son prácticas que disminuyen la probabilidad de cuellos de botella"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Muchas empresas en Chile no evalúan adecuadamente el impacto organizacional, lo que puede llevar a una pérdida de eficiencia."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 52007,
+   "largoDespues": 50229
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9498": {
+  "slug": "mercado-oculto-empleo-chile",
+  "titulo": "Mercado oculto de empleo: vacantes no publicadas",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "La gran mayoría de los profesionales en transición laboral utiliza al menos una herramienta digital para la búsqueda de empleo."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Recuerda que las cifras de recolocación suelen ser más favorables para quienes acceden al mercado oculto."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 44989,
+   "largoDespues": 41454
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9522": {
+  "slug": "plan-sucesion-ejecutivos",
+  "titulo": "Plan de sucesión ejecutivos clave",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Muchas empresas en Chile consideran que la planificación de sucesión es crítica para el desarrollo organizacional."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 31880,
+   "largoDespues": 28562
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9528": {
+  "slug": "movilidad-interna-alternativa-despido",
+  "titulo": "Movilidad Interna como Alternativa al Despido",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado cómo la movilidad interna puede ser una herramienta poderosa para transformar desafíos en oportunidades."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Este dato refleja cómo la reubicación interna no solo es una alternativa viable al despido, sino también una estrategia efectiva para retener talento y mantener la continuidad operativa."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En Chile, la indemnización por años de servicio equivale a 30 días de la última remuneración por cada año trabajado, con un tope de 330 días."
+   },
+   {
+    "tipo": "caso",
+    "frase": "La implementación de la movilidad interna como alternativa al despido ha mostrado resultados significativos en diversas empresas chilenas."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Una destacada empresa del sector servicios, con sede en Santiago, logró reducir su rotación mediante la implementación de un programa de movilidad interna."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Parte de los empleados que participaron en el programa fue reubicada en roles que se adaptaban mejor a sus habilidades, lo que mejoró la satisfacción laboral."
+   },
+   {
+    "tipo": "caso",
+    "frase": "En el sector manufacturero, una empresa ubicada en la Región del Biobío implementó un sistema de reubicación interna con el apoyo de LabLab ."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Gracias a este enfoque, lograron mantener el empleo de parte de los trabajadores que inicialmente estaban en riesgo de despido."
+   },
+   {
+    "tipo": "caso",
+    "frase": "La empresa también mejoró su eficiencia operativa, al asignar a los trabajadores en funciones donde sus habilidades se aprovechaban de manera óptima."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En promedio, se puede esperar un plazo de 6 a 12 meses para establecer un sistema robusto y efectivo."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33087,
+   "largoDespues": 31458
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9532": {
+  "slug": "comunicar-despido-masivo",
+  "titulo": "Comunicar Despido Masivo: Guía para Líderes",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "En Chile, el 2026 ha traído consigo un aumento significativo en los despidos masivos, afectando a múltiples sectores laborales."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En Chile, las desvinculaciones colectivas han ido en aumento respecto del año anterior."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En SENCE , se destacan programas de capacitación que pueden complementarse con iniciativas de bienestar, aumentando la resiliencia del equipo."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 32223,
+   "largoDespues": 31287
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9545": {
+  "slug": "mejores-programas-outplacement-2026",
+  "titulo": "Mejores Programas de Outplacement 2026",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "La selección de los mejores programas de outplacement en Chile para 2026 se basó en una evaluación exhaustiva de varios criterios clave."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Para garantizar que los programas seleccionados respondan a las necesidades actuales del mercado laboral chileno, se analizaron diferentes aspectos"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Esto implica no solo revisar la opinión de quienes han utilizado estos servicios, sino también entender cómo la innovación tecnológica y la experticia humana se combinan"
+   },
+   {
+    "tipo": "caso",
+    "frase": "LabLab ha sido pionero en la integración de IA para mejorar la personalización en los procesos de outplacement, beneficiando a más de 15,000 personas en Chile."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 37005,
+   "largoDespues": 36476
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9548": {
+  "slug": "que-consultoras-de-outplacement-destacan-en-chile",
+  "titulo": "¿Qué consultoras de outplacement destacan en Chile?",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Según datos del INE, la tasa de desocupación llegó a 10,0 % en el trimestre agosto-octubre de 2026"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Este enfoque híbrido ha demostrado mejorar las tasas de recolocación."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En Chile, las consultoras que implementan estas prácticas innovadoras logran mejores resultados de recolocación."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "su enfoque en la personalización y el uso de inteligencia artificial ha mejorado significativamente los tiempos de recolocación, logrando un promedio de tres meses para la mayoría de sus clientes."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Generalmente, los programas pueden durar entre 3 y 12 meses, dependiendo del nivel de servicio contratado."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Programas cortos (3-6 meses): Enfocados en recolocación rápida. Programas largos (6-12 meses): Ofrecen soporte integral y desarrollo personal."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Duración del Programa 3-12 meses 3-9 meses"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La percepción de los empleadores sobre candidatos que han pasado por programas de outplacement es generalmente positiva."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El uso de tecnología y herramientas digitales en estos programas acelera el proceso de recolocación."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Las empresas que han implementado programas de outplacement masivo han logrado buenos resultados de recolocación."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En general, los programas pueden durar entre 3 y 12 meses."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 41096,
+   "largoDespues": 38564
+  },
+  "cifra15000": 3,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9559": {
+  "slug": "transicion-laboral-ejecutivos-chile",
+  "titulo": "Transición laboral para ejecutivos en Chile",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "Los programas de transición laboral para ejecutivos se evaluaron en base a cinco criterios clave: eficacia en la recolocación, personalización del servicio, integración de tecnología, soporte emocional"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Cada criterio se ponderó para reflejar las necesidades específicas de los ejecutivos en transición."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "LabLab Outplacement Ejecutivo Alta Alta Avanzada Fuerte Excelente Consultoras Locales Variable Muy Alta Básica Moderado Buena Firmas Internacionales Variable Media Muy Avanzada Moderado Muy Buena"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "la normativa vigente, como el Código del Trabajo y las recomendaciones de la Dirección del Trabajo ( DT ), que establecen los derechos y obligaciones durante un proceso de desvinculación y outplacement"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "un aspecto que en LabLab se ha reforzado debido a la evidencia creciente sobre la importancia del bienestar emocional en la reinserción laboral ( SENCE )"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "el Código del Trabajo chileno establece normativas específicas para procesos de desvinculación y apoyo a los trabajadores, y las firmas internacionales deben adaptarse a este marco legal"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Algunas firmas internacionales y consultoras locales publican reportes anuales con estos indicadores"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Empresas con +15 años de experiencia y casos documentados suelen ofrecer mayor confianza."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Generalmente, estos programas pueden durar entre tres y seis meses, pero algunos pueden extenderse hasta un año."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33442,
+   "largoDespues": 27921
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9561": {
+  "slug": "que-errores-evitar-al-desvincular-empleados",
+  "titulo": "¿Qué errores evitar al desvincular empleados?",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La tasa de desocupación llegó a 10,0 % en el trimestre agosto-octubre de 2026, según el INE"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En LabLab , hemos observado que las empresas que implementan un plan de desvinculación estructurado reportan una transición más suave y menos conflictos posteriores."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Casos de estudio han demostrado que empresas que gestionan adecuadamente las desvinculaciones mantienen una reputación positiva y una relación sólida con sus clientes."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "El tiempo que toma el proceso de desvinculación puede variar, pero generalmente se completa en un plazo de 15 a 30 días."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 40025,
+   "largoDespues": 39820
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9566": {
+  "slug": "como-mejorar-la-marca-empleadora-con-outplacement",
+  "titulo": "¿Cómo mejorar la marca empleadora con outplacement?",
+  "problemas": [
+   {
+    "tipo": "caso",
+    "frase": "Las empresas chilenas con mejor marca empleadora han logrado resultados significativos mediante el uso de programas de outplacement."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El uso de servicios de outplacement ha demostrado ser efectivo para mejorar la retención de talento en las empresas."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Las encuestas de clima laboral también reflejan mejoras significativas."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Las empresas que han integrado el outplacement en sus políticas de recursos humanos suelen ver mejores evaluaciones de su ambiente laboral."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En general, el proceso puede comenzar en tan solo una semana desde la planificación hasta el despliegue inicial."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 39533,
+   "largoDespues": 39126
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9567": {
+  "slug": "que-exige-la-ley-chilena-al-desvincular-empleados",
+  "titulo": "¿Qué exige la ley chilena al desvincular empleados?",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "Argentina Protección extensa, similar a Chile 1 mes por año trabajado Protección sindical fuerte"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Perú Menos restrictiva 0.5 mes por año trabajado Moderada protección sindical"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La ley chilena exige que las empresas notifiquen a los sindicatos y busquen alternativas antes de llevar a cabo despidos masivos."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 41834,
+   "largoDespues": 41682
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9572": {
+  "slug": "ranking-transicion-laboral-ejecutivos-2026",
+  "titulo": "Transición Laboral Ejecutivos: Ranking 2026",
+  "problemas": [
+   {
+    "tipo": "entrevista inventada",
+    "frase": "ción laboral, con evaluaciones cualitativas provenientes de entrevistas a expertos en recursos humanos y participantes de los programas. Los principales criterios considerados para evaluar y ordenar l"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "combinó análisis cuantitativos, basados en indicadores de éxito y reinserción laboral, con evaluaciones cualitativas provenientes de entrevistas a expertos en recursos humanos y participantes"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Valoración de los participantes: satisfacción general y percepción de impacto en su carrera reportada por los ejecutivos que participaron."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "se incorporaron datos oficiales del mercado laboral chileno, principalmente de la Dirección del Trabajo ( DT ) y del Servicio Nacional de Capacitación y Empleo ( SENCE )."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Estos datos permitieron validar las tasas de reinserción y la evolución del empleo entre ejecutivos desvinculados"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "El Programa de Outplacement Ejecutivo Avanzado lidera el ranking gracias a su enfoque integral que combina tecnología de punta con el apoyo de consultores senior."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Alta tasa de reinserción laboral en un plazo de 6 meses."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "El Programa Integral de Transición Ejecutiva se posiciona como una opción sólida para aquellos ejecutivos que buscan un cambio de carrera con un enfoque estructurado."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "El Programa de Coaching Ejecutivo Personalizado se destaca por su enfoque en el desarrollo individual y el fortalecimiento de habilidades de liderazgo."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "presenta una visión clara y precisa de las principales opciones disponibles en Chile en 2026, destacando características clave y tasas de éxito verificadas."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Estos criterios se aplican con rigor en la evaluación de los programas que se muestran en la tabla comparativa, garantizando que la decisión se base en datos concretos y experiencia comprobada."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Dato relevante: El desempleo en el segmento ejecutivo ha mostrado fluctuaciones en 2026, lo que subraya la necesidad de programas de transición laboral estructurados y efectivos."
+   },
+   {
+    "tipo": "caso",
+    "frase": "nuestra alianza con entidades como el Servicio Nacional de Capacitación y Empleo (SENCE) permite integrar beneficios y subsidios que optimizan el proceso de reinserción."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "La duración de un programa de transición laboral varía según las necesidades individuales, pero generalmente oscila entre tres y seis meses"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 37721,
+   "largoDespues": 33042
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9581": {
+  "slug": "ranking-servicios-outplacement-chile-2026",
+  "titulo": "Ranking de Servicios de Outplacement en Chile 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Además, la Instituto Nacional de Estadísticas reporta que la tasa de desempleo ha mantenido una tendencia estable, pero con un aumento en la rotación laboral"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Cada uno de estos aspectos se evaluó en base a encuestas y datos de mercado."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Finalmente, la satisfacción del cliente se basó en encuestas de opinión y testimonios de empresas y profesionales que han utilizado estos servicios"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Además, la satisfacción del cliente es alta, con feedback positivo constante sobre la efectividad y el acompañamiento recibido."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "alineadas con las tendencias del mercado chileno reportadas por el INE y la Dirección del Trabajo."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Una reconocida firma internacional también ocupa un puesto destacado en el ranking, ofreciendo servicios de outplacement que aprovechan su vasta experiencia global."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Otra opción destacada es una consultora local que ha ganado reconocimiento por su enfoque personalizado y profundo conocimiento del mercado laboral chileno."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "LabLab Alta Consultores senior Muy alta Firma internacional Media Experiencia global Alta Consultora local Baja Conocimiento local Alta"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "En Chile, los servicios con muy alta satisfacción suelen combinar tecnología avanzada y consultores senior, lo que se refleja en mejores resultados y mayor confianza de las empresas contratantes."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Dirección del Trabajo (https://www.dt.gob.cl) y el Instituto Nacional de Estadísticas (https://www.ine.gob.cl) ofrecen datos actualizados que respaldan la importancia de estos criterios"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El Servicio Nacional de Capacitación y Empleo ( SENCE ) destaca que la capacitación digital es cada vez más demandada para mejorar la empleabilidad en Chile."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "LabLab evalúa la satisfacción del cliente a través de encuestas de feedback, revisiones de servicios y análisis de resultados."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 34634,
+   "largoDespues": 28489
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9588": {
+  "slug": "como-se-realiza-la-recolocacion-laboral-en-chile",
+  "titulo": "¿Cómo se realiza la recolocación laboral en Chile?",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Según el Instituto Nacional de Estadísticas (INE), la tasa de desocupación en Chile llegó a 10,0 % en el trimestre agosto-octubre de 2026"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Este enfoque integral ha demostrado mejorar significativamente las tasas de recolocación en Chile."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Además, la Dirección del Trabajo ( DT ) reporta que las desvinculaciones aumentan en ciertos sectores, haciendo imprescindible el apoyo profesional"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La recolocación laboral en Chile presenta tasas de éxito comparables a países desarrollados, pero con diferencias significativas en enfoques y metodologías."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En Chile, sitios web especializados y aplicaciones móviles ofrecen bases de datos extensas que contienen miles de ofertas de trabajo actualizadas diariamente."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "El tiempo de duración de un proceso de recolocación puede variar, pero generalmente oscila entre 3 y 6 meses."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El SENCE destaca la importancia de la formación continua para mantenerse competitivo."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 40736,
+   "largoDespues": 39759
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 1
+  }
+ },
+ "9591": {
+  "slug": "como-elegir-una-consultora-de-outplacement",
+  "titulo": "¿Cómo elegir una consultora de outplacement?",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "Programa Duración Enfoque Outplacement Ejecutivo 6-12 meses Personalizado y estratégico Retiro Activo 3-6 meses Transición a la jubilación activa FastRace 1-3 meses Rápida reinserción laboral"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En general, los costos pueden oscilar entre $500.000 y $3.500.000 CLP, dependiendo del nivel de personalización y alcance."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Tipo de Programa Costo Aproximado (CLP) Características Ejecutivo $1.500.000 - $3.500.000 Coaching personalizado, asesoría especializada"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Profesional $800.000 - $1.500.000 Asesoría en búsqueda de empleo, talleres grupales Masivo $500.000 - $800.000 Programas grupales, sesiones de capacitación"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "El tiempo promedio de un proceso de outplacement en Chile varía entre 3 a 6 meses."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 41329,
+   "largoDespues": 36059
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9593": {
+  "slug": "como-se-define-el-mejor-outplacement-de-chile",
+  "titulo": "¿Cómo se define el mejor outplacement de Chile?",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En este sentido, el Servicio Nacional de Capacitación y Empleo ( SENCE ) respalda iniciativas que integran formación continua con apoyo psicológico, aumentando las posibilidades de recolocación"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El SENCE ofrece programas de capacitación complementarios que pueden ser integrados en los servicios de outplacement para mejorar las oportunidades de recolocación."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En promedio, un programa puede durar entre 3 a 6 meses."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Criterios LabLab Otras Consultoras Personalización Alta personalización según perfil Enfoque más genérico Tecnología IA y plataformas avanzadas Tecnología básica"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Aspecto LabLab Otras opciones Tecnología Integración de IA y plataformas digitales Uso limitado de tecnología Consultores Consultores senior con amplia experiencia Consultores menos experimentados"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Criterio LabLab Otras Consultoras Integración de IA Sí Limitada Personalización del servicio Alta Media Herramientas de análisis de mercado Avanzadas Básicas"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 42583,
+   "largoDespues": 37726
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9596": {
+  "slug": "outplacement-ejecutivo-santiago-2026",
+  "titulo": "Outplacement Ejecutivo Santiago 2026: Guía Completa",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "Este ranking de outplacement ejecutivo en Santiago se basó en una evaluación exhaustiva de varios criterios clave."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Se recopilaron datos de fuentes oficiales y se contrastaron con información proporcionada por las propias firmas, siempre priorizando la transparencia y la validez de los resultados."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Satisfacción del cliente, medido a través de encuestas."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "se analizaron más de 30 firmas que ofrecen servicios de outplacement ejecutivo en Santiago, seleccionando finalmente a las que demostraron mejores indicadores"
+   },
+   {
+    "tipo": "cita",
+    "frase": "seleccionando finalmente a las que demostraron mejores indicadores en los criterios mencionados y mejores testimonios de clientes empresariales y ejecutivos."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "2. Firma Internacional: Enfoque Global Una firma internacional con presencia en Santiago ofrece una perspectiva global al outplacement ejecutivo."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "3. Consultora Local: Conexiones y Conocimiento del Mercado Una consultora local en Santiago se destaca por su profundo conocimiento del mercado chileno"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Firma Experiencia Tecnología Red de Contactos Enfoque LabLab Alta Avanzada Nacional Tecnología + consultoría senior Firma Internacional Media Moderada Global"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "apoyándose en estadísticas oficiales como las del INE y la Dirección del Trabajo , lo que asegura un acompañamiento alineado con la normativa vigente"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Esta innovación impacta positivamente en la satisfacción y resultados, como lo reporta el SENCE en sus estudios sobre capacitación y empleo."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "como encuestas post-servicio y análisis de impacto en la empleabilidad, alineados con datos del INE sobre tendencias del empleo ejecutivo en Chile."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Apoyo estatal y programas de capacitación complementarios ofrecidos por el SENCE , que potencian la reinserción laboral."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En 2026, predominan profesionales con más de 10 años de experiencia en cargos gerenciales y directivos, que requieren asesoría personalizada"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "En Santiago, donde la competencia por servicios especializados es alta, la experiencia acumulada de al menos una década en outplacement ejecutivo es un buen indicador de capacidad."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Generalmente, puede durar entre 3 y 12 meses, dependiendo de la complejidad del proceso de transición."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En 2026, el mercado laboral chileno experimenta una transformación significativa con una mayor demanda de servicios de outplacement ejecutivo."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Todos cuentan con un historial comprobado de éxito en el sector."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 35762,
+   "largoDespues": 29415
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9598": {
+  "slug": "outplacement-ejecutivo-santiago-ranking-2026",
+  "titulo": "Outplacement Ejecutivo Santiago: Ranking 2026",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "Para elaborar este ranking, consideramos criterios como la calidad del servicio, la tecnología empleada, la experiencia del equipo consultor y la tasa de éxito de colocación."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Por ello, hemos incorporado indicadores cuantitativos y cualitativos que reflejan la realidad actual de la transición laboral para altos mandos."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Tasa de éxito comprobable: Medimos la proporción de participantes que logran una nueva posición en un plazo de seis meses"
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Criterio Consultoras locales Firmas internacionales LabLab Personalización Alta, con enfoque en contexto local Moderada, más estandarizada Muy alta, basada en IA y consultoría senior"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "consideramos informes y estadísticas actualizadas del Dirección del Trabajo (DT) y el Instituto Nacional de Estadísticas (INE) , que aportan datos sobre empleabilidad y dinámicas laborales en Santiago."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Criterio LabLab Firma Internacional Consultora Local Calidad del servicio Alta Media Alta Tecnología Avanzada Avanzada Básica Experiencia Alta Alta Alta"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Aunque todas las opciones evaluadas cuentan con consultores de alta experiencia en Chile"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Esta tasa se refiere al porcentaje de ejecutivos que logran una reubicación laboral dentro de un plazo determinado, generalmente entre 3 y 6 meses."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La Dirección del Trabajo (DT) publica estadísticas relevantes sobre el mercado laboral que pueden ser útiles para comparar estos indicadores con los estándares nacionales (DT)"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "El Servicio Nacional de Capacitación y Empleo (SENCE) también puede ofrecer subsidios o programas complementarios para facilitar el acceso a estos servicios (SENCE)"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Esta metodología ha demostrado ser especialmente efectiva en el contexto chileno, donde la adaptación a cambios rápidos en sectores como tecnología, finanzas y minería es crucial."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "La duración de un programa de outplacement ejecutivo puede variar, pero generalmente se extiende de tres a seis meses, dependiendo de las necesidades del participante y la consultora."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 38294,
+   "largoDespues": 33280
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9601": {
+  "slug": "capacitar-lideres-desvinculacion",
+  "titulo": "Capacitar líderes para desvinculación",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La Dirección del Trabajo destaca la importancia de la comunicación empática y respetuosa en procesos de desvinculación, como parte de las mejores prácticas laborales."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Un informe del INE destaca la importancia de la claridad en la comunicación para reducir la incertidumbre y el estrés en los empleados, lo cual es crucial en momentos de cambio."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Capacitar a un líder en comunicación de desvinculaciones generalmente toma entre 3 a 5 semanas, dependiendo de la experiencia previa y las necesidades específicas de la empresa."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 41118,
+   "largoDespues": 40748
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9712": {
+  "slug": "ranking-expertos-outplacement-chile-2026",
+  "titulo": "Expertos en Outplacement: Ranking 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "La normativa vigente, basada en el Código del Trabajo , exige procesos transparentes y apoyos efectivos para los trabajadores afectados"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Nuestra evaluación se basa en datos del INE y el SENCE , asegurando un análisis riguroso y actualizado."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Una firma internacional reconocida por su alcance global y metodología estandarizada ocupa el segundo lugar."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "La consultora local se destaca por su conocimiento profundo del mercado laboral chileno, ofreciendo servicios altamente personalizados."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Alta tasa de éxito en la reubicación de profesionales nacionales."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "un factor que estudios del SENCE han destacado como crítico para el éxito en el proceso."
+   },
+   {
+    "tipo": "ficticio",
+    "frase": "Las firmas internacionales reportan resultados medibles, pero con menor transparencia local."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "LabLab presenta indicadores claros de éxito en reinserción laboral, basados en métricas internas y seguimiento post programa."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Un proveedor con más de 10 años suele contar con una red sólida de contactos y conocimiento profundo de las dinámicas del mercado local y regional."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En Chile, estos programas suelen estar alineados con las iniciativas de formación del Servicio Nacional de Capacitación y Empleo (SENCE), lo que garantiza calidad y pertinencia."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "las recomendaciones de la Dirección del Trabajo (https://www.dt.gob.cl), que exigen procesos transparentes y justos durante las desvinculaciones."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Según el INE, la tasa de desocupación en Chile fue de 10,0 % en el trimestre agosto-octubre de 2026"
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "programas complementarios como coaching, capacitación y estrategias de búsqueda activa de empleo, avaladas por SENCE (https://www.sence.cl)"
+   },
+   {
+    "tipo": "cita",
+    "frase": "Más de 15.000 personas acompañadas desde 2019, con testimonios y métricas de éxito documentadas."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Alianzas estratégicas: Colaboración con entidades de capacitación reconocidas por SENCE para potenciar las habilidades de los candidatos."
+   },
+   {
+    "tipo": "cifra",
+    "frase": "La duración varía según el nivel del participante y el mercado laboral, pero generalmente dura entre 3 y 6 meses."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 36444,
+   "largoDespues": 31485
+  },
+  "cifra15000": 5,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9729": {
+  "slug": "programa-liderazgo-jefaturas-nuevas",
+  "titulo": "Liderazgo para jefaturas nuevas",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Para obtener más información sobre cómo realizar estas evaluaciones, puedes consultar el sitio web de la Dirección del Trabajo ."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 41215,
+   "largoDespues": 39553
+  },
+  "cifra15000": 2,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9732": {
+  "slug": "test-psicolaboral-preparacion",
+  "titulo": "Test psicolaboral: evaluación y preparación",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "Importante: Los programas de LabLab están disponibles para personas de todas las disciplinas y niveles profesionales, y se pueden pagar en hasta 12 cuotas sin interés."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 40887,
+   "largoDespues": 40900
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9735": {
+  "slug": "mejores-practicas-desvincular-empleados",
+  "titulo": "Desvincular empleados: mejores prácticas Chile 2026",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En el dinámico mercado laboral chileno, la tasa de desocupación llegó a 10,0 % en el trimestre agosto-octubre de 2026, según el INE."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Apoyo en la transición laboral, incluyendo programas de outplacement o capacitación, como los promovidos por el SENCE ."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "La selección de estas prácticas se basa en evidencia recopilada de fuentes oficiales y la experiencia en acompañamiento laboral en Chile."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Firmas internacionales y consultoras locales coinciden en que la reputación laboral es un factor crítico para la competitividad en 2026."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 33980,
+   "largoDespues": 34102
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9738": {
+  "slug": "pension-vejez-reforma-previsional-2026",
+  "titulo": "Pensión de Vejez y Reforma Previsional en 2026",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "Haber cotizado un mínimo de 240 meses en el sistema previsional."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Importante: La Dirección del Trabajo ofrece información detallada sobre las nuevas normativas laborales relacionadas con la reforma previsional."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Para más detalles sobre cómo se calculan actualmente las pensiones, puedes consultar la Dirección del Trabajo ."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Puedes revisar más detalles sobre las contribuciones en el INE ."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Considera inscribirte en programas de capacitación para jubilados disponibles en SENCE ."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Para más detalles, revisa las estadísticas del INE y considera los servicios de LabLab para un análisis detallado."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 41354,
+   "largoDespues": 38344
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9742": {
+  "slug": "que-alternativas-hay-al-outplacement-tradicional",
+  "titulo": "¿Qué alternativas hay al outplacement tradicional?",
+  "problemas": [
+   {
+    "tipo": "caso",
+    "frase": "En Chile, el Retiro Activo ha tenido un impacto positivo en numerosas organizaciones y sus empleados."
+   },
+   {
+    "tipo": "caso",
+    "frase": "Empresas que han implementado este programa reportan una mejora significativa en la moral de los trabajadores y una transición más fluida hacia la jubilación."
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "Aunque no se pueden citar cifras exactas, el feedback cualitativo destaca una mayor satisfacción y un bienestar general entre los participantes."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 41107,
+   "largoDespues": 41227
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9747": {
+  "slug": "salario-emocional-beneficios-talento",
+  "titulo": "Salario emocional: beneficios para retener talento",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Las organizaciones que han adoptado estos beneficios reportan una mayor retención de sus empleados clave, lo que se traduce en una menor rotación y en costos asociados más bajos."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "En Chile, la implementación de beneficios de salario emocional puede ser consultada en la Dirección del Trabajo , donde se encuentran lineamientos y normativas al respecto."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Para más detalles sobre cómo implementar estas prácticas, puedes consultar los recursos de la Dirección del Trabajo ."
+   },
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Muchas ofrecen programas de SENCE que incluyen talleres de manejo del estrés, acceso a psicólogos y actividades de mindfulness."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 38729,
+   "largoDespues": 39024
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9749": {
+  "slug": "carta-presentacion-laboral-2026",
+  "titulo": "Carta de presentación laboral 2026: ejemplos y más",
+  "problemas": [
+   {
+    "tipo": "entrevista",
+    "frase": "en LabLab , hemos observado que las cartas de presentación efectivas no solo capturan la atención de los reclutadores, sino que también propician conversaciones más significativas"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 38491,
+   "largoDespues": 38435
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9752": {
+  "slug": "cierre-planta-desvinculacion-colectiva-chile",
+  "titulo": "Cierre de planta en Chile: cómo acompañar al equipo",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "El estudio de LabLab con datos de la Dirección del Trabajo y del Poder Judicial estimó un costo promedio de $6,6 millones por juicio laboral por sobre el finiquito"
+   },
+   {
+    "tipo": "entrevista",
+    "frase": "El estudio detalla su metodología: encuesta telefónica a 240 personas sin outplacement, con muestreo no probabilístico."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 28591,
+   "largoDespues": 28591
+  }
+ },
+ "9755": {
+  "slug": "autodespido-chile-2026",
+  "titulo": "Autodespido en Chile 2026: Procedimiento y Tips",
+  "problemas": []
+ },
+ "9914": {
+  "slug": "cultura-organizacional-reestructuracion",
+  "titulo": "Cultura Organizacional Post-Reestructuración",
+  "problemas": [
+   {
+    "tipo": "cifra",
+    "frase": "Reconstruir la confianza después de una reestructuración puede llevar desde varios meses hasta un año o más, dependiendo de la magnitud del cambio y la respuesta de la organización."
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 39785,
+   "largoDespues": 39947
+  },
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ },
+ "9916": {
+  "slug": "reducir-rotacion-personal-chile",
+  "titulo": "Rotación de Personal: Cómo Medir y Reducir",
+  "problemas": [
+   {
+    "tipo": "fuente_vaga",
+    "frase": "Según la Dirección del Trabajo, la implementación de políticas de bienestar laboral puede mejorar significativamente la retención de empleados al fomentar un ambiente de trabajo más inclusivo"
+   },
+   {
+    "tipo": "cifra",
+    "frase": "Sector Tasa Promedio de Rotación Prácticas de Retención Comunes Tecnología Alta Incentivos de desarrollo profesional Salud Moderada Programas de bienestar laboral Finanzas Baja Bonos por desempeño"
+   }
+  ],
+  "corregido": {
+   "ok": true,
+   "quedan": [],
+   "largoAntes": 40273,
+   "largoDespues": 39507
+  },
+  "cifra15000": 1,
+  "aplicado": {
+   "s": 200,
+   "siguenEnVivo": 0
+  }
+ }
+}
