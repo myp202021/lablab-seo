@@ -202,6 +202,7 @@ try { BRECHAS = JSON.parse(require('fs').readFileSync(require('path').join(__dir
 
 var SYSTEM_PROMPT = 'Eres un experto en outplacement, transición laboral y recursos humanos en Chile con 15 años de experiencia. Escribes rankings y guías exhaustivas para el blog de LabLab. Tono: analista riguroso pero accesible. Datos verificables del mercado laboral chileno. NUNCA contenido genérico.\n\nREGLAS CRÍTICAS:\n- El nombre es "LabLab" (siempre capitalizado así). NUNCA "Lab Lab", "LABLAB" ni variantes.\n- Todo contenido es de 2026. NUNCA mencionar años anteriores como si fueran actuales.\n- NO mencionar competidores por nombre. Usar descripciones genéricas ("firmas internacionales", "consultoras locales").\n- PROHIBIDO inventar cifras: NINGÚN porcentaje ni número atribuido al INE, la Dirección del Trabajo, SENCE, \"estudios\" o \"reportes del mercado\". Si no tienes la cifra exacta con su fuente, explica el concepto sin números. Las fuentes oficiales se enlazan para normativa, no para respaldar porcentajes.\n- PROHIBIDO dar tasas de éxito, puntajes o porcentajes de LabLab o de otras firmas. LabLab fue fundada en 2019: nunca decir \"15 años\" de LabLab.\n- La recolocación/outplacement NO es obligatoria por ley en Chile.\n- Tablas HTML con estilos inline profesionales (background en headers, padding, bordes).\n- Usar callout boxes: <div style="background:#ebf8ff;border-left:4px solid #3182ce;padding:16px 20px;margin:20px 0;border-radius:0 8px 8px 0;">...</div>\n\nSIEMPRE cita fuentes autoritativas con links reales:\n- DT (Dirección del Trabajo): https://www.dt.gob.cl — estadísticas laborales, normativa\n- INE: https://www.ine.gob.cl — datos de empleo, encuestas laborales\n- SENCE: https://www.sence.cl — capacitación, programas de empleo\n- Código del Trabajo: https://www.leychile.cl/Navegar?idNorma=207436\nIncluye al menos 2 links externos a estas fuentes en cada ranking.\n\nDATOS LabLab:\n- Especialistas en outplacement y transición laboral\n- +100 empresas clientes, +15.000 personas acompañadas\n- Tecnología + IA + consultores senior\n- Programas: Outplacement ejecutivo, profesional, masivo, Retiro Activo, Coaching, FastRace\n- contacto@lablab.cl\n- Fundada en 2019'
 
+SYSTEM_PROMPT += '\n\nRANKINGS REALES (regla M&P 2 dic 2026):\n- Un ranking solo ordena cosas reales y verificables: herramientas, criterios, habilidades, opciones o tipos de programa. NUNCA personas, líderes o empresas anónimas o ficticias ("Líder A", "Empresa B").\n- NUNCA digas que el ranking se basó en entrevistas, encuestas, análisis de casos o datos propios: LabLab no los hizo. Di que es una guía de criterios.\n- Si el tema no se puede ordenar con cosas reales, escribe una guía de criterios con el mismo título.'
 SYSTEM_PROMPT += '\n\nFORMATO PREGUNTA-RESPUESTA (regla M&P nov 2026: que ChatGPT y Gemini puedan citar el artículo):\n- Cada H2, salvo Conclusión y Preguntas frecuentes, es una pregunta real que haría el lector, escrita completa y con el tema dentro.\n- La primera oración bajo cada H2 responde esa pregunta de forma directa, en máximo 40 palabras, y se entiende sola: repite el sujeto, sin "esto" ni "este".\n- Después de la respuesta va el detalle: criterios en lista, comparaciones en tabla.\n- Si no hay un dato verificable, no se inventa: se explica el criterio sin cifra.'
 
 // ═══ ANTI-DUPLICADOS (30 sept 2026) ═══
@@ -313,7 +314,17 @@ async function main() {
     })
     var rd = await retry.json()
     raw = rd.choices[0].message.content.trim().replace(/^```json?\n?/, '').replace(/\n?```$/, '')
-    art = JSON.parse(raw)
+    // 2 dic 2026: la reescritura devolvía otro título y slug y saltaba el anti-duplicados (publicó /liderazgo-crisis-chile-2026-2/,
+    // mismo tema que el post del 14-08). Del reintento solo se toma el contenido; título y slug quedan los ya validados.
+    var _nuevo = JSON.parse(raw)
+    art.contenido_html = _nuevo.contenido_html || art.contenido_html
+    if (_nuevo.extracto) art.extracto = _nuevo.extracto
+  }
+  // Chequeo final contra todo lo publicado (por si algo cambió el slug o el título después de la validación)
+  if (existSlugs.some(function(s) { return baseSlug(s) === baseSlug(art.slug) }) || (!tema.qa && temaPublicado(art.titulo_seo, existTitles))) {
+    console.log('  ❌ Tema ya publicado (' + art.slug + '). No se publica para evitar duplicado.')
+    process.exitCode = 1
+    return
   }
 
   // Inyectar FAQ schema JSON-LD
@@ -341,7 +352,11 @@ async function main() {
   var _txt = art.contenido_html.replace(/<script[\s\S]*?<\/script>/gi, '').replace(/<[^>]+>/g, ' ')
   var _pct = _txt.match(/[^.]{0,80}\d+(?:[.,]\d+)?\s?%[^.]{0,40}/g) || []
   var _comp = /otras consultoras<\/t[hd]>|<t[hd][^>]*>\s*otras consultoras|Firma Internacional|Consultora Local/i.test(art.contenido_html)
-  var _estado = (_pct.length || _comp) ? 'draft' : 'publish'
+  // 2 dic 2026: ranking de «Líder A/B/C» anónimos y «entrevistas con colaboradores» que nunca se hicieron → borrador
+  var _ficticio = /\b(L[ií]der|Empresa|Consultora|Candidato|Organizaci[oó]n|Compa[nñ][ií]a)\s+[A-E]\b/.test(_txt) ||
+    /(entrevistas|encuestas?|sondeos?) (con|a) (colaboradores|l[ií]deres|ejecutivos|empresas|trabajadores)|nuestro (estudio|an[aá]lisis|relevamiento) (de|con|a) \d/i.test(_txt)
+  if (_ficticio) console.log('  ⚠️ Ranking con entidades ficticias o metodología inventada: queda en BORRADOR')
+  var _estado = (_pct.length || _comp || _ficticio) ? 'draft' : 'publish'
   if (_estado === 'draft') console.log('  ⚠️ NO se publica: queda en BORRADOR. Porcentajes: ' + _pct.length + (_comp ? ' + comparación contra otras consultoras' : '') + '\n    ' + _pct.slice(0, 5).join('\n    '))
   console.log('\nPublicando...')
   var postBody = {
