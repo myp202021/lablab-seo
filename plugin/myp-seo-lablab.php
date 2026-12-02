@@ -2,7 +2,7 @@
 /*
 Plugin Name: M&P SEO LabLab (llms.txt, IndexNow, metas)
 Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; v1.2 01-12-2026; reemplaza Hello Dolly).
-Version: 1.2
+Version: 1.3
 Author: Muller y Pérez
 */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -15,6 +15,13 @@ add_action( 'parse_request', function ( $wp ) {
 	);
 	if ( isset( $myp_301[ $r ] ) ) {
 		wp_redirect( home_url( $myp_301[ $r ] ), 301 );
+		exit;
+	}
+	// v1.3 (02-12-2026): verificación de Bing Webmaster (christopher@) por archivo.
+	if ( $r === 'BingSiteAuth.xml' ) {
+		status_header( 200 );
+		header( 'Content-Type: application/xml; charset=utf-8' );
+		echo '<?xml version="1.0"?><users><user>670F3C3DD1261C6725F885D0882F17CD</user></users>';
 		exit;
 	}
 	if ( $r === 'llms.txt' ) {
@@ -104,6 +111,11 @@ function myp_lablab_descripcion() {
 	}
 	return $t;
 }
+
+// v1.3 (02-12-2026): verificación de Bing Webmaster (christopher@) por meta.
+add_action( 'wp_head', function () {
+	echo '<meta name="msvalidate.01" content="670F3C3DD1261C6725F885D0882F17CD">' . "\n";
+}, 0 );
 
 add_action( 'wp_head', function () {
 	$d = myp_lablab_descripcion();
