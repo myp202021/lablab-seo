@@ -49,6 +49,12 @@ async function avisarIndexNow(sitio, clave, urls, auth, log) {
       if (pl.s === 200 && pl.j && pl.j.APIKey) clave = pl.j.APIKey
     }
     var ok = await claveEnSitio(sitio, clave)
+    if (!ok) {
+      // M&P 4-12-2026: lablab.cl responde 403 a las IP de GitHub Actions; el 403 no significa que falte la clave
+      // (IndexNow la lee desde fuera). En ese caso se avisa igual y no se toca Code Snippets.
+      var prueba = await req(sitio + '/' + clave + '.txt?nc=' + Date.now(), { headers: { 'User-Agent': 'Mozilla/5.0 (M&P IndexNow)' } })
+      if (prueba.s === 403) { log('  IndexNow: el sitio bloquea esta IP (403); se avisa igual'); ok = true }
+    }
     if (!ok && auth) ok = await publicarClave(sitio, clave, auth, log)
     if (!ok) { log('  IndexNow: la clave no está publicada en ' + sitio + '/' + clave + '.txt — no se avisa'); return false }
     var r = await req('https://api.indexnow.org/indexnow', {
