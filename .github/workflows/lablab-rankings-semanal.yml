@@ -34,6 +34,7 @@ jobs:
         run: node scripts/lablab-rankings-semanal.js
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY_GRILLAS: ${{ secrets.ANTHROPIC_API_KEY_GRILLAS }}
           LABLAB_WP_URL: ${{ secrets.LABLAB_WP_URL }}
           LABLAB_WP_USER: ${{ secrets.LABLAB_WP_USER }}
           LABLAB_WP_APP_PASSWORD: ${{ secrets.LABLAB_WP_APP_PASSWORD }}

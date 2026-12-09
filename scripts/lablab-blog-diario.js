@@ -1,3 +1,4 @@
+require('./lib/openai-respaldo').instalar() // 9-12-2026: si OpenAI queda sin crédito, el texto sale con Claude (antes de cualquier require('node-fetch'))
 require('./lib/correo') // correos por Gmail (ver scripts/lib/correo.js)
 var asegurarTitulo = require('./lib/titulo').asegurarTitulo
 var temaPublicado = require('./lib/duplicados').temaPublicado
