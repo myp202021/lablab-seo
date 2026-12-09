@@ -18,7 +18,7 @@ async function chat(fetchBase, req) {
     else msgs.push({ role: m.role === "assistant" ? "assistant" : "user", content: c });
   });
   if (!msgs.length || msgs[0].role !== "user") msgs.unshift({ role: "user", content: "Sigue las instrucciones." });
-  system.push("Si la respuesta es JSON: JSON válido, sin texto alrededor; dentro de los textos usa comillas «» en vez de comillas dobles.");
+  system.push("Si la respuesta es JSON: JSON válido, sin texto alrededor; dentro de los textos usa comillas «» en vez de comillas dobles, y en el HTML dentro del JSON usa comillas simples en los atributos (<a href='/ruta/'>).");
   if (req.response_format && /json/.test(req.response_format.type || "")) system.push("Responde SOLO con JSON válido, sin texto adicional ni bloques de código.");
   var cuerpo = { model: MODELO, max_tokens: Math.min(Math.max(req.max_tokens || req.max_completion_tokens || 8000, 4000), 32000), messages: msgs };
   if (system.length) cuerpo.system = system.join("\n\n");
@@ -38,6 +38,11 @@ async function chat(fetchBase, req) {
     var t2 = texto.replace(/```(json)?/gi, "");
     var a = t2.search(/[\[{]/), b = Math.max(t2.lastIndexOf("}"), t2.lastIndexOf("]"));
     if (a >= 0 && b > a) texto = t2.slice(a, b + 1);
+    try { JSON.parse(texto); } catch (e0) {
+      // 9-12-2026: lo más común es HTML con atributos entre comillas dobles dentro del JSON (<a href="/">): pasan a comillas simples
+      var t3 = texto.replace(/([a-zA-Z-]+)="([^"\\{}\n]*)"/g, "$1='$2'");
+      try { JSON.parse(t3); texto = t3; } catch (e1) { /* sigue a la corrección con Claude */ }
+    }
     try { JSON.parse(texto); } catch (e) {
       if (!req.__reparando) {
         console.log("   ⚠️ JSON inválido de Claude (" + e.message + "): pido corrección");
