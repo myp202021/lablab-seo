@@ -30,6 +30,11 @@ async function chat(fetchBase, req) {
   var j = await r.json();
   if (!r.ok) throw new Error("Claude (respaldo) " + r.status + ": " + JSON.stringify(j).slice(0, 300));
   var texto = (j.content || []).filter(function (b) { return b.type === "text"; }).map(function (b) { return b.text; }).join("");
+  // 10-12-2026: Claude devolvió texto vacío (wiseplan-seo, ranking): se repite 1 vez antes de seguir
+  if (!texto.trim() && !req.__vacio) {
+    console.log("   ⚠️ Claude devolvió texto vacío (stop_reason " + j.stop_reason + "): repito 1 vez");
+    return chat(fetchBase, Object.assign({}, req, { __vacio: true }));
+  }
   // Si se pidió JSON, deja solo el objeto o arreglo (Claude a veces agrega texto o bloques de código alrededor)
   var ultimo = msgs.length ? msgs[msgs.length - 1].content : "";
   var pideJson = (req.response_format && /json/.test(req.response_format.type || "")) ||
@@ -44,6 +49,11 @@ async function chat(fetchBase, req) {
       try { JSON.parse(t3); texto = t3; } catch (e1) { /* sigue a la corrección con Claude */ }
     }
     try { JSON.parse(texto); } catch (e) {
+      // 10-12-2026: si Claude se cortó por largo (max_tokens), se repite 1 vez con el doble de tokens en vez de «reparar» un JSON trunco
+      if (j.stop_reason === "max_tokens" && !req.__ampliado && cuerpo.max_tokens < 32000) {
+        console.log("   ⚠️ JSON de Claude cortado por largo (" + cuerpo.max_tokens + " tokens): repito con " + Math.min(cuerpo.max_tokens * 2, 32000));
+        return chat(fetchBase, Object.assign({}, req, { __ampliado: true, max_tokens: Math.min(cuerpo.max_tokens * 2, 32000) }));
+      }
       if (!req.__reparando) {
         console.log("   ⚠️ JSON inválido de Claude (" + e.message + "): pido corrección");
         var rep = await chat(fetchBase, { __reparando: true, max_tokens: cuerpo.max_tokens, messages: [{ role: "user", content: "Corrige este JSON para que sea válido (escapa las comillas dobles internas o cámbialas por «»; no cambies el contenido). Responde solo con el JSON corregido:\n\n" + texto }] });
