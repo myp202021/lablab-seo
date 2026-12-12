@@ -1,0 +1,45 @@
+name: "Duplicado ranking 12-12 (manual)"
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "diag | aplicar | ver"
+        default: diag
+        required: true
+      va:
+        description: "id que se va (aplicar)"
+        default: ''
+      queda:
+        description: "id que se queda (aplicar)"
+        default: ''
+      url:
+        description: "url a revisar (ver)"
+        default: ''
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/dup-ranking-2026-12-12.js
+        env:
+          MODO: ${{ inputs.modo }}
+          VA: ${{ inputs.va }}
+          QUEDA: ${{ inputs.queda }}
+          URL: ${{ inputs.url }}
+          LABLAB_WP_USER: ${{ secrets.LABLAB_WP_USER }}
+          LABLAB_WP_APP_PASSWORD: ${{ secrets.LABLAB_WP_APP_PASSWORD }}
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+          PROXY_SECRET: ${{ secrets.PROXY_SECRET }}
+      - name: Guardar respaldos
+        if: always()
+        run: |
+          git config user.name "M&P SEO Agent"
+          git config user.email "agent@mulleryperez.cl"
+          git add -f respaldos/2026-12-12-duplicados || true
+          git diff --cached --quiet || (git commit -m "respaldo duplicado ranking 2026-12-12 [skip ci]" && git pull --rebase && git push)
