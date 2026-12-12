@@ -11,7 +11,7 @@ function esRanking(titulo, extra) {
 }
 // Palabras que no cambian la intención (el «envase» del ranking)
 var GENERICAS = ('ranking comparativa comparativo mejor mejores top guia lista cuales cual son es quien quienes te ayuda ayudan que como ' +
-  'para de del en el la los las y o a al un una con por sus tu tus si mas chile chilena chilenas chileno chilenos santiago 2024 2025 2026 2027 ' +
+  'para de del en el la los las y o a al un una con por sus tu tus si mas chile chilena chilenas chileno chilenos 2024 2025 2026 2027 ' +
   'programa programas servicio servicios empresa empresas consultora consultoras firma firmas proveedor proveedores opcion opciones ' +
   'modalidad modalidades tipo tipos alternativa alternativas reconocida reconocidas reconocido reconocidos completo completos completa completas ' +
   'laboral laborales disponible disponibles destacada destacadas recomendada recomendadas elegir').split(' ')
