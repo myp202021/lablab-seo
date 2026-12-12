@@ -23,7 +23,15 @@ async function todos(tipo) {
   }
   if (modo === 'ver') {
     var u = process.env.URL, x = await W.enVivo(u)
-    console.log('curl', u, '→', x.status, x.headers.get('location') || '')
+    console.log('curl directo', u, '→', x.status, x.headers.get('location') || '')
+    // Vía proxy (IP de Vercel, sigue redirecciones): si el post viejo está en la papelera y la página responde con el canonical del
+    // bueno, WordPress redirigió por _wp_old_slug (sin redirección sería 404).
+    var ruta = u.replace(/^https?:\/\/[^/]+/, '')
+    var pr = await fetch(process.env.PROXY_URL + '/api/wp-proxy', { headers: { 'X-Proxy-Secret': process.env.PROXY_SECRET, 'X-WP-Path': ruta } })
+    var h = await pr.text(), can = (h.match(/<link[^>]+rel=["']canonical["'][^>]*>/i) || [''])[0], tit = (h.match(/<title>([^<]*)<\/title>/i) || ['', ''])[1]
+    console.log('vía proxy', ruta, '→', pr.status, '| canonical:', (can.match(/href=["']([^"']+)/) || ['', ''])[1], '| title:', tit)
+    var api = await wp('/wp-json/wp/v2/posts?slug=' + ruta.replace(/\//g, '') + '&_fields=id,status')
+    console.log('REST posts con ese slug publicados:', JSON.stringify(api.j))
     return
   }
   var VA = +process.env.VA, QUEDA = +process.env.QUEDA
