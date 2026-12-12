@@ -4,6 +4,7 @@
 // MODO=diag (lista posts desde el 10-12) | MODO=aplicar VA=<id que se va> QUEDA=<id que se queda> | MODO=ver URL=<url> (curl vía runner)
 var fs = require('fs'), W = require('./lib/wp-proxy'), wp = W.wp
 var DIR = __dirname + '/../respaldos/2026-12-12-duplicados/'
+fs.mkdirSync(DIR, { recursive: true })
 async function todos(tipo) {
   var out = []
   for (var p = 1; p < 30; p++) { var r = await wp('/wp-json/wp/v2/' + tipo + '?status=publish&context=edit&per_page=20&page=' + p + '&_fields=id,slug,content,meta'); if (!Array.isArray(r.j) || !r.j.length) break; out = out.concat(r.j); if (r.j.length < 20) break }
