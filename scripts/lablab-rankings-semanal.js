@@ -153,6 +153,15 @@ SYSTEM_PROMPT += '\n\nRANKINGS REALES (regla M&P 2 dic 2026):\n- Un ranking solo
 SYSTEM_PROMPT += CP.REGLAS_PROMPT
 SYSTEM_PROMPT += '\n\nFORMATO PREGUNTA-RESPUESTA (regla M&P nov 2026: que ChatGPT y Gemini puedan citar el artículo):\n- Cada H2, salvo Conclusión y Preguntas frecuentes, es una pregunta real que haría el lector, escrita completa y con el tema dentro.\n- La primera oración bajo cada H2 responde esa pregunta de forma directa, en máximo 40 palabras, y se entiende sola: repite el sujeto, sin "esto" ni "este".\n- Después de la respuesta va el detalle: criterios en lista, comparaciones en tabla.\n- Si no hay un dato verificable, no se inventa: se explica el criterio sin cifra.'
 
+var G = require('./lib/ranking-guardia')
+var TITULOS_TEMAS = TEMAS.map(function(t) { return t.titulo })
+var SINONIMOS = [
+  [['recolocacion laboral', 'recolocacion', 'reubicacion laboral', 'transicion laboral', 'transicion de carrera', 'desvinculacion asistida'], 'outplacement'],
+  [['retiro activo', 'jubilacion activa', 'preparacion para la jubilacion', 'prejubilacion', 'transicion jubilacion'], 'retiro'],
+  [['bolsas de trabajo', 'bolsas de empleo', 'portales de empleo', 'portales de trabajo'], 'portales_empleo'],
+  [['employer branding', 'marca empleadora'], 'marca_empleadora']
+]
+
 // ═══ ANTI-DUPLICADOS (30 sept 2026) ═══
 // GPT reescribe los títulos ("Liderazgo en crisis..." → "Liderazgo Crisis Chile 2026: Retener Talento"), así que comparar
 // títulos exactos o slugs deja pasar el mismo tema. Se compara por raíces (5 letras) de las palabras relevantes:
@@ -177,14 +186,28 @@ async function main() {
   console.log('  ' + new Date().toISOString().split('T')[0])
   console.log('═══════════════════════════════════════════\n')
 
+  // 12-12-2026 (guardia): el cron atrasado de GitHub + una corrida manual publicaron dos rankings de la misma intención en un día.
+  // (a) Si ya hay un ranking publicado (o borrador tocado) en las últimas 48 h, no se genera otro. FORZAR=1 lo salta.
+  if (!G.forzado()) {
+    var rec = await fetchRetry(WP_URL + G.rutaRecientes(48), { headers: { Authorization: AUTH, 'User-Agent': UA } })
+    var recj = await rec.json()
+    if (!Array.isArray(recj)) { console.log('❌ No se pudo revisar si hay rankings recientes (' + rec.status + '). No se publica.'); process.exitCode = 1; return }
+    var reciente = G.recienteRanking(recj, { horas: 48, extra: TITULOS_TEMAS })
+    if (reciente) { console.log('⏭️ Ya hay ranking reciente (id ' + reciente.id + ', ' + reciente.status + ', ' + reciente.date_gmt + ' UTC): «' + (reciente.title.raw || reciente.title.rendered) + '». No se publica otro.'); return }
+  }
+
   var blogCatId = await ensureBlogCategory()
 
   var existRaw = await todosLosPosts(WP_URL + '/wp-json/wp/v2/posts?status=publish,draft', { Authorization: AUTH, 'User-Agent': UA })
   var existTitles = existRaw.map(function(p) { return p.title.rendered })
   var existSlugs = existRaw.map(function(p) { return p.slug })
 
+  // (b) Intención ya cubierta por un ranking/comparativa existente (con sinónimos: recolocación = outplacement, etc.). Vale también para los temas de brecha.
+  var rankTitles = existTitles.filter(function(e) { return G.esRanking(e, TITULOS_TEMAS) })
   var disponibles = TEMAS.filter(function(t) {
-    return !existTitles.some(function(e) { return similarity(e, t.titulo) > 0.7 }) && (t.qa || !temaPublicado(t.titulo, existTitles))
+    var cub = G.intencionCubierta(t.titulo, rankTitles, SINONIMOS)
+    if (cub) console.log('  (intención ya cubierta) ' + t.titulo + ' ≈ ' + cub)
+    return !cub && !existTitles.some(function(e) { return similarity(e, t.titulo) > 0.7 }) && (t.qa || !temaPublicado(t.titulo, existTitles))
   })
   var conBrecha = disponibles.filter(function(x) { return x.brecha })
   if (conBrecha.length) disponibles = conBrecha
@@ -229,7 +252,7 @@ async function main() {
   if (tema.qa) { art.titulo_seo = tema.titulo; art.slug = String(tema.titulo).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60) }
   art.titulo_seo = await asegurarTitulo(art.titulo_seo, OPENAI_KEY, fetch)
   var baseSlug = function(s) { return String(s || '').replace(/-consolidado$/, '').replace(/-20\d{6,8}$/, '').replace(/-\d+$/, '') }
-  var yaCubierto = tema.qa ? null : temaPublicado(art.titulo_seo, existTitles)
+  var yaCubierto = (tema.qa ? null : temaPublicado(art.titulo_seo, existTitles)) || G.intencionCubierta(art.titulo_seo, rankTitles, SINONIMOS)
   if (existSlugs.some(function(s) { return baseSlug(s) === baseSlug(art.slug) }) || yaCubierto) {
     console.log('  ❌ Tema ya publicado (' + (yaCubierto || art.slug) + '). No se publica para evitar duplicado.')
     process.exitCode = 1
