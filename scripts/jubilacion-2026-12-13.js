@@ -9,6 +9,16 @@ async function vivo(ruta) {
 }
 function hs(raw) { return (raw.match(/<h[1-3][^>]*>[\s\S]*?<\/h[1-3]>/g) || []).map(function (h) { return h.replace(/<(?!\/?h\d)[^>]+>/g, '').trim() }) }
 ;(async function () {
+  if (MODO === 'diag3') {
+    for (var u of ['/servicios-para-empresas/', '/', '/servicios-para-personas/', '/nosotros/']) {
+      var v = await vivo(u), t = v.t.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, ' ').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ')
+      var re = /retiro|jubil|prejubil|pensi/gi, m, ult = -9999
+      while ((m = re.exec(t))) { if (m.index - ult > 700) { console.log('TXT', u, '…' + t.slice(Math.max(0, m.index - 300), m.index + 900)); ult = m.index } }
+    }
+    var b = await wp('/wp-json/wp/v2/blocks/92?context=edit'); console.log('block92', b.s, JSON.stringify(b.j).slice(0, 300))
+    var tipos = await wp('/wp-json/wp/v2/types?_fields=slug,rest_base'); console.log('types', JSON.stringify(tipos.j).slice(0, 800))
+    return
+  }
   if (MODO === 'diag2') {
     for (var id of [96, 8, 9503]) { var g = await wp('/wp-json/wp/v2/pages/' + id + '?context=edit&_fields=id,link,content,featured_media,template,parent,meta'); fs.writeFileSync(path.join(DIR, 'diag-page-' + id + '.html'), g.j.content.raw); console.log('page', id, g.j.featured_media, g.j.template, JSON.stringify(g.j.meta).slice(0, 300)) }
     for (var u of ['/estudios/impacto-outplacement-recolocacion-cadem/', '/servicios-para-empresas/', '/retiro-activo-programa-20260904/']) {
