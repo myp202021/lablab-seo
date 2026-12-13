@@ -1,3 +1,4 @@
+require("./lib/openai-respaldo").instalar() // OpenAI sin crédito → control anti-invención con Claude
 // GEO 13-12-2026 (2.º enfoque): URL propia para «programas de preparación para la jubilación para empresas en Chile».
 // MODO=diag (solo lectura) | prueba | aplicar | verificar. Vía proxy de Vercel (el WAF bloquea las IP de Actions).
 var fs = require('fs'), path = require('path'), W = require('./lib/wp-proxy'), wp = W.wp

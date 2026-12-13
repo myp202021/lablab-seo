@@ -21,6 +21,7 @@ jobs:
         env:
           MODO: ${{ inputs.modo }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY_GRILLAS: ${{ secrets.ANTHROPIC_API_KEY_GRILLAS }}
           LABLAB_WP_USER: ${{ secrets.LABLAB_WP_USER }}
           LABLAB_WP_APP_PASSWORD: ${{ secrets.LABLAB_WP_APP_PASSWORD }}
           PROXY_URL: ${{ secrets.PROXY_URL }}
