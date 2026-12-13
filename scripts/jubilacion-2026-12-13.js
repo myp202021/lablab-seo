@@ -9,6 +9,16 @@ async function vivo(ruta) {
 }
 function hs(raw) { return (raw.match(/<h[1-3][^>]*>[\s\S]*?<\/h[1-3]>/g) || []).map(function (h) { return h.replace(/<(?!\/?h\d)[^>]+>/g, '').trim() }) }
 ;(async function () {
+  if (MODO === 'diag2') {
+    for (var id of [96, 8, 9503]) { var g = await wp('/wp-json/wp/v2/pages/' + id + '?context=edit&_fields=id,link,content,featured_media,template,parent,meta'); fs.writeFileSync(path.join(DIR, 'diag-page-' + id + '.html'), g.j.content.raw); console.log('page', id, g.j.featured_media, g.j.template, JSON.stringify(g.j.meta).slice(0, 300)) }
+    for (var u of ['/estudios/impacto-outplacement-recolocacion-cadem/', '/servicios-para-empresas/', '/retiro-activo-programa-20260904/']) {
+      var v = await vivo(u); var h1 = (v.t.match(/<h1[\s\S]*?<\/h1>/g) || [])
+      console.log('VIVO', u, v.s, 'h1:', h1.length, h1.map(function (x) { return x.replace(/<[^>]+>/g, '').trim() }).join(' || '), '| ld:', (v.t.match(/"@type":"[A-Za-z]+"/g) || []).join(','), '| robots:', (v.t.match(/<meta name=.robots.[^>]*>/) || [''])[0])
+      if (u.indexOf('estudios') > 0) fs.writeFileSync(path.join(DIR, 'vivo-estudio.html'), v.t)
+    }
+    var sm = await vivo('/wp-sitemap-posts-page-1.xml'); console.log('sitemap pages', sm.t.match(/<loc>[^<]+/g).join(' '))
+    return
+  }
   if (MODO === 'diag') {
     var pages = await W.todos('/wp-json/wp/v2/pages?status=publish&context=edit&_fields=id,slug,link,title,template,parent,content,meta', 20)
     pages.forEach(function (p) { var el = p.meta && p.meta._elementor_data; console.log('PAGE', p.id, p.link, '|', p.title.raw, '| tpl', p.template, '| raw', (p.content.raw || '').length, '| elementor', el ? String(JSON.stringify(el)).length : 0) })
