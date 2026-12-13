@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
     inputs:
       modo:
-        description: "diag | prueba | aplicar | verificar"
+        description: "diag | diag2 | diag3 | prueba | aplicar | verificar | revertir"
         default: diag
         required: true
 permissions:
