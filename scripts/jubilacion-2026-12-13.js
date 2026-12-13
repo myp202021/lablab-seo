@@ -95,7 +95,9 @@ async function verificar() {
   var ok = true, v = await vivo('/' + SLUG + '/?nc=' + Date.now()), t = v.t
   var h1 = (t.match(/<h1[\s>]/g) || []).length, faq = /"@type":"FAQPage"/.test(t), noi = /<meta[^>]+name=.robots.[^>]*noindex/i.test(t)
   console.log('VERIF página', v.s, '| H1:', h1, '| FAQPage:', faq, '| noindex:', noi, '| title:', (t.match(/<title>([^<]*)/) || ['', ''])[1], '| desc:', (t.match(/<meta name="description" content="([^"]*)/) || ['', ''])[1])
-  ok = ok && v.s === 200 && h1 === 1 && faq && !noi
+  var crudo = /\[(section|row|col|\/section)[\s\]]/.test(t.replace(/<script[\s\S]*?<\/script>/g, '')), img = /og:image" content="([^"]+)/.exec(t)
+  console.log('VERIF shortcodes sin procesar:', crudo, '| og:image:', img && img[1], '| canonical:', (t.match(/rel=.canonical.[^>]*href=.([^"']+)/) || ['', ''])[1])
+  ok = ok && v.s === 200 && h1 === 1 && faq && !noi && !crudo
   var sm = await vivo('/wp-sitemap-posts-page-1.xml?nc=' + Date.now()); var en = sm.t.indexOf(URLN) >= 0; console.log('VERIF sitemap pages:', sm.s, en); ok = ok && en
   for (var u of ['/', '/servicios-para-empresas/', '/retiro-activo-programa-20260904/', '/retiro-activo-jubilacion-2026/']) { var x = await vivo(u + '?nc=' + Date.now()); var e = x.t.indexOf(SLUG) >= 0; console.log('VERIF enlace desde', u, x.s, e); ok = ok && e }
   var ll = await vivo('/llms.txt?nc=' + Date.now()); console.log('VERIF llms.txt con la URL nueva:', ll.s, ll.t.indexOf(SLUG) >= 0, '(requiere subir plugin v1.4 por wp-admin)')
