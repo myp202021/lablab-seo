@@ -1,0 +1,41 @@
+// GEO 13-12-2026 (2.º enfoque): URL propia para «programas de preparación para la jubilación para empresas en Chile».
+// MODO=diag (solo lectura) | prueba | aplicar | verificar. Vía proxy de Vercel (el WAF bloquea las IP de Actions).
+var fs = require('fs'), path = require('path'), W = require('./lib/wp-proxy'), wp = W.wp
+var MODO = process.env.MODO || 'diag'
+var DIR = path.join(__dirname, '../respaldos/2026-12-13-jubilacion'); fs.mkdirSync(DIR, { recursive: true })
+async function vivo(ruta) {
+  var r = await fetch(process.env.PROXY_URL + '/api/wp-proxy', { headers: { 'X-Proxy-Secret': process.env.PROXY_SECRET, 'X-WP-Path': ruta } })
+  return { s: r.status, t: await r.text() }
+}
+function hs(raw) { return (raw.match(/<h[1-3][^>]*>[\s\S]*?<\/h[1-3]>/g) || []).map(function (h) { return h.replace(/<(?!\/?h\d)[^>]+>/g, '').trim() }) }
+;(async function () {
+  if (MODO === 'diag') {
+    var pages = await W.todos('/wp-json/wp/v2/pages?status=publish&context=edit&_fields=id,slug,link,title,template,parent,content,meta', 20)
+    pages.forEach(function (p) { var el = p.meta && p.meta._elementor_data; console.log('PAGE', p.id, p.link, '|', p.title.raw, '| tpl', p.template, '| raw', (p.content.raw || '').length, '| elementor', el ? String(JSON.stringify(el)).length : 0) })
+    var rel = []
+    for (var q of ['jubil', 'retiro', 'pension', 'prejubil']) {
+      var r = await wp('/wp-json/wp/v2/posts?search=' + q + '&per_page=50&status=publish&_fields=id,link,title,date')
+      ;(r.j || []).forEach(function (p) { if (!rel.find(function (x) { return x.id === p.id })) rel.push(p) })
+    }
+    rel.forEach(function (p) { console.log('POST', p.id, p.date, p.link, '|', p.title.rendered) })
+    for (var id of [9265].concat(rel.filter(function (p) { return /retiro|jubil/i.test(p.link) }).map(function (p) { return p.id }))) {
+      var g = await wp('/wp-json/wp/v2/posts/' + id + '?context=edit&_fields=id,link,content,categories,featured_media,meta')
+      if (g.s !== 200) continue
+      var raw = g.j.content.raw
+      console.log('\n=== ', id, g.j.link, raw.length, 'chars | ld+json', (raw.match(/application\/ld\+json/g) || []).length, '| cat', g.j.categories, '| img', g.j.featured_media)
+      console.log(hs(raw).join('\n'))
+      fs.writeFileSync(path.join(DIR, 'diag-post-' + id + '.html'), raw)
+    }
+    var se = pages.find(function (p) { return p.slug === 'servicios-para-empresas' })
+    if (se) { var t = JSON.stringify(se.meta && se.meta._elementor_data || '') ; var i = t.search(/retiro/i); console.log('\nservicios-para-empresas retiro en elementor:', i, t.slice(Math.max(0, i - 600), i + 1500)) }
+    var cs = await wp('/wp-json/code-snippets/v1/snippets?per_page=100')
+    console.log('\ncode-snippets', cs.s, Array.isArray(cs.j) ? cs.j.map(function (x) { return x.id + ':' + x.name + ':' + x.active }).join(' | ') : JSON.stringify(cs.j).slice(0, 200))
+    var pl = await wp('/wp-json/wp/v2/plugins?_fields=plugin,status,version')
+    console.log('plugins', pl.s, Array.isArray(pl.j) ? pl.j.map(function (x) { return x.plugin + ':' + x.status }).join(' | ') : JSON.stringify(pl.j).slice(0, 200))
+    var ll = await vivo('/llms.txt'); console.log('llms.txt', ll.s, ll.t.length, /retiro-activo-programa/.test(ll.t))
+    var home = await vivo('/'); var hi = home.t.search(/retiro/i); console.log('home', home.s, 'retiro en portada:', hi, home.t.slice(Math.max(0, hi - 300), hi + 400).replace(/\s+/g, ' '))
+    var hrefs = (home.t.match(/href="https:\/\/www\.lablab\.cl\/[^"]*"/g) || []).filter(function (v, i, a) { return a.indexOf(v) === i }); console.log('enlaces portada:', hrefs.join(' '))
+    var sm = await vivo('/wp-sitemap.xml'); console.log('sitemap', sm.s, sm.t.slice(0, 600))
+    return
+  }
+})()
