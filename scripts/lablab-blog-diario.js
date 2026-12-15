@@ -453,7 +453,13 @@ async function main() {
   if (conBrecha.length + sinBrecha.length <= 5) console.log('⚠️ TEMAS POR ACABARSE: quedan solo ' + (conBrecha.length + sinBrecha.length) + ' temas sin publicar: agregar temas nuevos a TEMAS.')
   // Elegir tema y validar el outline contra lo publicado: si el slug/título generado ya existe,
   // es el mismo tema con otras palabras → descartar y probar otro (antes se publicaba con -fecha y duplicaba)
-  var tema, outline
+  var tema, outline, art, control
+  // 15-12-2026: si el control anti-invención no queda limpio, se descarta ese artículo y se genera UNO más con otro
+  // tema libre (máximo 2 temas por corrida, con todas las guardas). Si el segundo tampoco pasa, falla como antes.
+  var MAX_TEMAS = 2
+  for (var vueltaTema = 1; vueltaTema <= MAX_TEMAS; vueltaTema++) {
+  if (vueltaTema > 1) console.log('\n🔁 Tema ' + vueltaTema + '/' + MAX_TEMAS + ': se descartó «' + art.titulo_seo + '» (control anti-invención no quedó limpio). Probando otro tema libre...\n')
+  outline = null
   for (var intento = 0; intento < 6; intento++) {
     if (!disponibles.length && sinBrecha.length) { disponibles = sinBrecha; sinBrecha = [] }
     if (!disponibles.length) break
@@ -501,7 +507,7 @@ async function main() {
   console.log('  🔗 Paso 3: Unificando artículo...')
   var contenidoFinal = seccionesHtml.join('\n\n')
 
-  var art = {
+  art = {
     titulo_seo: outline.titulo_seo,
     meta_description: outline.meta_description,
     slug: outline.slug,
@@ -546,8 +552,11 @@ async function main() {
   art.contenido_html = (await require('./lib/verificar-fuentes').verificarFuentes(art.contenido_html, { dominioPropio: 'lablab.cl' })).html
   // M&P 2-12-2026 (Christopher: «no debe existir NINGÚN post con contenido inventado»; dejar en borrador NO es solución):
   // control anti-invención con reescritura automática (lib/chequeo-contenido.js, hasta 3 vueltas). Si no queda limpio, NO se publica y el workflow falla.
-  var control = await CP.controlar({ titulo: art.titulo_seo, html: art.contenido_html, fetch: fetch })
-  if (!control.ok) { process.exitCode = 1; return }
+  control = await CP.controlar({ titulo: art.titulo_seo, html: art.contenido_html, fetch: fetch })
+  if (control.ok) break
+  if (vueltaTema === MAX_TEMAS) { console.log('  ❌ Ninguno de los ' + MAX_TEMAS + ' temas pasó el control anti-invención. No se publica.'); process.exitCode = 1; return }
+  // El tema fallido ya salió de «disponibles» (splice): no se vuelve a elegir en esta corrida.
+  }
   art.contenido_html = control.html
   // Imagen destacada obligatoria (foto CC0 real, única en el sitio). Sin imagen no se publica.
   var mediaId = await CP.imagen({ titulo: art.titulo_seo, fetch: fetch, wp: wpProxy })

@@ -7,7 +7,7 @@
 // Uso:
 //   var C = require('./lib/chequeo-contenido')
 //   SYSTEM_PROMPT += C.REGLAS_PROMPT
-//   var r = await C.revisarYCorregir({ titulo, html, cliente: 'LabLab', hechos: [...], openaiKey, fetch })
+//   var r = await C.revisarYCorregir({ titulo, html, cliente: 'LabLab', hechos: [...], openaiKey, fetch, extra: fn(html) → [{tipo,frase}] (opcional) })
 //   if (!r.ok) { console.log('❌ No se publica: ' + r.problemas.map(p => p.tipo + ': ' + p.frase).join(' | ')); process.exitCode = 1; return }
 //   html = r.html
 //
@@ -93,6 +93,7 @@ async function revisarYCorregir(o) {
   var html = o.html, problemas = [], intentos = o.intentos || 3
   for (var i = 0; i <= intentos; i++) {
     problemas = await revisar({ titulo: o.titulo, html: html, cliente: o.cliente, hechos: o.hechos, llm: llm })
+    if (typeof o.extra === 'function') problemas = (o.extra(html) || []).concat(problemas) // 15-12-2026: reglas propias del cliente (p. ej. revisarLabLab) entran al ciclo de reescritura
     console.log('  🔎 chequeo anti-invención ' + (i + 1) + ': ' + (problemas.length ? problemas.length + ' problema(s): ' + problemas.slice(0, 4).map(function (p) { return p.tipo }).join(', ') : 'limpio'))
     if (!problemas.length) return { ok: true, html: html, problemas: [], intentos: i }
     if (i === intentos) break

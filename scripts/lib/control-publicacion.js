@@ -23,8 +23,8 @@ function revisarLabLab(html) {
 }
 
 async function controlar(o) {
-  var r = await C.revisarYCorregir({ titulo: o.titulo, html: o.html, cliente: 'LabLab', hechos: HECHOS, openaiKey: o.openaiKey || process.env.OPENAI_API_KEY, fetch: o.fetch, llm: o.llm, intentos: o.intentos || 3 })
-  var extra = revisarLabLab(r.html)
+  var r = await C.revisarYCorregir({ titulo: o.titulo, html: o.html, cliente: 'LabLab', hechos: HECHOS, openaiKey: o.openaiKey || process.env.OPENAI_API_KEY, fetch: o.fetch, llm: o.llm, intentos: o.intentos || 3, extra: revisarLabLab })
+  var extra = r.ok ? revisarLabLab(r.html) : [] // ya va dentro del ciclo; se repite por seguridad
   if (extra.length) { r.ok = false; r.problemas = (r.problemas || []).concat(extra) }
   if (!r.ok) console.log('  ❌ Control anti-invención: NO se publica. ' + r.problemas.slice(0, 6).map(function (p) { return p.tipo + ': ' + String(p.frase).slice(0, 120) }).join(' | '))
   else console.log('  ✅ Control anti-invención OK')
