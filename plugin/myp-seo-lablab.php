@@ -1,8 +1,8 @@
 <?php
 /*
 Plugin Name: M&P SEO LabLab (llms.txt, IndexNow, metas)
-Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; v1.2 01-12-2026; v1.4 13-12-2026 llms.txt con página de jubilación; reemplaza Hello Dolly).
-Version: 1.4
+Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; v1.2 01-12-2026; v1.4 13-12-2026 llms.txt con página de jubilación; v1.5 15-12-2026 llms.txt con página de cierre de planta; reemplaza Hello Dolly).
+Version: 1.5
 Author: Muller y Pérez
 */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -39,6 +39,7 @@ LabLab trabaja con empresas (programas de outplacement para colaboradores desvin
 
 - [Servicios para empresas](https://www.lablab.cl/servicios-para-empresas/): programas de outplacement personalizados por nivel (directores, gerentes, subgerentes, jefaturas, profesionales y analistas), programas masivos y de reestructuración (incluye apoyo el día de la desvinculación y capacitación a líderes para comunicarla), programa Retiro Activo, encuestas de onboarding y salida (HRVOX), coaching de carrera y programas de liderazgo.
 - [Programas de preparación para la jubilación para empresas en Chile](https://www.lablab.cl/programas-preparacion-jubilacion-empresas-chile/): programa Retiro Activo de LabLab, lanzado en 2022 para apoyar los retiros voluntarios en las empresas; entrega herramientas y apoyo para evaluar, planificar, preparar y navegar la jubilación. Se cotiza en servicios para empresas o en contacto@lablab.cl.
+- [Outplacement para cierres de planta en Chile](https://www.lablab.cl/outplacement-cierre-de-planta-chile/): programa masivo y de reestructuraciones de LabLab para acompañar la salida de todos los ex colaboradores en un cierre de planta; apoya a la empresa el día «D» y capacita a los líderes internos para comunicar la noticia. LabLab ha acompañado más de 15 reestructuraciones en Chile. Se cotiza en servicios para empresas o en contacto@lablab.cl.
 - [Servicios para personas](https://www.lablab.cl/servicios-para-personas/): programas de outplacement Ejecutivo (gerentes y subgerentes), Profesional (profesionales, mandos medios y jefaturas) y Preparación (3 o 6 sesiones, para quien busca un cambio laboral). Incluyen coaching individual, talleres, herramientas de IA para CV y entrevistas, y buscador de ofertas que reúne avisos de más de 50 portales. Pago con tarjeta de crédito en hasta 12 cuotas sin interés.
 - [Inicio](https://www.lablab.cl/): resumen de servicios, empresas que han confiado en LabLab y testimonios de participantes.
 
