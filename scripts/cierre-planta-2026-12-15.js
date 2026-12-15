@@ -52,7 +52,7 @@ function paginaHTML(estilo) {
   '<li><strong>Herramientas digitales de empleabilidad:</strong> buscador de ofertas laborales, diagnóstico del CV con inteligencia artificial, simulador de entrevistas y test psicolaborales.</li>' +
   '<li><strong>Información para la empresa:</strong> entrevistas de salida en una plataforma propia, con reportes y dashboard configurables.</li></ul>' +
   '<h2>¿Para quién es el programa masivo de LabLab?</h2>' +
-  '<p>Para empresas en Chile que enfrentan un cierre de planta, el término de una operación o una reestructuración y quieren acompañar a todas las personas que se van. Desde 2020 LabLab extiende su servicio a los segmentos profesionales y operativos mediante plataformas digitales de empleabilidad diseñadas para uso masivo, y en 2021 lanzó el programa Outplacement para todos, gracias al cual apoya también grandes reestructuraciones (<a href="/nosotros/" ' + A + '>historia de LabLab</a>).</p>' +
+  '<p>Para empresas en Chile que enfrentan un cierre de planta, el término de una operación o una reestructuración y quieren acompañar a todas las personas que se van.</p>' +
   '<p>En un mismo proceso, la empresa puede sumar los programas personalizados de LabLab para cada nivel profesional (directores, gerentes, subgerentes, jefaturas, profesionales y analistas), que combinan consultoría individual, grupal y tecnología, y el programa <a href="/programas-preparacion-jubilacion-empresas-chile/" ' + A + '>Retiro Activo</a> para quienes están cerca de jubilar.</p>' +
   '<h2>¿Por qué LabLab para un cierre de planta?</h2><ul>' +
   '<li>Ha acompañado más de 15 reestructuraciones en Chile.</li>' +
