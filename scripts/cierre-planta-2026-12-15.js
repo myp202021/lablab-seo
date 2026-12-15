@@ -80,8 +80,8 @@ var CAMBIOS = [
 async function existeSlug() { var a = await wp('/wp-json/wp/v2/pages?slug=' + SLUG + '&status=publish,draft,private,trash&context=edit&_fields=id,status'); return Array.isArray(a.j) && a.j[0] }
 async function verificar() {
   var ok = true, v = await vivo('/' + SLUG + '/?nc=' + Date.now()), t = v.t
-  var h1 = (t.match(/<h1[\s>]/g) || []).length, faq = /"@type":"FAQPage"/.test(t), noi = /<meta[^>]+name=.robots.[^>]*noindex/i.test(t)
-  console.log('VERIF página', v.s, '| H1:', h1, '| FAQPage:', faq, '| noindex:', noi, '| title:', (t.match(/<title>([^<]*)/) || ['', ''])[1], '| desc:', (t.match(/<meta name="description" content="([^"]*)/) || ['', ''])[1])
+  var h1 = (t.match(/<h1[\s>]/g) || []).length, faq = /"@type":"FAQPage"/.test(t), nfaq = (t.match(/"@type":\s*"FAQPage"/g) || []).length, noi = /<meta[^>]+name=.robots.[^>]*noindex/i.test(t)
+  console.log('VERIF página', v.s, '| H1:', h1, '| FAQPage:', faq, nfaq, '| noindex:', noi, '| title:', (t.match(/<title>([^<]*)/) || ['', ''])[1], '| desc:', (t.match(/<meta name="description" content="([^"]*)/) || ['', ''])[1])
   var crudo = /\[(section|row|col|\/section)[\s\]]/.test(t.replace(/<script[\s\S]*?<\/script>/g, '')), img = /og:image" content="([^"]+)/.exec(t)
   console.log('VERIF shortcodes sin procesar:', crudo, '| og:image:', img && img[1], '| canonical:', (t.match(/rel=.canonical.[^>]*href=.([^"']+)/) || ['', ''])[1])
   ok = ok && v.s === 200 && h1 === 1 && faq && !noi && !crudo
@@ -94,6 +94,13 @@ function wpProxy(ruta, opts) { opts = opts || {}; opts.headers = Object.assign({
 async function principal() {
   var CP = require('./lib/control-publicacion')
   if (MODO === 'verificar') return verificar()
+  if (MODO === 'indexnow') {
+    var CL = '434d50eeb044c41d60e514bf9243b624', k = await vivo('/' + CL + '.txt?nc=' + Date.now()); console.log('clave IndexNow en el sitio:', k.s, k.t.trim() === CL)
+    var urls = [URLN, 'https://www.lablab.cl/servicios-para-empresas/', GUIA]
+    var r = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' }, body: JSON.stringify({ host: 'www.lablab.cl', key: CL, keyLocation: 'https://www.lablab.cl/' + CL + '.txt', urlList: urls }) })
+    console.log('IndexNow', r.status, (await r.text()).slice(0, 200), urls.join(' ')); if (r.status !== 200 && r.status !== 202) process.exitCode = 1
+    return verificar()
+  }
   if (MODO === 'revertir') {
     var pg = await existeSlug(); if (pg) { var d = await wp('/wp-json/wp/v2/pages/' + pg.id, null, 'DELETE'); console.log('página a papelera', pg.id, d.s) }
     for (var c of CAMBIOS) { var f = path.join(DIR, 'antes-' + c[0] + '-' + c[1] + '.json'); if (!fs.existsSync(f)) continue; var b = JSON.parse(fs.readFileSync(f)); var w = await wp('/wp-json/wp/v2/' + c[0] + '/' + c[1], { content: b.raw }); console.log('restaurado', c[0], c[1], w.s) }
@@ -134,7 +141,7 @@ async function principal() {
   await verificar()
 }
 ;(async function () {
-  if (['prueba', 'aplicar', 'verificar', 'revertir'].indexOf(MODO) >= 0) return principal()
+  if (['prueba', 'aplicar', 'verificar', 'revertir', 'indexnow'].indexOf(MODO) >= 0) return principal()
   if (MODO === 'diag') {
     for (var u of ['/servicios-para-empresas/', '/', '/nosotros/']) {
       var v = await vivo(u), t = txt(v.t), re = /masivo|reestructur|planta|colectiv|democratizar|100 |15 /gi, m, ult = -9999
