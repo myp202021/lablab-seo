@@ -105,7 +105,10 @@ async function principal() {
   var html = paginaHTML(estilo)
   fs.writeFileSync(path.join(DIR, 'pagina-nueva.html'), html)
   var duro = CP.revisarLabLab(html).concat(require('./lib/chequeo-contenido').revisarDuro(html)); if (/TransformAcci/i.test(html)) duro.push({ tipo: 'competidor', frase: 'TransformAcción' })
-  var c1 = await CP.controlar({ titulo: TITULO, html: html, fetch: fetch, intentos: 0 })
+  // Control estricto: se revisa el HTML que se publica (sin reescritura) y se listan los reparos completos
+  var pr = await require('./lib/chequeo-contenido').revisar({ titulo: TITULO, html: html, cliente: 'LabLab', hechos: CP.HECHOS, openaiKey: process.env.OPENAI_API_KEY, fetch: fetch })
+  pr.forEach(function (p) { console.log('  REPARO', JSON.stringify(p)) })
+  var c1 = { ok: !pr.length, problemas: pr }; console.log(c1.ok ? '  ✅ Control anti-invención OK (HTML final)' : '  ❌ Control anti-invención con reparos')
   if (!c1.ok || duro.length) { console.log('❌ control:', JSON.stringify(duro.concat(c1.problemas || []))); process.exitCode = 1; return }
   var ya = await existeSlug(); console.log('slug existente:', JSON.stringify(ya || null))
   var planes = []
