@@ -1,8 +1,8 @@
 <?php
 /*
 Plugin Name: M&P SEO LabLab (llms.txt, IndexNow, metas)
-Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; v1.2 01-12-2026; v1.4 13-12-2026 llms.txt con página de jubilación; v1.5 15-12-2026 llms.txt con página de cierre de planta; v1.6 16-12-2026 verificación de Search Console (prefijo https://www.lablab.cl/) para enviar el sitemap y llms.txt con la página de outplacement para empresas y la guía de minería; reemplaza Hello Dolly).
-Version: 1.6
+Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; v1.2 01-12-2026; v1.4 13-12-2026 llms.txt con página de jubilación; v1.5 15-12-2026 llms.txt con página de cierre de planta; v1.6 16-12-2026 verificación de Search Console (prefijo https://www.lablab.cl/) para enviar el sitemap y llms.txt con la página de outplacement para empresas y la guía de minería; v1.7 16-12-2026 archivos de categoría con título, descripción, canonical, datos estructurados y H1; texto alternativo en imágenes sin alt; metas de 70–155 caracteres; llms.txt con URL limpias; reemplaza Hello Dolly).
+Version: 1.7
 Author: Muller y Pérez
 */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -65,7 +65,7 @@ LabLab trabaja con empresas (programas de outplacement para colaboradores desvin
 - [Outplacement en minería en Chile: guía para empresas mineras](https://www.lablab.cl/outplacement-en-mineria-en-chile-guia-para-empresas-mineras/)
 - [Outplacement: precio y costos](https://www.lablab.cl/outplacement-chile-precio-2026/)
 - [Retiro activo y jubilación](https://www.lablab.cl/retiro-activo-jubilacion-2026/)
-- [Programa de retiro activo para empresas](https://www.lablab.cl/retiro-activo-programa-20260904/)
+- [Programa de retiro activo para empresas](https://www.lablab.cl/retiro-activo-programa/)
 
 ## Opcional
 
@@ -87,6 +87,10 @@ function myp_lablab_descripcion() {
 	if ( is_front_page() ) {
 		return 'LabLab: consultora chilena de outplacement, recolocación laboral y retiro activo. Acompañamos a empresas en desvinculaciones y a personas en su transición laboral.';
 	}
+	if ( is_category() ) {
+		$t = trim( wp_strip_all_tags( term_description(), true ) );
+		return myp_lablab_recortar( '' !== $t ? $t : 'Artículos del blog de LabLab sobre ' . single_cat_title( '', false ) . ': outplacement, transición laboral y empleo en Chile.' );
+	}
 	if ( ! is_singular() ) {
 		return '';
 	}
@@ -94,7 +98,7 @@ function myp_lablab_descripcion() {
 		96   => 'Programas de outplacement para empresas: por nivel de cargo, masivos y de reestructuración, Retiro Activo, encuestas de salida y coaching de carrera.',
 		119  => 'Programas de outplacement para personas: Ejecutivo, Profesional y Preparación, con coaching individual, talleres y herramientas de IA para tu búsqueda.',
 		179  => 'Conoce LabLab, consultora chilena de transiciones laborales: historia, principios, directorio y equipo de coaches senior.',
-		1256 => 'Política de privacidad y uso de datos personales de LabLab.',
+		1256 => 'Política de privacidad y uso de datos personales de LabLab, consultora chilena de transición laboral: cómo tratamos la información de quienes usan el sitio.',
 		9502 => 'Estudios propios de LabLab sobre outplacement, recolocación, desvinculaciones y marca empleadora en Chile, con su metodología.',
 		9503 => 'Estudio de Cadem para LabLab (abril 2026): recolocación de personas con y sin outplacement a 4 y 12 meses en Chile.',
 		9504 => 'Costo de una desvinculación judicializada en Chile: modelo de LabLab con datos de la Dirección del Trabajo y del Poder Judicial.',
@@ -110,8 +114,16 @@ function myp_lablab_descripcion() {
 	}
 	$t = has_excerpt( $p ) ? $p->post_excerpt : strip_shortcodes( $p->post_content );
 	$t = trim( wp_strip_all_tags( $t, true ) );
-	if ( mb_strlen( $t ) > 158 ) {
-		$t = wp_trim_words( $t, 24, '…' );
+	return myp_lablab_recortar( $t );
+}
+
+// v1.7 (16-12-2026): la descripción queda entre 70 y 155 caracteres (corta en una palabra).
+function myp_lablab_recortar( $t ) {
+	$t = trim( preg_replace( '/\s+/u', ' ', $t ) );
+	if ( mb_strlen( $t ) > 155 ) {
+		$c = mb_substr( $t, 0, 153 );
+		$e = mb_strrpos( $c, ' ' );
+		$t = rtrim( mb_substr( $c, 0, $e ? $e : 153 ), ' ,;:.-' ) . '…';
 	}
 	return $t;
 }
@@ -129,8 +141,8 @@ add_action( 'wp_head', function () {
 		return;
 	}
 	echo '<meta name="description" content="' . esc_attr( $d ) . '">' . "\n";
-	$titulo = is_front_page() ? get_bloginfo( 'name' ) : single_post_title( '', false );
-	$url    = is_front_page() ? home_url( '/' ) : get_permalink();
+	$titulo = is_front_page() ? get_bloginfo( 'name' ) : ( is_category() ? myp_lablab_titulo_categoria() : single_post_title( '', false ) );
+	$url    = is_front_page() ? home_url( '/' ) : ( is_category() ? get_term_link( get_queried_object() ) : get_permalink() );
 	echo '<meta property="og:locale" content="es_CL">' . "\n";
 	echo '<meta property="og:site_name" content="LabLab">' . "\n";
 	echo '<meta property="og:type" content="' . ( is_singular( 'post' ) ? 'article' : 'website' ) . '">' . "\n";
@@ -163,3 +175,112 @@ add_filter( 'wp_robots', function ( $r ) {
 add_filter( 'wp_sitemaps_add_provider', function ( $provider, $name ) {
 	return 'users' === $name ? false : $provider;
 }, 10, 2 );
+
+// v1.7 (16-12-2026): archivos de categoría con título de 30–60 caracteres, canonical, datos estructurados y H1.
+function myp_lablab_titulo_categoria() {
+	$t = array(
+		'blog'               => 'Blog de LabLab: outplacement y empleo en Chile',
+		'carrera'            => 'Desarrollo de carrera y cambio laboral',
+		'demanda-laboral'    => 'Demanda laboral en Chile: perfiles y sectores',
+		'noticias'           => 'Noticias del mercado laboral en Chile',
+		'ofertas-de-trabajo' => 'Ofertas de trabajo en Chile: cómo buscarlas',
+		'outplacement'       => 'Outplacement: guías para empresas y personas',
+	);
+	$o = get_queried_object();
+	return ( $o && isset( $t[ $o->slug ] ) ) ? $t[ $o->slug ] : single_cat_title( '', false ) . ' en el blog de LabLab';
+}
+add_filter( 'document_title_parts', function ( $p ) {
+	if ( is_category() ) {
+		$p['title'] = myp_lablab_titulo_categoria();
+	}
+	return $p;
+} );
+add_action( 'wp_head', function () {
+	if ( ! is_category() ) {
+		return;
+	}
+	$o   = get_queried_object();
+	$url = get_term_link( $o );
+	$pag = max( 1, (int) get_query_var( 'paged' ) );
+	$can = $pag > 1 ? trailingslashit( $url ) . 'page/' . $pag . '/' : $url;
+	echo '<link rel="canonical" href="' . esc_url( $can ) . '">' . "\n";
+	$ld = array(
+		'@context' => 'https://schema.org',
+		'@graph'   => array(
+			array(
+				'@type'       => 'CollectionPage',
+				'@id'         => $url . '#coleccion',
+				'url'         => $url,
+				'name'        => myp_lablab_titulo_categoria(),
+				'description' => myp_lablab_descripcion(),
+				'inLanguage'  => 'es-CL',
+				'isPartOf'    => array( '@type' => 'WebSite', 'name' => 'LabLab', 'url' => home_url( '/' ) ),
+				'publisher'   => array( '@type' => 'Organization', 'name' => 'LabLab', 'url' => home_url( '/' ) ),
+			),
+			array(
+				'@type'           => 'BreadcrumbList',
+				'itemListElement' => array(
+					array( '@type' => 'ListItem', 'position' => 1, 'name' => 'Inicio', 'item' => home_url( '/' ) ),
+					array( '@type' => 'ListItem', 'position' => 2, 'name' => single_cat_title( '', false ), 'item' => $url ),
+				),
+			),
+		),
+	);
+	echo '<scr' . 'ipt type="application/ld+json">' . wp_json_encode( $ld, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE ) . '</scr' . 'ipt>' . "\n";
+}, 2 );
+
+// v1.7: texto alternativo para imágenes del tema, formularios y plugins que salen sin alt.
+function myp_lablab_alt( $src ) {
+	$f = strtolower( basename( wp_parse_url( $src, PHP_URL_PATH ) ) );
+	$mapa = array(
+		'group-326-1'            => 'Paso 1 del formulario: datos personales',
+		'group-327-1'            => 'Paso 2 del formulario: experiencia laboral',
+		'group-328-1'            => 'Paso 3 del formulario: formación académica',
+		'buscador_de_ofertas'    => 'Buscador de ofertas laborales de LabLab',
+		'cv_con_inteligencia'    => 'Diagnóstico de CV con inteligencia artificial de LabLab',
+		'simulador_de_entrevistas' => 'Simulador de entrevistas de LabLab',
+		'test_psicoloaborales'   => 'Test psicolaborales de LabLab',
+		'entrevista_de_salida'   => 'Encuesta de salida de LabLab',
+		'fernanda-palacios'      => 'Fernanda Palacios, equipo LabLab',
+		'paola_stella'           => 'Paola Stella, equipo LabLab',
+		'erick-vargas'           => 'Erick Vargas, participante de LabLab',
+		'mask-group'             => 'Integrante del equipo de LabLab',
+		'manos-negocios'         => 'Equipo de trabajo dándose la mano',
+		'captura'                => 'Plataforma digital de LabLab',
+		'historia-de-instagram'  => 'Plataforma digital de LabLab',
+	);
+	foreach ( $mapa as $k => $v ) {
+		if ( false !== strpos( $f, $k ) ) {
+			return $v;
+		}
+	}
+	return 'LabLab, consultora de transición laboral';
+}
+add_action( 'template_redirect', function () {
+	if ( is_admin() || is_feed() || wp_doing_ajax() || ( defined( 'REST_REQUEST' ) && REST_REQUEST ) ) {
+		return;
+	}
+	ob_start( function ( $html ) {
+		if ( false === stripos( $html, '<img' ) ) {
+			return $html;
+		}
+		$html = preg_replace_callback( '/<img\b[^>]*>/i', function ( $m ) {
+			$tag = $m[0];
+			if ( preg_match( '/\balt\s*=\s*(["\'])\s*[^"\'\s]/i', $tag ) ) {
+				return $tag;
+			}
+			$src = preg_match( '/\bsrc\s*=\s*["\']([^"\']+)/i', $tag, $s ) ? $s[1] : '';
+			$alt = esc_attr( myp_lablab_alt( $src ) );
+			$tag = preg_replace( '/\salt\s*=\s*(["\'])\s*\1/i', '', $tag );
+			return preg_replace( '/^<img\b/i', '<img alt="' . $alt . '"', $tag );
+		}, $html );
+		if ( is_category() && ! preg_match( '/<h1[\s>]/i', $html ) ) {
+			$h1  = '<div class="container" style="padding-top:30px"><h1 class="myp-archivo-h1">' . esc_html( single_cat_title( '', false ) ) . '</h1>';
+			$d   = trim( wp_strip_all_tags( term_description() ) );
+			$h1 .= $d ? '<p>' . esc_html( $d ) . '</p>' : '';
+			$h1 .= '</div>';
+			$html = preg_replace( '/(<div id="content" class="blog-wrapper blog-archive[^"]*">)/', '$1' . $h1, $html, 1 );
+		}
+		return $html;
+	} );
+}, 0 );
