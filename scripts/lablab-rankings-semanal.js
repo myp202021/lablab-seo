@@ -205,7 +205,7 @@ async function main() {
   // (b) Intención ya cubierta por un ranking/comparativa existente (con sinónimos: recolocación = outplacement, etc.). Vale también para los temas de brecha.
   var rankTitles = existTitles.filter(function(e) { return G.esRanking(e, TITULOS_TEMAS) })
   var disponibles = TEMAS.filter(function(t) {
-    var cub = G.intencionCubierta(t.titulo, rankTitles, SINONIMOS)
+    var cub = G.intencionCubierta(t.titulo, rankTitles, SINONIMOS) || G.cubiertoEnBlog(t.titulo, existTitles, SINONIMOS)
     if (cub) console.log('  (intención ya cubierta) ' + t.titulo + ' ≈ ' + cub)
     return !cub && !existTitles.some(function(e) { return similarity(e, t.titulo) > 0.7 }) && (t.qa || !temaPublicado(t.titulo, existTitles))
   })

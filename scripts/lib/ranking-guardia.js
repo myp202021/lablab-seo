@@ -33,6 +33,18 @@ function intencionCubierta(titulo, titulosRanking, sinonimos) {
   }
   return null
 }
+// 16-12-2026: el ranking semanal publicó «Comparativa de outplacement ejecutivo vs masivo» aunque existía el artículo
+// «Outplacement Ejecutivo vs Masivo: Diferencias 2026» (no era «ranking», así que no se comparaba). Cubierto también si
+// TODAS las claves del tema (2 o más) están en un artículo cualquiera del blog que tenga a lo más 2 claves extra.
+function cubiertoEnBlog(titulo, titulos, sinonimos) {
+  var k = claves(titulo, sinonimos)
+  if (k.length < 2) return null
+  for (var i = 0; i < titulos.length; i++) {
+    var e = claves(titulos[i], sinonimos)
+    if (e.length <= k.length + 2 && k.every(function (w) { return e.indexOf(w) >= 0 })) return titulos[i]
+  }
+  return null
+}
 // posts: [{id,date_gmt,modified_gmt,status,title}] (title.raw o .rendered). Publicado: cuenta la fecha de publicación;
 // borrador/pendiente/programado: cuenta la última modificación (el agente reescribe el mismo borrador).
 function recienteRanking(posts, opts) {
@@ -51,4 +63,4 @@ function rutaRecientes(horas) {
   var d = new Date(Date.now() - (horas || 48) * 3600e3).toISOString().slice(0, 19)
   return '/wp-json/wp/v2/posts?status=publish,draft,pending,future,private&modified_after=' + d + '&per_page=50&context=edit&_fields=id,date_gmt,modified_gmt,status,title,slug'
 }
-module.exports = { norm: norm, esRanking: esRanking, claves: claves, intencionCubierta: intencionCubierta, recienteRanking: recienteRanking, rutaRecientes: rutaRecientes, forzado: function () { return process.env.FORZAR === '1' } }
+module.exports = { norm: norm, esRanking: esRanking, claves: claves, intencionCubierta: intencionCubierta, cubiertoEnBlog: cubiertoEnBlog, recienteRanking: recienteRanking, rutaRecientes: rutaRecientes, forzado: function () { return process.env.FORZAR === '1' } }
