@@ -1,8 +1,8 @@
 <?php
 /*
 Plugin Name: M&P SEO LabLab (llms.txt, IndexNow, metas)
-Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; v1.2 01-12-2026; v1.4 13-12-2026 llms.txt con página de jubilación; v1.5 15-12-2026 llms.txt con página de cierre de planta; reemplaza Hello Dolly).
-Version: 1.5
+Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; v1.2 01-12-2026; v1.4 13-12-2026 llms.txt con página de jubilación; v1.5 15-12-2026 llms.txt con página de cierre de planta; v1.6 16-12-2026 verificación de Search Console (prefijo https://www.lablab.cl/) para enviar el sitemap; reemplaza Hello Dolly).
+Version: 1.6
 Author: Muller y Pérez
 */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -117,6 +117,8 @@ function myp_lablab_descripcion() {
 // v1.3 (02-12-2026): verificación de Bing Webmaster (christopher@) por meta.
 add_action( 'wp_head', function () {
 	echo '<meta name="msvalidate.01" content="670F3C3DD1261C6725F885D0882F17CD">' . "\n";
+	// v1.6 (16-12-2026): Search Console de christopher@ (propiedad https://www.lablab.cl/), para enviar wp-sitemap.xml.
+	echo '<meta name="google-site-verification" content="UUmwvTz1RGIkB-3TjIO6OxzEgJ6q_O1hLBqRv5gQ-Vw">' . "\n";
 }, 0 );
 
 add_action( 'wp_head', function () {

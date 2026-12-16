@@ -11,6 +11,22 @@ on:
         description: 'PRUEBA=1: hace todo (texto, control anti-invención, foto) menos publicar'
         required: false
         default: '0'
+      tema:
+        description: 'Tema fijo para una corrida extra (opcional)'
+        required: false
+        default: ''
+      tema_kw:
+        description: 'Keyword del tema fijo (opcional)'
+        required: false
+        default: ''
+      tema_ia:
+        description: 'Pregunta de IA que ataca el tema fijo (opcional)'
+        required: false
+        default: ''
+      sin_aviso:
+        description: '1 = no mandar el correo automático de aviso'
+        required: false
+        default: '0'
 
 # Nunca dos corridas a la vez (18 nov 2026: dos procesos simultáneos publicaron el mismo tema)
 concurrency:
@@ -46,6 +62,10 @@ jobs:
           PROXY_SECRET: ${{ secrets.PROXY_SECRET }}
           FORZAR: ${{ github.event.inputs.forzar }}
           PRUEBA: ${{ github.event.inputs.prueba }}
+          TEMA: ${{ github.event.inputs.tema }}
+          TEMA_KW: ${{ github.event.inputs.tema_kw }}
+          TEMA_IA: ${{ github.event.inputs.tema_ia }}
+          SIN_AVISO: ${{ github.event.inputs.sin_aviso }}
 
       - name: "Alerta si falla"
         if: failure()
