@@ -2,7 +2,7 @@
 /*
 Plugin Name: M&P SEO LabLab (llms.txt, IndexNow, metas)
 Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; v1.2 01-12-2026; v1.4 13-12-2026 llms.txt con página de jubilación; v1.5 15-12-2026 llms.txt con página de cierre de planta; v1.6 16-12-2026 verificación de Search Console (prefijo https://www.lablab.cl/) para enviar el sitemap y llms.txt con la página de outplacement para empresas y la guía de minería; v1.7 16-12-2026 archivos de categoría con título, descripción, canonical, datos estructurados y H1; texto alternativo en imágenes sin alt; metas de 70–155 caracteres; llms.txt con URL limpias; reemplaza Hello Dolly).
-Version: 1.7
+Version: 1.8
 Author: Muller y Pérez
 */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -284,3 +284,26 @@ add_action( 'template_redirect', function () {
 		return $html;
 	} );
 }, 0 );
+
+// v1.8 (17-12-2026): /robots.txt lo responde nginx sin pasar por WordPress (404 de 153 bytes). Si la carpeta raíz permite
+// escribir, se crea el archivo físico una sola vez (no pisa uno existente). Mismo contenido que lablab-seo/raiz/robots.txt.
+add_action( 'init', function () {
+	if ( get_option( 'myp_robots_fisico' ) || file_exists( ABSPATH . 'robots.txt' ) ) return;
+	$txt = <<<'MYP_ROBOTS'
+User-agent: *
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: PerplexityBot
+User-agent: Google-Extended
+Allow: /
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://www.lablab.cl/wp-sitemap.xml
+MYP_ROBOTS;
+	$ok = is_writable( ABSPATH ) ? @file_put_contents( ABSPATH . 'robots.txt', $txt . "\n" ) : false;
+	update_option( 'myp_robots_fisico', $ok ? 'creado ' . gmdate( 'Y-m-d' ) : 'sin permiso ' . gmdate( 'Y-m-d' ), false );
+} );
