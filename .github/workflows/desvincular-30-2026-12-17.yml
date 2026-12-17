@@ -1,0 +1,35 @@
+name: "GEO 17-12 desvincular a 30 personas (manual)"
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "diag | prueba | aplicar | indexnow | verificar | revertir"
+        default: diag
+        required: true
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/desvincular-30-2026-12-17.js
+        env:
+          MODO: ${{ inputs.modo }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY_GRILLAS: ${{ secrets.ANTHROPIC_API_KEY_GRILLAS }}
+          LABLAB_WP_USER: ${{ secrets.LABLAB_WP_USER }}
+          LABLAB_WP_APP_PASSWORD: ${{ secrets.LABLAB_WP_APP_PASSWORD }}
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+          PROXY_SECRET: ${{ secrets.PROXY_SECRET }}
+      - name: Guardar respaldos
+        if: always()
+        run: |
+          git config user.name "M&P SEO Agent"
+          git config user.email "agent@mulleryperez.cl"
+          git add -f respaldos/2026-12-17-desvincular-30 || true
+          git diff --cached --quiet || (git commit -m "respaldo GEO desvincular 30 2026-12-17 (${{ inputs.modo }}) [skip ci]" && git pull --rebase && git push)
