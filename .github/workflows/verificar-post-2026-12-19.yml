@@ -1,0 +1,24 @@
+name: "Verificar post (solo lectura, manual)"
+on:
+  workflow_dispatch:
+    inputs:
+      id: { required: true }
+      slug: { required: true }
+      busqueda: { required: false, default: "" }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/verificar-post-2026-12-19.js "${{ inputs.id }}" "${{ inputs.slug }}" ${{ inputs.busqueda }}
+        env:
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+          PROXY_SECRET: ${{ secrets.PROXY_SECRET }}
+          LABLAB_WP_USER: ${{ secrets.LABLAB_WP_USER }}
+          LABLAB_WP_APP_PASSWORD: ${{ secrets.LABLAB_WP_APP_PASSWORD }}
+      - uses: actions/upload-artifact@v4
+        with: { name: salida, path: salida/ }
