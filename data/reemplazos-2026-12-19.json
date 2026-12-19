@@ -1,0 +1,33 @@
+{
+ "wp": "https://www.lablab.cl",
+ "_motivo": "19-12-2026: post 10243 publicado con el título truncado y con capacidades de LabLab que no están en sus hechos (IA para análisis de datos, formación de consultores); se ajusta a lo que publica lablab.cl/servicios-para-empresas/ y se enlaza la fuente del estudio Cadem.",
+ "posts": [
+  {
+   "id": 10243,
+   "titulo": "¿Qué exigir a una consultora para reestructurar 1.000 puestos?",
+   "alt_media": "Consultora para reestructurar 1.000 puestos en Chile",
+   "reemplazos": [
+    [
+     "integramos IA para ofrecer un análisis detallado que respalda la toma de decisiones basada en datos.",
+     "la inteligencia artificial se usa en herramientas concretas del programa, como el diagnóstico del CV, junto con un simulador de entrevistas, test psicolaborales y un buscador que reúne ofertas de muchos portales."
+    ],
+    [
+     "por ejemplo, se enfatiza en la formación constante de sus consultores para ofrecer un servicio de alta calidad adaptado a las necesidades cambiantes del mercado.",
+     "por ejemplo, el acompañamiento lo hacen consultores senior y combina consultoría individual, grupal y tecnología según el nivel de cada persona."
+    ],
+    [
+     "utilizamos una plataforma digital que ofrece estas funcionalidades, asegurando que cada paso del proceso esté bien documentado y accesible para todas las partes interesadas.",
+     "las personas usan una plataforma digital propia con contenidos, test y herramientas, y las empresas reciben reportes y dashboards configurables de las entrevistas de salida."
+    ],
+    [
+     "se recolocaron exitosamente.",
+     "se recolocaron, frente al 41,1% de las personas desvinculadas sin outplacement (<a href=\"https://www.lablab.cl/estudios/impacto-outplacement-recolocacion-cadem/\">estudio Cadem para LabLab, abril de 2026</a>)."
+    ]
+   ],
+   "verificar": [
+    "integramos IA para ofrecer",
+    "se enfatiza en la formación constante"
+   ]
+  }
+ ]
+}
