@@ -2,7 +2,7 @@
 /*
 Plugin Name: M&P SEO LabLab (llms.txt, IndexNow, metas)
 Description: Sirve /llms.txt y la clave IndexNow; meta descripción y Open Graph en portada, entradas y páginas; archivos de autor fuera de Google. Muller y Pérez, 26-11-2026 (v1.1 27-11-2026; v1.2 01-12-2026; v1.4 13-12-2026 llms.txt con página de jubilación; v1.5 15-12-2026 llms.txt con página de cierre de planta; v1.6 16-12-2026 verificación de Search Console (prefijo https://www.lablab.cl/) para enviar el sitemap y llms.txt con la página de outplacement para empresas y la guía de minería; v1.7 16-12-2026 archivos de categoría con título, descripción, canonical, datos estructurados y H1; texto alternativo en imágenes sin alt; metas de 70–155 caracteres; llms.txt con URL limpias; reemplaza Hello Dolly; v1.9 21-12-2026 llms.txt con la sección de coaching ejecutivo).
-Version: 1.9
+Version: 2.0
 Author: Muller y Pérez
 */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
@@ -12,9 +12,15 @@ add_action( 'parse_request', function ( $wp ) {
 	// v1.2 (01-12-2026): slugs antiguos cuyo _wp_old_slug apunta a un borrador consolidado.
 	$myp_301 = array(
 		'que-es-un-servicio-de-outplacement-y-que-ofrece-2' => '/outplacement-necesidad-2026/',
+		// v2.0 (21-12-2026, aviso GSC «No se ha encontrado (404)»): URL antiguas que Google sigue rastreando.
+		'sobre-lablab' => '/nosotros/',
+		'contacto' => '/nosotros/',
+		'fast-race' => '/servicios-para-personas/',
+		'centro-de-recursos-para-la-reorganizacion' => '/servicios-para-empresas/',
 	);
-	if ( isset( $myp_301[ $r ] ) ) {
-		wp_redirect( home_url( $myp_301[ $r ] ), 301 );
+	$r_min = strtolower( $r );
+	if ( isset( $myp_301[ $r_min ] ) ) {
+		wp_redirect( home_url( $myp_301[ $r_min ] ), 301 );
 		exit;
 	}
 	// v1.3 (02-12-2026): verificación de Bing Webmaster (christopher@) por archivo.
@@ -308,3 +314,13 @@ MYP_ROBOTS;
 	$ok = is_writable( ABSPATH ) ? @file_put_contents( ABSPATH . 'robots.txt', $txt . "\n" ) : false;
 	update_option( 'myp_robots_fisico', $ok ? 'creado ' . gmdate( 'Y-m-d' ) : 'sin permiso ' . gmdate( 'Y-m-d' ), false );
 } );
+
+// v2.0 (21-12-2026, aviso GSC «Duplicada: el usuario no ha indicado ninguna versión canónica»): las páginas de adjunto
+// (/ellipse-1-3/, /11-2/…) son copias vacías de una imagen. 301 a la entrada que la contiene o, si no tiene, al archivo.
+add_action( 'template_redirect', function () {
+	if ( ! is_attachment() ) return;
+	$id = get_queried_object_id();
+	$padre = wp_get_post_parent_id( $id );
+	$destino = ( $padre && 'publish' === get_post_status( $padre ) ) ? get_permalink( $padre ) : wp_get_attachment_url( $id );
+	if ( $destino ) { wp_redirect( $destino, 301 ); exit; }
+}, 1 );
