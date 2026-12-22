@@ -1,0 +1,56 @@
+{
+ "wp": "https://www.lablab.cl",
+ "_motivo": "22-12-2026: LabLab confirmó por Nicole (correo 22-12 16:08): sesiones online y presenciales; regiones en línea; atienden todo Chile.",
+ "posts": [
+  {
+   "id": 10165,
+   "tipo": "pages",
+   "reemplazos": [
+    [
+     ">estudio de Cadem para LabLab</a> (abril de 2026).</p>",
+     ">estudio de Cadem para LabLab</a> (abril de 2026).</p><p><strong>Modalidad:</strong> LabLab atiende a personas de todo Chile. Las sesiones con el consultor se hacen por videollamada y también hay instancias presenciales; para quienes viven en otras regiones son en línea.</p>"
+    ],
+    [
+     "<li>Qué sesiones con el consultor son por videollamada y cuáles presenciales.</li>",
+     "<li>Cuántas personas están en regiones: sus sesiones con el consultor son en línea.</li>"
+    ],
+    [
+     "Al cotizar, indica en qué ciudad está cada persona y confirma la modalidad de las sesiones, en la",
+     "LabLab atiende a personas de todo Chile. Las sesiones con el consultor se hacen por videollamada y también hay instancias presenciales; para quienes viven en otras regiones son en línea. Para cotizar, indica en qué ciudad está cada persona, en la"
+    ],
+    [
+     "La modalidad de las sesiones con el consultor se confirma al cotizar el programa.",
+     "LabLab atiende a personas de todo Chile. Las sesiones con el consultor se hacen por videollamada y también hay instancias presenciales; para quienes viven en otras regiones son en línea."
+    ]
+   ],
+   "verificar": [
+    "se confirma al cotizar",
+    "confirma la modalidad"
+   ]
+  },
+  {
+   "id": 10116,
+   "reemplazos": [
+    [
+     " Si la persona vive en regiones, confirma al cotizar qué sesiones son por videollamada y cuáles presenciales.",
+     " LabLab atiende a personas de todo Chile: para quienes viven en regiones las sesiones son en línea."
+    ]
+   ],
+   "verificar": [
+    "confirma al cotizar qué sesiones"
+   ]
+  },
+  {
+   "id": 10232,
+   "reemplazos": [
+    [
+     "la modalidad para personas en regiones se confirma al cotizar;",
+     "sesiones en línea para personas en regiones;"
+    ]
+   ],
+   "verificar": [
+    "se confirma al cotizar"
+   ]
+  }
+ ]
+}
