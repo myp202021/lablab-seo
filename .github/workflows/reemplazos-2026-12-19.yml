@@ -6,6 +6,10 @@ on:
         description: "prueba | aplicar"
         default: prueba
         required: true
+      fecha:
+        description: "config data/reemplazos-<fecha>.json"
+        default: "2026-12-22"
+        required: true
 permissions:
   contents: write
 jobs:
@@ -20,6 +24,7 @@ jobs:
       - run: node scripts/reemplazos-2026-12-19.js
         env:
           MODO: ${{ inputs.modo }}
+          FECHA: ${{ inputs.fecha }}
           WPU: ${{ secrets.LABLAB_WP_USER }}
           WPP: ${{ secrets.LABLAB_WP_APP_PASSWORD }}
           PROXY_URL: ${{ secrets.PROXY_URL }}
@@ -29,5 +34,5 @@ jobs:
         run: |
           git config user.name "Christopher Muller"
           git config user.email "christopher@mulleryperez.cl"
-          git add -f respaldos/2026-12-19-correcciones || true
-          git diff --cached --quiet || (git commit -m "respaldo correcciones 2026-12-19 (${{ inputs.modo }}) [skip ci]" && git pull --rebase && git push)
+          git add -f respaldos/${{ inputs.fecha }}-correcciones || true
+          git diff --cached --quiet || (git commit -m "respaldo correcciones ${{ inputs.fecha }} (${{ inputs.modo }}) [skip ci]" && git pull --rebase && git push)

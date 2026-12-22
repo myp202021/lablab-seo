@@ -1,10 +1,11 @@
 // Correcciones puntuales 19-12-2026 (gerente SEO/GEO): reemplazos literales en posts publicados, con respaldo y verificación.
 // MODO=prueba (muestra conteos, no guarda) | aplicar. Config: data/reemplazos-2026-12-19.json {wp, posts:[{id, titulo?, alt_media?, reemplazos:[[viejo, nuevo]], verificar:[texto que ya no debe estar]}]}
 var fs = require('fs')
-var CFG = JSON.parse(fs.readFileSync(__dirname + '/../data/reemplazos-2026-12-19.json', 'utf8'))
+var FECHA = process.env.FECHA || '2026-12-19'
+var CFG = JSON.parse(fs.readFileSync(__dirname + '/../data/reemplazos-' + FECHA + '.json', 'utf8'))
 var MODO = process.env.MODO || 'prueba'
 var AUTH = 'Basic ' + Buffer.from(process.env.WPU + ':' + process.env.WPP).toString('base64')
-var RESP = 'respaldos/2026-12-19-correcciones'
+var RESP = 'respaldos/' + FECHA + '-correcciones'
 fs.mkdirSync(RESP, { recursive: true })
 async function wp(path, body, method, sinAuth) {
   var h = { 'User-Agent': 'Mozilla/5.0 (compatible; MyP-Agente/1.0)' }

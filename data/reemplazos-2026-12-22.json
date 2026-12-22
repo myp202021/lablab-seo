@@ -1,0 +1,38 @@
+{
+ "wp": "https://www.lablab.cl",
+ "_motivo": "22-12-2026: 10116 y 10232 afirmaban que LabLab atiende online y en todas las regiones; el sitio de LabLab no lo dice. Queda «se confirma al cotizar» hasta que LabLab responda.",
+ "posts": [
+  {
+   "id": 10116,
+   "reemplazos": [
+    [
+     " asignados de forma continua, independientemente de la región donde esté el colaborador.",
+     " y herramientas digitales. Si la persona vive en regiones, confirma al cotizar qué sesiones son por videollamada y cuáles presenciales."
+    ],
+    [
+     "integran estos cuatro componentes en un mismo programa, con consultores senior y plataforma digital que no distingue entre Santiago y regiones.",
+     "combinan consultoría individual y grupal con herramientas digitales. Al cotizar, pide que cada uno de estos cuatro componentes quede por escrito para la región donde vive la persona."
+    ]
+   ],
+   "verificar": [
+    "no distingue entre Santiago y regiones"
+   ]
+  },
+  {
+   "id": 10232,
+   "reemplazos": [
+    [
+     "un programa masivo para reestructuraciones y modalidad online para regiones;",
+     "un programa masivo para reestructuraciones y herramientas digitales; la modalidad para personas en regiones se confirma al cotizar;"
+    ],
+    [
+     "el programa Retiro Activo y modalidad online.",
+     "el programa Retiro Activo y herramientas digitales."
+    ]
+   ],
+   "verificar": [
+    "modalidad online para regiones;"
+   ]
+  }
+ ]
+}
