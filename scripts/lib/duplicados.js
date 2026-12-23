@@ -17,4 +17,12 @@ function temaPublicado(texto, titulosExistentes) {
   }
   return null
 }
-module.exports = { raicesTema: raicesTema, temaPublicado: temaPublicado }
+// 23-12-2026: los temas de brecha (qa) saltaban temaPublicado y salieron 2 artículos de «liderazgo en crisis» el mismo día (ya existía uno de agosto).
+// Cubierta = algún título publicado contiene TODAS las raíces (2 o más) de la búsqueda del tema.
+function kwYaPublicada(kw, titulos) {
+  var r = raicesTema(String(kw || '').split(',')[0])
+  if (r.length < 2) return null
+  for (var i = 0; i < titulos.length; i++) { var e = raicesTema(titulos[i]); if (r.every(function (w) { return e.indexOf(w) !== -1 })) return titulos[i] }
+  return null
+}
+module.exports = { kwYaPublicada: kwYaPublicada, raicesTema: raicesTema, temaPublicado: temaPublicado }

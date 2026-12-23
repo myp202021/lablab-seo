@@ -435,6 +435,7 @@ async function main() {
     // Temas pregunta/brecha: si la keyword principal ya es la URL de un artículo, es el mismo tema (18 nov 2026:
     // «retiro activo jubilación» se publicó otra vez aunque existía /retiro-activo-jubilacion-2026/)
     if (t.qa && kwEnSlug(t.kw.split(',')[0], existSlugs)) return false
+    if (t.qa && !t.ia && require('./lib/duplicados').kwYaPublicada(t.kw, existTitles)) return false
     var tSlug = normalize(t.titulo).replace(/ /g, '-')
     var slugMatch = existSlugs.some(function(s) {
       return slugBase(s) === slugBase(tSlug) || slugBase(s).indexOf(tSlug.substring(0, 25)) === 0
