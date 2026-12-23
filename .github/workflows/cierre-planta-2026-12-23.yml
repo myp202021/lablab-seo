@@ -1,0 +1,39 @@
+name: "GEO 23-12 cierre de planta (manual)"
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "diag | prueba | aplicar | verificar | revertir"
+        default: diag
+        required: true
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/cierre-planta-2026-12-23.js
+        env:
+          MODO: ${{ inputs.modo }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          ANTHROPIC_API_KEY_GRILLAS: ${{ secrets.ANTHROPIC_API_KEY_GRILLAS }}
+          LABLAB_WP_USER: ${{ secrets.LABLAB_WP_USER }}
+          LABLAB_WP_APP_PASSWORD: ${{ secrets.LABLAB_WP_APP_PASSWORD }}
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+          PROXY_SECRET: ${{ secrets.PROXY_SECRET }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: salida, path: respaldos/2026-12-23-cierre-planta/ }
+      - name: Guardar respaldos
+        if: always()
+        run: |
+          git config user.name "M&P SEO Agent"
+          git config user.email "agent@mulleryperez.cl"
+          rm -f respaldos/2026-12-23-cierre-planta/diag-*
+          git add -f respaldos/2026-12-23-cierre-planta || true
+          git diff --cached --quiet || (git commit -m "respaldo GEO cierre de planta 2026-12-23 (${{ inputs.modo }}) [skip ci]" && git pull --rebase && git push)
