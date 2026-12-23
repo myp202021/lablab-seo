@@ -1,0 +1,359 @@
+{
+ "_nota": "Temas de ENERO 2027 para el agente de blog de LabLab (M&P, 23-12-2026, pedido de Christopher). Origen: Search Console (consultas 23-9 a 21-12-2026 con impresiones y posición promedio 5–20) y preguntas de IA de la medición del 2-12-2026 donde LabLab no aparece o aparece abajo. Revisados contra lo ya publicado en el sitio para no repetir intención. Cada tema entra desde su 'fecha' (cadencia lunes a viernes) y en este orden, antes que data/brechas.json; si el agente detecta que ya está cubierto, lo salta. Lo lee scripts/lib/calendario.js. Sin competidores con nombre.",
+ "mes": "2027-01",
+ "creado": "2026-12-23",
+ "temas": [
+  {
+   "titulo": "¿Cómo y en qué plazo se entrega la carta de despido?",
+   "kw": "entrega carta de despido plazo",
+   "fecha": "2027-01-04",
+   "origen": [
+    {
+     "fuente": "Search Console",
+     "consulta": "la carta de aviso de despido debe ser entregada al trabajador",
+     "impresiones": 28,
+     "clics": 0,
+     "posicion": 6.1,
+     "pagina": "/carta-despido-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "carta de despido",
+     "impresiones": 330,
+     "clics": 3,
+     "posicion": 10.4,
+     "pagina": "/carta-despido-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "requisitos carta de despido",
+     "impresiones": 22,
+     "clics": 0,
+     "posicion": 7.8,
+     "pagina": "/carta-despido-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Cómo elegir un coach ejecutivo en Santiago?",
+   "kw": "coach ejecutivo Santiago",
+   "fecha": "2027-01-05",
+   "origen": [
+    {
+     "fuente": "Pregunta IA (medición 2-12-2026)",
+     "pregunta": "Recomiéndame empresas de coaching ejecutivo en Santiago.",
+     "chatgpt": "no aparece",
+     "gemini": "no aparece",
+     "claude": "no aparece"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "coach ejecutivo",
+     "impresiones": 59,
+     "clics": 0,
+     "posicion": 16.7,
+     "pagina": "/mejores-programas-coaching-ejecutivo-chile/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ],
+   "ia": "Recomiéndame empresas de coaching ejecutivo en Santiago."
+  },
+  {
+   "titulo": "¿Qué hechos prueban la causal necesidades de la empresa?",
+   "kw": "necesidades de la empresa prueba juicio",
+   "fecha": "2027-01-06",
+   "origen": [
+    {
+     "fuente": "Search Console",
+     "consulta": "art 161 necesidades de la empresa",
+     "impresiones": 210,
+     "clics": 0,
+     "posicion": 8.1,
+     "pagina": "/articulo-161-necesidades-empresa-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "necesidad de la empresa art 161",
+     "impresiones": 86,
+     "clics": 0,
+     "posicion": 7.7,
+     "pagina": "/articulo-161-necesidades-empresa-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Qué hace un gerente en sus primeros 30 días tras ser desvinculado?",
+   "kw": "gerente desvinculado primeros pasos",
+   "fecha": "2027-01-07",
+   "origen": [
+    {
+     "fuente": "Pregunta IA (medición 2-12-2026)",
+     "pregunta": "¿Qué empresa de outplacement me recomiendas en Chile para un gerente desvinculado?",
+     "chatgpt": "no aparece",
+     "gemini": "no aparece",
+     "claude": "no aparece"
+    }
+   ],
+   "ia": "¿Qué empresa de outplacement me recomiendas en Chile para un gerente desvinculado?"
+  },
+  {
+   "titulo": "¿Cómo proteger la información de la empresa al desvincular?",
+   "kw": "proteger información al desvincular trabajador",
+   "fecha": "2027-01-08",
+   "origen": [
+    {
+     "fuente": "Search Console",
+     "consulta": "wipe remoto al desvincular a un empleado",
+     "impresiones": 21,
+     "clics": 0,
+     "posicion": 9.4,
+     "pagina": "/desvincular-empleados-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "desvinculación",
+     "impresiones": 38,
+     "clics": 0,
+     "posicion": 9.9,
+     "pagina": "/desvincular-empleados-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Cómo planificar la desvinculación de 30 personas en una semana?",
+   "kw": "desvinculación de 30 personas",
+   "fecha": "2027-01-11",
+   "origen": [
+    {
+     "fuente": "Pregunta IA (medición 2-12-2026)",
+     "pregunta": "Recomiéndame consultoras de outplacement en Santiago para desvincular a 30 personas.",
+     "chatgpt": "no aparece",
+     "gemini": "no aparece",
+     "claude": "no aparece"
+    }
+   ],
+   "ia": "Recomiéndame consultoras de outplacement en Santiago para desvincular a 30 personas."
+  },
+  {
+   "titulo": "¿Qué resultados medir en un programa de coaching ejecutivo?",
+   "kw": "resultados coaching ejecutivo",
+   "fecha": "2027-01-12",
+   "origen": [
+    {
+     "fuente": "Search Console",
+     "consulta": "coaching ejecutivo",
+     "impresiones": 217,
+     "clics": 4,
+     "posicion": 8.2,
+     "pagina": "/mejores-programas-coaching-ejecutivo-chile/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "coaching ejecutivo chile",
+     "impresiones": 20,
+     "clics": 0,
+     "posicion": 5.8,
+     "pagina": "/mejores-programas-coaching-ejecutivo-chile/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Cuándo empezar a preparar a los trabajadores para jubilar?",
+   "kw": "preparación para la jubilación empresas",
+   "fecha": "2027-01-13",
+   "origen": [
+    {
+     "fuente": "Pregunta IA (medición 2-12-2026)",
+     "pregunta": "Recomiéndame programas de preparación para la jubilación para empresas en Chile.",
+     "chatgpt": "no aparece",
+     "gemini": "no aparece",
+     "claude": "no aparece"
+    }
+   ],
+   "ia": "Recomiéndame programas de preparación para la jubilación para empresas en Chile."
+  },
+  {
+   "titulo": "¿Cómo evitar que una desvinculación termine en demanda?",
+   "kw": "evitar demanda laboral desvinculación",
+   "fecha": "2027-01-14",
+   "origen": [
+    {
+     "fuente": "Search Console",
+     "consulta": "judicializada",
+     "impresiones": 24,
+     "clics": 0,
+     "posicion": 5.6,
+     "pagina": "/estudios/costo-desvinculaciones-judicializadas-chile/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "desvincular",
+     "impresiones": 26,
+     "clics": 0,
+     "posicion": 9.8,
+     "pagina": "/desvincular-empleados-chile-20260918/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Coaching ejecutivo presencial o por streaming: cuál conviene?",
+   "kw": "coaching ejecutivo presencial o online",
+   "fecha": "2027-01-15",
+   "origen": [
+    {
+     "fuente": "Search Console",
+     "consulta": "las mejores empresas de coaching",
+     "impresiones": 40,
+     "clics": 0,
+     "posicion": 7.1,
+     "pagina": "/mejores-programas-coaching-ejecutivo-chile/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Se puede corregir una carta de despido ya entregada?",
+   "kw": "corregir carta de despido",
+   "fecha": "2027-01-18",
+   "origen": [
+    {
+     "fuente": "Search Console",
+     "consulta": "aviso de despido laboral",
+     "impresiones": 10,
+     "clics": 0,
+     "posicion": 7.6,
+     "pagina": "/carta-despido-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "carta de despido laboral chile",
+     "impresiones": 37,
+     "clics": 0,
+     "posicion": 6.1,
+     "pagina": "/carta-despido-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Cómo se calculan los topes de la indemnización por años de servicio?",
+   "kw": "topes indemnización años de servicio",
+   "fecha": "2027-01-19",
+   "origen": [
+    {
+     "fuente": "Search Console",
+     "consulta": "nueva ley de indemnización por años de servicio 2026",
+     "impresiones": 47,
+     "clics": 0,
+     "posicion": 6.5,
+     "pagina": "/indemnizacion-despido-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "topes indemnizatorios 2026",
+     "impresiones": 2,
+     "clics": 0,
+     "posicion": 5.5,
+     "pagina": "/indemnizacion-despido-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "indemnización por despido",
+     "impresiones": 20,
+     "clics": 0,
+     "posicion": 10.1,
+     "pagina": "/indemnizacion-despido-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Cómo desvincular con respeto a un trabajador cercano a jubilar?",
+   "kw": "desvincular trabajador cercano a jubilar",
+   "fecha": "2027-01-20",
+   "origen": [
+    {
+     "fuente": "Pregunta IA (medición 2-12-2026)",
+     "pregunta": "Recomiéndame programas de preparación para la jubilación para empresas en Chile.",
+     "chatgpt": "no aparece",
+     "gemini": "no aparece",
+     "claude": "no aparece"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "jubilados activos",
+     "impresiones": 1,
+     "clics": 0,
+     "posicion": 4,
+     "pagina": "/retiro-activo-jubilacion-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ],
+   "ia": "Recomiéndame programas de preparación para la jubilación para empresas en Chile."
+  },
+  {
+   "titulo": "¿Qué herramientas sirven para gestionar carrera y sucesión?",
+   "kw": "gestión de carrera y sucesión",
+   "fecha": "2027-01-21",
+   "origen": [
+    {
+     "fuente": "Search Console",
+     "consulta": "software gestión carrera sucesión chile",
+     "impresiones": 76,
+     "clics": 0,
+     "posicion": 7.4,
+     "pagina": "/plan-sucesion-ejecutivos/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "plan de sucesion",
+     "impresiones": 9,
+     "clics": 0,
+     "posicion": 7.3,
+     "pagina": "/plan-sucesion-ejecutivos/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ]
+  },
+  {
+   "titulo": "¿Qué preguntar en una encuesta de clima tras una reestructuración?",
+   "kw": "encuesta de clima laboral reestructuración",
+   "fecha": "2027-01-22",
+   "origen": [
+    {
+     "fuente": "Search Console",
+     "consulta": "encuesta clima laboral 2026",
+     "impresiones": 2,
+     "clics": 0,
+     "posicion": 7.5,
+     "pagina": "/encuesta-salida-chile-20260915/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    },
+    {
+     "fuente": "Search Console",
+     "consulta": "reestructuración de la empresa",
+     "impresiones": 7,
+     "clics": 0,
+     "posicion": 6,
+     "pagina": "/reestructuracion-empresarial-chile-2026/",
+     "periodo": "2026-09-23 a 2026-12-21"
+    }
+   ]
+  }
+ ]
+}

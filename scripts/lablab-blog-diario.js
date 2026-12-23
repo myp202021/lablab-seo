@@ -22,11 +22,11 @@ var RESEND_KEY = process.env.RESEND
 var PROXY_URL = process.env.PROXY_URL    // e.g. https://lablab-seo.vercel.app
 var PROXY_SECRET = process.env.PROXY_SECRET
 
-if (!WP_USER || !WP_PASS) { console.error('LABLAB_WP_USER y LABLAB_WP_APP_PASSWORD requeridas'); process.exit(1) }
+if ((!WP_USER || !WP_PASS) && !(process.env.SECO === '1' || process.argv.indexOf('--seco') !== -1)) { console.error('LABLAB_WP_USER y LABLAB_WP_APP_PASSWORD requeridas'); process.exit(1) }
 var AUTH = 'Basic ' + Buffer.from(WP_USER + ':' + WP_PASS).toString('base64')
 var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36'
 
-if (!OPENAI_KEY) { console.error('OPENAI_API_KEY requerida'); process.exit(1) }
+if (!OPENAI_KEY && !(process.env.SECO === '1' || process.argv.indexOf('--seco') !== -1)) { console.error('OPENAI_API_KEY requerida'); process.exit(1) }
 
 // ═══ RETRY WRAPPER (con proxy Vercel para WP) ═══
 async function fetchRetry(url, opts, retries) {
@@ -196,11 +196,16 @@ var BRECHAS = { blog: [], ranking: [] }
 try { BRECHAS = JSON.parse(require('fs').readFileSync(require('path').join(__dirname, '..', 'data', 'brechas.json'), 'utf8')) } catch (e) {}
 // 2-12-2026: los temas con "ia" (pregunta de IA donde LabLab no aparece) van primero; la keyword es el título (la pregunta de IA es larga) y la pregunta va como contexto
 (BRECHAS.temas || []).slice().reverse().forEach(function(t) { TEMAS.unshift({ titulo: t.titulo, kw: t.ia ? t.titulo.replace(/[¿?,]/g, '').trim().toLowerCase() : t.kw, ia: t.ia || null, tipo: 'pregunta', brecha: true, qa: true }) })
+// 23-12-2026 (Christopher): calendario del mes (data/temas-2027-01.json: Search Console pos. 5–20 y preguntas de IA). Va antes que
+// brechas.json y en orden: cada tema entra desde su fecha (lib/calendario.js). kw = búsqueda real de origen.
+require('./lib/calendario').temasActivos(require('path').join(__dirname, '..', 'data')).reverse().forEach(function(t) { TEMAS.unshift({ titulo: t.titulo, kw: t.kw, ia: t.ia || null, tipo: 'pregunta', brecha: true, qa: true, calendario: true, fecha: t.fecha }) })
+var SECO = process.env.SECO === '1' || process.argv.indexOf('--seco') !== -1 // 23-12-2026: solo lista los temas que elegiría (posts públicos, sin OpenAI ni publicar)
 // 16-12-2026 (empuje SEO/GEO): TEMA fija el tema de una corrida manual extra (guía larga pedida por el gerente); pasa por
 // las mismas guardas (duplicados, control anti-invención, foto CC0). TEMA_IA = pregunta de IA que ataca (opcional).
 if (process.env.TEMA) { TEMAS.length = 0; TEMAS.push({ titulo: process.env.TEMA, kw: (process.env.TEMA_KW || process.env.TEMA).replace(/[¿?,:]/g, '').trim().toLowerCase(), ia: process.env.TEMA_IA || null, tipo: 'pregunta', brecha: true, qa: true }) }
 
-var SYSTEM_PROMPT = 'Eres un consultor senior en outplacement, transición laboral y recursos humanos en Chile. Escribes para el blog de LabLab. Tu escritura es empática, profesional y basada en datos reales del mercado laboral chileno.\n\nREGLAS CRÍTICAS:\n- El nombre de la empresa es "LabLab" (siempre capitalizado así). NUNCA escribir "Lab Lab", "LABLAB", "lab lab" ni ninguna otra variante.\n- Todo el contenido debe ser actual: año 2026. NUNCA mencionar años anteriores (2023, 2024, 2025) como si fueran actuales.\n- NUNCA mencionar competidores por nombre. Si necesitas comparar, usa descripciones genéricas ("otras consultoras", "firmas internacionales").\n- Párrafos cortos (3-4 oraciones). La gente que lee esto está en un momento de transición profesional.\n- PROHIBIDO inventar cifras: NINGÚN porcentaje ni número atribuido al INE, la Dirección del Trabajo, SENCE, \"estudios\" o \"reportes del mercado\". Si no tienes la cifra exacta con su fuente, explica el concepto sin números. Las fuentes oficiales se enlazan para normativa o para que el lector consulte, no para respaldar porcentajes.\n- PROHIBIDO tablas o comparaciones de LabLab contra \"otras consultoras\". LabLab fue fundada en 2019: nunca decir \"15 años\" de LabLab.\n- La recolocación/outplacement NO es obligatoria por ley en Chile: nunca decir que evita multas o asegura cumplimiento legal.\n- Tutear siempre al lector (tú), nunca usted.\n- Tono: como un consultor senior empático. Profesional pero cercano. Sin jerga innecesaria.\n- CERO frases vacías: nada de "en el complejo mundo de", "cabe señalar", "es importante destacar".\n' +
+var ANIO = String(new Date().getFullYear()) // 23-12-2026: el año del contenido sale de la fecha (antes fijo en 2026)
+var SYSTEM_PROMPT = 'Eres un consultor senior en outplacement, transición laboral y recursos humanos en Chile. Escribes para el blog de LabLab. Tu escritura es empática, profesional y basada en datos reales del mercado laboral chileno.\n\nREGLAS CRÍTICAS:\n- El nombre de la empresa es "LabLab" (siempre capitalizado así). NUNCA escribir "Lab Lab", "LABLAB", "lab lab" ni ninguna otra variante.\n- Todo el contenido debe ser actual: año ' + ANIO + '. NUNCA mencionar años anteriores (2023, 2024, 2025) como si fueran actuales.\n- NUNCA mencionar competidores por nombre. Si necesitas comparar, usa descripciones genéricas ("otras consultoras", "firmas internacionales").\n- Párrafos cortos (3-4 oraciones). La gente que lee esto está en un momento de transición profesional.\n- PROHIBIDO inventar cifras: NINGÚN porcentaje ni número atribuido al INE, la Dirección del Trabajo, SENCE, \"estudios\" o \"reportes del mercado\". Si no tienes la cifra exacta con su fuente, explica el concepto sin números. Las fuentes oficiales se enlazan para normativa o para que el lector consulte, no para respaldar porcentajes.\n- PROHIBIDO tablas o comparaciones de LabLab contra \"otras consultoras\". LabLab fue fundada en 2019: nunca decir \"15 años\" de LabLab.\n- La recolocación/outplacement NO es obligatoria por ley en Chile: nunca decir que evita multas o asegura cumplimiento legal.\n- Tutear siempre al lector (tú), nunca usted.\n- Tono: como un consultor senior empático. Profesional pero cercano. Sin jerga innecesaria.\n- CERO frases vacías: nada de "en el complejo mundo de", "cabe señalar", "es importante destacar".\n' +
 '- NUNCA inventar testimonios, citas textuales o casos de éxito ficticios. NO usar frases como "María comentó que...", "Juan, gerente de X, nos dijo...". Si mencionas resultados, descríbelos sin cifras ni porcentajes.\n- Cita fuentes autoritativas reales con links:\n  * DT (Dirección del Trabajo): https://www.dt.gob.cl — estadísticas laborales, normativa\n  * INE: https://www.ine.gob.cl — datos de empleo, encuestas laborales\n  * SENCE: https://www.sence.cl — capacitación, programas de empleo\n  * Código del Trabajo: https://www.leychile.cl/Navegar?idNorma=207436\n- Incluye al menos 1 link externo a fuentes autoritativas en cada artículo.\n\nDATOS LabLab:\n- Especialistas en outplacement y transición laboral\n- más de 100 grandes empresas han confiado en LabLab y más de 15.000 personas fueron impactadas por sus servicios (cifras de www.lablab.cl/nosotros/)\n- Tecnología + IA + consultores senior\n- Programas: Outplacement ejecutivo, profesional, masivo, Retiro Activo, Coaching, FastRace\n- Programas para personas (Ejecutivo y Profesional): precio fijo, se pueden pagar con tarjeta de crédito en hasta 12 cuotas sin interés. NUNCA mencionar "pago a éxito", "outplacement a éxito" ni pago por resultado (LabLab dejó de ofrecerlo el 18 nov 2026). No publicar precios.\n- contacto@lablab.cl\n- Fundada en 2019'
 
 SYSTEM_PROMPT += '\n\nFORMATO PREGUNTA-RESPUESTA (regla M&P nov 2026: que ChatGPT y Gemini puedan citar el artículo):\n- Cada H2, salvo Conclusión y Preguntas frecuentes, es una pregunta real que haría el lector, escrita completa y con el tema dentro.\n- La primera oración bajo cada H2 responde esa pregunta de forma directa, en máximo 40 palabras, y se entiende sola: repite el sujeto, sin "esto" ni "este".\n- Después de la respuesta va el detalle: criterios en lista, comparaciones en tabla.\n- Si no hay un dato verificable, no se inventa: se explica el criterio sin cifra.'
@@ -215,7 +220,7 @@ var LINKS_INTERNOS = 'LINKS INTERNOS DISPONIBLES (usa mínimo 2 a lo largo del a
 // ═══ STEP 1: GENERATE OUTLINE ═══
 async function generarOutline(tema) {
   console.log('  📋 Paso 1: Generando outline...')
-  var prompt = 'Genera un outline detallado para un artículo de blog profesional.\n\nTEMA: ' + tema.titulo + '\nKEYWORDS: ' + tema.kw + '\nTIPO: ' + tema.tipo + '\nAÑO: 2026\nNOMBRE EMPRESA: "LabLab"\n\nDebe tener:\n- Un párrafo gancho inicial (sin H2) con situación real o dato del mercado laboral chileno 2026\n- 8-10 secciones H2, cada una con 3-5 puntos clave a desarrollar\n- AL MENOS una sección debe incluir una tabla comparativa\n- AL MENOS una sección debe incluir un callout box informativo\n- La penúltima sección DEBE ser "Conclusión" con CTA a contactar a LabLab\n- La última sección DEBE ser "Preguntas frecuentes" con exactamente 5 preguntas relevantes\n\nDevuelve JSON (sin markdown, sin backticks):\n{\n  "titulo_seo": "max 50 caracteres porque el sitio agrega – LabLab, keyword al inicio",\n  "meta_description": "max 155 chars",\n  "slug": "slug-corto",\n  "extracto": "2 oraciones resumen",\n  "focus_keyword": "' + tema.kw.split(',')[0].trim() + '",\n  "tags": ["' + tema.kw.split(',')[0].trim() + '", "outplacement Chile", "transición laboral"],\n  "parrafo_gancho": "Instrucción breve de qué debe decir el párrafo gancho inicial",\n  "secciones": [\n    {"h2": "Título de la sección", "puntos": ["punto clave 1", "punto clave 2", "punto clave 3"], "incluye_tabla": false, "incluye_callout": false},\n    ...\n  ]\n}'
+  var prompt = 'Genera un outline detallado para un artículo de blog profesional.\n\nTEMA: ' + tema.titulo + '\nKEYWORDS: ' + tema.kw + '\nTIPO: ' + tema.tipo + '\nAÑO: ' + ANIO + '\nNOMBRE EMPRESA: "LabLab"\n\nDebe tener:\n- Un párrafo gancho inicial (sin H2) con situación real o dato del mercado laboral chileno ' + ANIO + '\n- 8-10 secciones H2, cada una con 3-5 puntos clave a desarrollar\n- AL MENOS una sección debe incluir una tabla comparativa\n- AL MENOS una sección debe incluir un callout box informativo\n- La penúltima sección DEBE ser "Conclusión" con CTA a contactar a LabLab\n- La última sección DEBE ser "Preguntas frecuentes" con exactamente 5 preguntas relevantes\n\nDevuelve JSON (sin markdown, sin backticks):\n{\n  "titulo_seo": "max 50 caracteres porque el sitio agrega – LabLab, keyword al inicio",\n  "meta_description": "max 155 chars",\n  "slug": "slug-corto",\n  "extracto": "2 oraciones resumen",\n  "focus_keyword": "' + tema.kw.split(',')[0].trim() + '",\n  "tags": ["' + tema.kw.split(',')[0].trim() + '", "outplacement Chile", "transición laboral"],\n  "parrafo_gancho": "Instrucción breve de qué debe decir el párrafo gancho inicial",\n  "secciones": [\n    {"h2": "Título de la sección", "puntos": ["punto clave 1", "punto clave 2", "punto clave 3"], "incluye_tabla": false, "incluye_callout": false},\n    ...\n  ]\n}'
 
   var r = await fetchRetry('https://api.openai.com/v1/chat/completions', {
     method: 'POST', headers: { 'Authorization': 'Bearer ' + OPENAI_KEY, 'Content-Type': 'application/json' },
@@ -240,12 +245,12 @@ async function generarSeccion(tema, outline, seccion, index, total) {
   var outlineResumen = outline.secciones.map(function(s, i) { return (i+1) + '. ' + s.h2 }).join('\n')
 
   var instrucciones = 'Escribe SOLO la sección ' + (index+1) + ' de ' + total + ' de un artículo de blog.\n\n'
-  instrucciones += 'TEMA DEL ARTÍCULO: ' + tema.titulo + '\nKEYWORDS: ' + tema.kw + '\nAÑO: 2026\nNOMBRE EMPRESA: "LabLab" (siempre capitalizado así)\n\n'
+  instrucciones += 'TEMA DEL ARTÍCULO: ' + tema.titulo + '\nKEYWORDS: ' + tema.kw + '\nAÑO: ' + ANIO + '\nNOMBRE EMPRESA: "LabLab" (siempre capitalizado así)\n\n'
   instrucciones += 'OUTLINE COMPLETO DEL ARTÍCULO:\n' + outlineResumen + '\n\n'
   instrucciones += 'SECCIÓN A ESCRIBIR: "' + seccion.h2 + '"\nPUNTOS CLAVE A CUBRIR:\n' + seccion.puntos.map(function(p) { return '- ' + p }).join('\n') + '\n\n'
 
   if (isFirst) {
-    instrucciones += 'IMPORTANTE: Esta es la PRIMERA sección. Comienza con un párrafo gancho SIN H2 (situación real o dato del mercado laboral chileno 2026). Luego el H2 "' + seccion.h2 + '" y su contenido.\n\n'
+    instrucciones += 'IMPORTANTE: Esta es la PRIMERA sección. Comienza con un párrafo gancho SIN H2 (situación real o dato del mercado laboral chileno ' + ANIO + '). Luego el H2 "' + seccion.h2 + '" y su contenido.\n\n'
   }
 
   if (isConclusion) {
@@ -285,7 +290,7 @@ async function generarSeccion(tema, outline, seccion, index, total) {
 }
 
 function buildUserPrompt(tema) {
-  return 'ESCRIBE UN ARTÍCULO DE BLOG PROFESIONAL Y BIEN DISEÑADO.\n\nTEMA: ' + tema.titulo + '\nKEYWORDS: ' + tema.kw + (tema.ia ? '\nPREGUNTA DE IA A LA QUE APUNTA: «' + tema.ia + '». Da criterios concretos para responderla y deja claro qué ofrece LabLab en ese caso (solo lo que está en sus servicios). Sin nombrar otras empresas.' : '') + '\nTIPO: ' + tema.tipo + '\nAÑO: 2026 (todo el contenido debe ser actual, NUNCA mencionar años anteriores como actuales)\n\nNOMBRE EMPRESA: "LabLab" (siempre capitalizado así)\n\n' + ESTILOS_INLINE + '\n\nESTRUCTURA OBLIGATORIA:\n1. NO H1 (WordPress lo genera). Párrafo gancho con situación real o dato del mercado laboral chileno de 2026.\n2. Mínimo 6 H2, cada uno 200-400 palabras. H3 donde aplique.\n3. AL MENOS una tabla HTML con los estilos de arriba.\n4. AL MENOS un callout box.\n5. H2 "Conclusión" con CTA a <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:bold">contactar a LabLab</a>.\n6. H2 "Preguntas frecuentes" con 5 preguntas como H3.\n\n' + LINKS_INTERNOS + '\n\nEXTENSIÓN: Mínimo 1.500 palabras. contenido_html mínimo 6.000 caracteres.\n\nJSON (sin markdown, sin backticks):\n{"titulo_seo":"max 50 caracteres porque el sitio agrega – LabLab, keyword al inicio","meta_description":"max 155 chars","slug":"slug-corto","extracto":"2 oraciones","contenido_html":"<h2 style=...>...</h2><p style=...>...</p>...","focus_keyword":"' + tema.kw.split(',')[0].trim() + '","tags":["' + tema.kw.split(',')[0].trim() + '","outplacement Chile","transición laboral"]}'
+  return 'ESCRIBE UN ARTÍCULO DE BLOG PROFESIONAL Y BIEN DISEÑADO.\n\nTEMA: ' + tema.titulo + '\nKEYWORDS: ' + tema.kw + (tema.ia ? '\nPREGUNTA DE IA A LA QUE APUNTA: «' + tema.ia + '». Da criterios concretos para responderla y deja claro qué ofrece LabLab en ese caso (solo lo que está en sus servicios). Sin nombrar otras empresas.' : '') + '\nTIPO: ' + tema.tipo + '\nAÑO: ' + ANIO + ' (todo el contenido debe ser actual, NUNCA mencionar años anteriores como actuales)\n\nNOMBRE EMPRESA: "LabLab" (siempre capitalizado así)\n\n' + ESTILOS_INLINE + '\n\nESTRUCTURA OBLIGATORIA:\n1. NO H1 (WordPress lo genera). Párrafo gancho con situación real o dato del mercado laboral chileno de ' + ANIO + '.\n2. Mínimo 6 H2, cada uno 200-400 palabras. H3 donde aplique.\n3. AL MENOS una tabla HTML con los estilos de arriba.\n4. AL MENOS un callout box.\n5. H2 "Conclusión" con CTA a <a href="/servicios-para-empresas/" style="color:#2b6cb0;font-weight:bold">contactar a LabLab</a>.\n6. H2 "Preguntas frecuentes" con 5 preguntas como H3.\n\n' + LINKS_INTERNOS + '\n\nEXTENSIÓN: Mínimo 1.500 palabras. contenido_html mínimo 6.000 caracteres.\n\nJSON (sin markdown, sin backticks):\n{"titulo_seo":"max 50 caracteres porque el sitio agrega – LabLab, keyword al inicio","meta_description":"max 155 chars","slug":"slug-corto","extracto":"2 oraciones","contenido_html":"<h2 style=...>...</h2><p style=...>...</p>...","focus_keyword":"' + tema.kw.split(',')[0].trim() + '","tags":["' + tema.kw.split(',')[0].trim() + '","outplacement Chile","transición laboral"]}'
 }
 
 // ═══ QA GATE ═══
@@ -401,20 +406,19 @@ async function main() {
   console.log('═══════════════════════════════════════════\n')
 
   // Ensure Blog category exists
-  var blogCatId = await ensureBlogCategory()
+  var blogCatId = SECO ? null : await ensureBlogCategory()
 
   // 18 nov 2026: el vigilante dispara este workflow con workflow_dispatch todos los días, así que «manual» ya no
   // significa «forzar». Solo se salta el chequeo de «ya se publicó hoy» con FORZAR=1 (input del workflow).
   var forceRun = process.env.FORZAR === '1' || process.env.FORZAR === 'true' || CP.prueba()
   var hoy = new Date().toISOString().split('T')[0]
-  var res0 = await fetchRetry(WP_URL + '/wp-json/wp/v2/posts?after=' + hoy + 'T00:00:00&status=publish&per_page=5', { headers: { Authorization: AUTH, 'User-Agent': UA } })
-  var hoyPosts = await res0.json()
+  var hoyPosts = SECO ? [] : await (await fetchRetry(WP_URL + '/wp-json/wp/v2/posts?after=' + hoy + 'T00:00:00&status=publish&per_page=5', { headers: { Authorization: AUTH, 'User-Agent': UA } })).json()
   if (Array.isArray(hoyPosts) && hoyPosts.length > 0 && !forceRun) { console.log('Ya se publicó hoy. Saltando.'); return }
   if (forceRun) { console.log('⚡ Forzado manual — ignorando chequeo de duplicados de hoy') }
 
   var existRaw = []
   for (var pag = 1; pag <= 5; pag++) {
-    var res1 = await fetchRetry(WP_URL + '/wp-json/wp/v2/posts?status=publish,draft&per_page=100&page=' + pag + '&_fields=title,slug', { headers: { Authorization: AUTH, 'User-Agent': UA } })
+    var res1 = SECO ? await fetch(WP_URL + '/wp-json/wp/v2/posts?per_page=100&page=' + pag + '&_fields=title,slug', { headers: { 'User-Agent': UA } }) : await fetchRetry(WP_URL + '/wp-json/wp/v2/posts?status=publish,draft&per_page=100&page=' + pag + '&_fields=title,slug', { headers: { Authorization: AUTH, 'User-Agent': UA } })
     var lote = await res1.json()
     if (!Array.isArray(lote) || !lote.length) break
     existRaw = existRaw.concat(lote)
@@ -448,6 +452,9 @@ async function main() {
   var sinBrecha = disponibles.filter(function(x) { return !x.brecha })
   if (conBrecha.length) disponibles = conBrecha.slice()
   else sinBrecha = []
+  // 23-12-2026: el calendario del mes va primero y en orden (sort estable: el resto de las brechas queda detrás, al azar)
+  disponibles.sort(function(a, b) { return (b.calendario ? 1 : 0) - (a.calendario ? 1 : 0) })
+  if (SECO) { console.log('SECO · temas libres en orden:\n  ' + disponibles.slice(0, 25).map(function(t) { return (t.calendario ? '[calendario ' + t.fecha + '] ' : '') + t.titulo }).join('\n  ')); return }
   console.log('Temas libres: ' + conBrecha.length + ' brechas + ' + sinBrecha.length + ' normales (de ' + TEMAS.length + ')')
   if (!disponibles.length) {
     console.log('⚠️ Todos los temas ya fueron cubiertos. Hay que agregar temas nuevos a TEMAS.')
@@ -467,7 +474,7 @@ async function main() {
   for (var intento = 0; intento < 6; intento++) {
     if (!disponibles.length && sinBrecha.length) { disponibles = sinBrecha; sinBrecha = [] }
     if (!disponibles.length) break
-    tema = disponibles.splice(Math.floor(Math.random() * disponibles.length), 1)[0]
+    tema = disponibles.splice(disponibles[0].calendario ? 0 : Math.floor(Math.random() * disponibles.length), 1)[0]
     console.log('Tema: ' + tema.titulo + '\nKW: ' + tema.kw + '\nDisponibles: ' + (disponibles.length + 1) + '/' + TEMAS.length)
     console.log('\nGenerando artículo sección por sección...')
     try {
