@@ -65,6 +65,13 @@ async function verificar() {
 }
 ;(async function () {
   if (MODO === 'verificar') return verificar()
+  if (MODO === 'indexnow') {
+    var CL = '434d50eeb044c41d60e514bf9243b624', k = await vivo('/' + CL + '.txt?nc=' + Date.now()); console.log('clave IndexNow en el sitio:', k.s, k.t.trim() === CL)
+    var urls = [URLN, 'https://www.lablab.cl/' + PILAR + '/', 'https://www.lablab.cl/' + POST + '/']
+    var r = await fetch('https://api.indexnow.org/indexnow', { method: 'POST', headers: { 'Content-Type': 'application/json; charset=utf-8' }, body: JSON.stringify({ host: 'www.lablab.cl', key: CL, keyLocation: 'https://www.lablab.cl/' + CL + '.txt', urlList: urls }) })
+    console.log('IndexNow', r.status, urls.join(' ')); if (r.status !== 200 && r.status !== 202) process.exitCode = 1
+    return
+  }
   if (MODO === 'revertir') {
     for (var f of fs.readdirSync(DIR).filter(function (x) { return /^antes-/.test(x) })) { var b = JSON.parse(fs.readFileSync(path.join(DIR, f))); var w = await wp('/wp-json/wp/v2/' + b.tipo + '/' + b.id, { content: b.raw }); console.log('restaurado', b.tipo, b.id, w.s) }
     return
