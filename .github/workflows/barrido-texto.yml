@@ -1,0 +1,19 @@
+name: "Barrido de texto en vivo (solo lectura, manual)"
+on:
+  workflow_dispatch:
+    inputs:
+      patron: { required: true, description: "expresión regular" }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/barrido-texto.js
+        env:
+          PATRON: ${{ inputs.patron }}
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+          PROXY_SECRET: ${{ secrets.PROXY_SECRET }}
