@@ -1,0 +1,26 @@
+{
+ "wp": "https://www.lablab.cl",
+ "_motivo": "24-12-2026: la plataforma de entrevistas de salida es un servicio para la empresa, no para el participante; enlace a la página de servicio de cierre de planta (misma intención).",
+ "posts": [
+  {
+   "id": 10282,
+   "reemplazos": [
+    [
+     "<li>Acceso a plataformas de entrevistas de salida con reportes configurables.</li>",
+     "<li>Para la empresa: plataforma de entrevistas de salida con reportes configurables.</li>"
+    ],
+    [
+     "la moral del equipo alto durante",
+     "la moral del equipo alta durante"
+    ],
+    [
+     "facilitar una transición fluida para todos los involucrados.</p>",
+     "facilitar una transición fluida para todos los involucrados. Si tu empresa está preparando uno, revisa el <a href=\"/outplacement-cierre-de-planta-chile/\" style=\"color:#2b6cb0;font-weight:500;text-decoration:underline\">programa de outplacement para cierre de planta</a>.</p>"
+    ]
+   ],
+   "verificar": [
+    "<li>Acceso a plataformas de entrevistas de salida"
+   ]
+  }
+ ]
+}
