@@ -138,6 +138,15 @@ var TEMAS = [
   { titulo: 'Las mejores herramientas de IA para buscar trabajo en Chile', kw: 'herramientas IA buscar trabajo, inteligencia artificial empleo, IA currículum Chile', tipo: 'ranking' },
   { titulo: 'Top 10 empresas con mejor marca empleadora en Chile', kw: 'marca empleadora Chile, employer branding ranking, mejores empresas trabajar Chile', tipo: 'ranking' },
   { titulo: 'Los programas de retiro activo más completos en Chile', kw: 'retiro activo Chile, programas jubilación activa, transición jubilación Chile', tipo: 'ranking' },
+  // 25-12-2026: los 8 temas iniciales ya estaban publicados y la corrida falló; temas nuevos de criterios (sin competidores).
+  { titulo: 'Los 7 errores más comunes al comunicar un despido', kw: 'cómo comunicar un despido, errores al desvincular, comunicación de salida', tipo: 'ranking' },
+  { titulo: 'Los 7 indicadores para medir un outplacement', kw: 'indicadores outplacement, cómo medir resultados outplacement, KPI recolocación', tipo: 'ranking' },
+  { titulo: 'Las 8 acciones para cuidar al equipo tras despidos', kw: 'equipo que se queda tras despidos, clima laboral después de desvinculaciones', tipo: 'ranking' },
+  { titulo: 'Las 8 mejoras de LinkedIn para buscar trabajo', kw: 'perfil LinkedIn buscar trabajo, mejorar LinkedIn Chile', tipo: 'ranking' },
+  { titulo: 'Las 8 claves para preparar una entrevista laboral', kw: 'preparar entrevista de trabajo, preguntas de entrevista laboral', tipo: 'ranking' },
+  { titulo: 'Los 7 canales para encontrar un cargo ejecutivo', kw: 'buscar trabajo ejecutivo Chile, mercado laboral oculto, networking ejecutivo', tipo: 'ranking' },
+  { titulo: 'Los 7 pasos para reinventarse laboralmente a los 50', kw: 'reinvención laboral 50 años, buscar trabajo después de los 50', tipo: 'ranking' },
+  { titulo: 'Las 8 claves para negociar el sueldo al cambiarte', kw: 'negociar sueldo nuevo trabajo, pretensiones de renta', tipo: 'ranking' },
 ]
 
 
