@@ -19,7 +19,18 @@ var REGLAS_PROMPT = '\n\nREGLAS DURAS ANTI-INVENCIÓN (M&P, obligatorias; un con
   '- PROHIBIDO casos o clientes con resultados («una empresa minera redujo…», «caso real», «caso de éxito») salvo que estén en los HECHOS DEL CLIENTE.\n' +
   '- PROHIBIDO entidades ficticias o anónimas: «Empresa A», «Líder B», «Cliente X», «Herramienta B». Un ranking sin nombres reales se escribe como guía de criterios, nunca con letras.\n' +
   '- PROHIBIDO cifras, porcentajes o montos sin fuente: solo se aceptan (a) los HECHOS DEL CLIENTE tal cual, (b) valores legales u oficiales con el organismo o la ley nombrados en la misma oración (ej.: «según el artículo 163 del Código del Trabajo…»). Si no tienes la fuente exacta, explica el concepto sin número.\n' +
-  '- PROHIBIDO atribuir afirmaciones a «expertos», «estudios», «reportes del mercado» o a un organismo sin el dato exacto y verificable.\n'
+  '- PROHIBIDO atribuir afirmaciones a «expertos», «estudios», «reportes del mercado» o a un organismo sin el dato exacto y verificable.\n' +
+  '- LEYES: cita un artículo solo para lo que ese artículo dice. Si no estás seguro, nombra la ley sin número o no la cites. No le atribuyas a una ley ni a un organismo plazos, derechos o competencias que no tiene.\n' +
+  '- CASOS REALES: si nombras un cliente, proyecto u obra de los HECHOS, usa solo los datos que ahí aparecen; no le agregues ubicación, tamaño, ahorro, modalidad ni resultados.\n'
+
+// 25-12-2026: citas legales. Texto leído en LeyChile (nuevo.leychile.cl/servicios/Navegar/get_norma_json?idNorma=<id>) ese día.
+// El control solo marca lo que CONTRADICE esta lista o el propio sentido de la norma citada; si duda, no marca.
+var NORMAS_VERIFICADAS = [
+  'Ley 19.496, art. 2 letra e): la ley se aplica a la venta de viviendas de constructoras, inmobiliarias y SERVIU, salvo en lo relativo a las normas de calidad de la Ley 19.472. Art. 58: en venta de viviendas el SERNAC solo interviene en viviendas económicas del DFL 2 de 1959. Art. 3 b): información veraz y oportuna. Art. 12: respetar lo ofrecido o convenido.',
+  'Ley General de Urbanismo y Construcciones, art. 18: el propietario primer vendedor responde por fallas de construcción; las acciones prescriben en 10 años (estructura soportante), 5 (elementos constructivos o instalaciones) y 3 (terminaciones). Los de 10 y 5 se cuentan desde la recepción definitiva; el de 3, desde la inscripción a nombre del comprador. No dependen del acta de entrega.',
+  'Código del Trabajo: art. 161 necesidades de la empresa; art. 162 aviso con copia a la Inspección del Trabajo, 30 días antes si es necesidades de la empresa, o indemnización sustitutiva. La Dirección del Trabajo fiscaliza e interpreta; no es la norma que regula los despidos.',
+  'Ley 21.719 (datos personales): rige desde el 15 de octubre de 2027 (Ley 21.855); antes de esa fecha no describirla como vigente.'
+]
 
 var DUROS = [
   [/\b(L[ií]der|Empresa|Cliente|Gerente|Colaborador|Ejecutiv[oa]|Herramienta|Candidat[oa]|Consultora|Compañ[ií]a|Caso|Participante)\s[A-Z]\b(?![a-záéíóú.])/, 'entidad ficticia con letra'],
@@ -65,6 +76,9 @@ function pedidoRevision(o) {
     '5. ficticio: entidades con letra o genéricas presentadas como reales («Empresa A», «Líder B», «Herramienta B», «Consultora X»).\n' +
     '6. cifra: porcentajes, montos, cantidades o plazos presentados como dato del mercado SIN fuente verificable nombrada en la misma oración (organismo, ley o artículo). NO marques: valores legales con su ley o artículo, hechos del cliente, años, números de artículos de ley, cantidades del propio texto («5 pasos»).\n' +
     '7. fuente_vaga: «según expertos», «estudios muestran», «un informe del sector», o un organismo (INE, SENCE, DT, CMF…) al que se atribuye una cifra o conclusión concreta que no se puede comprobar.\n' +
+    '8. norma: una frase que cita una ley, un artículo o un organismo público para algo que esa norma NO dice o que contradice las NORMAS VERIFICADAS. NO marques las citas correctas, ni las que solo nombran la ley, ni las que no puedas evaluar con seguridad.\n' +
+    '9. atributo: un dato (ubicación, tamaño, ahorro, modalidad, tarifa, resultado) atribuido a un cliente, proyecto u obra real con nombre que no figura en los HECHOS. NO marques descripciones de los servicios del cliente ni ejemplos presentados como supuestos.\n' +
+    'NORMAS VERIFICADAS:\n' + NORMAS_VERIFICADAS.map(function (n) { return '- ' + n }).join('\n') + '\n' +
     'Sé estricto pero no marques consejos generales ni explicaciones sin cifras.\n' +
     'Formato: {"problemas":[{"tipo":"cita","frase":"..."}]} (lista vacía si está limpio).\n\nTÍTULO: ' + o.titulo + '\n\nTEXTO:\n' + texto(o.html).slice(0, 60000)
 }
@@ -75,6 +89,8 @@ function pedidoCorreccion(o, problemas) {
     '\n\nINSTRUCCIONES:\n- Reescribe SOLO lo necesario: elimina o reemplaza cada frase con problema por una explicación general, criterios o pasos prácticos, sin cifras ni personas ni casos.\n' +
     '- Si una sección entera depende de entidades ficticias («Empresa A», «Líder B») o de testimonios, conviértela en una guía de criterios (qué mirar, cómo evaluarlo) sin nombres ni letras.\n' +
     '- Una cifra oficial solo se queda si nombras su fuente exacta (ley, artículo u organismo) y es un valor que conoces con certeza; si dudas, quítala.\n' +
+    '- Problemas de tipo norma: ajusta la frase a lo que dice la norma (usa las NORMAS VERIFICADAS si aplica) o deja la idea sin citar la ley. Tipo atributo: deja solo lo que está en los HECHOS.\n' +
+    'NORMAS VERIFICADAS:\n' + NORMAS_VERIFICADAS.map(function (n) { return '- ' + n }).join('\n') + '\n' +
     '- No agregues datos nuevos, ni personas, ni casos. No cambies el tema ni el título.\n- Conserva todo el HTML válido (mismos estilos inline, enlaces y bloques <script type="application/ld+json"> si los hay; si el JSON-LD repite una frase con problema, corrígela también).\n' +
     '- Devuelve JSON: {"html":"<html corregido completo>"}\n\nTÍTULO: ' + o.titulo + '\n\nHTML:\n' + o.html
 }
