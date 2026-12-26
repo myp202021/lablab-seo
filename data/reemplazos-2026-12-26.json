@@ -1,0 +1,26 @@
+{
+ "wp": "https://www.lablab.cl",
+ "posts": [
+  {
+   "id": 10293,
+   "reemplazos": [
+    [
+     "International Coach Federation (ICF)",
+     "International Coaching Federation (ICF)"
+    ]
+   ],
+   "verificar": [
+    "International Coach Federation"
+   ]
+  },
+  {
+   "id": 10296,
+   "reemplazos": [
+    [
+     "evaluar contratarlo de forma particular a través de <a href=\"/servicios-para-empresas/\" style=\"color:#2b6cb0;font-weight:500;text-decoration:underline\">servicios para empresas</a>",
+     "evaluar contratarlo de forma particular a través de <a href=\"/servicios-para-personas/\" style=\"color:#2b6cb0;font-weight:500;text-decoration:underline\">servicios para personas</a>"
+    ]
+   ]
+  }
+ ]
+}
