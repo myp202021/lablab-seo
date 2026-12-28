@@ -1,0 +1,33 @@
+name: "Unir reinvención a los 50 (28-12, manual)"
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "prueba | aplicar"
+        default: prueba
+        required: true
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/reinvencion-50-2026-12-28.js
+        env:
+          MODO: ${{ inputs.modo }}
+          LABLAB_WP_USER: ${{ secrets.LABLAB_WP_USER }}
+          LABLAB_WP_APP_PASSWORD: ${{ secrets.LABLAB_WP_APP_PASSWORD }}
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+          PROXY_SECRET: ${{ secrets.PROXY_SECRET }}
+      - name: Guardar respaldos
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f respaldos/2026-12-28-reinvencion-50 || true
+          git diff --cached --quiet || (git commit -m "respaldo unir reinvención a los 50 (${{ inputs.modo }}) [skip ci]" -m "Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>" && git pull --rebase && git push)

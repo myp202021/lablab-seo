@@ -145,7 +145,7 @@ var TEMAS = [
   { titulo: 'Las 8 mejoras de LinkedIn para buscar trabajo', kw: 'perfil LinkedIn buscar trabajo, mejorar LinkedIn Chile', tipo: 'ranking' },
   { titulo: 'Las 8 claves para preparar una entrevista laboral', kw: 'preparar entrevista de trabajo, preguntas de entrevista laboral', tipo: 'ranking' },
   { titulo: 'Los 7 canales para encontrar un cargo ejecutivo', kw: 'buscar trabajo ejecutivo Chile, mercado laboral oculto, networking ejecutivo', tipo: 'ranking' },
-  { titulo: 'Los 7 pasos para reinventarse laboralmente a los 50', kw: 'reinvención laboral 50 años, buscar trabajo después de los 50', tipo: 'ranking' },
+  // 28-12-2026: retirado «7 pasos para reinventarse laboralmente a los 50»: vive en /buscar-trabajo-50-chile/ (301).
   { titulo: 'Las 8 claves para negociar el sueldo al cambiarte', kw: 'negociar sueldo nuevo trabajo, pretensiones de renta', tipo: 'ranking' },
 ]
 
