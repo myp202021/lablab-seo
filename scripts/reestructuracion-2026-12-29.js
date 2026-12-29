@@ -92,6 +92,14 @@ async function verificar() {
     console.log('IndexNow', r.status, urls.join(' ')); if (r.status !== 200 && r.status !== 202) process.exitCode = 1
     return
   }
+  if (MODO === 'extracto') { // la meta description del post sale del extracto: estaba cortada y hablaba del enfoque anterior
+    var EX = 'Qué revisar antes de una reestructuración masiva en Chile: aviso, indemnizaciones, fuero, etapas del proceso y apoyo a las personas que salen.'
+    var ar = await wp('/wp-json/wp/v2/posts/10304?context=edit&_fields=excerpt'); fs.writeFileSync(path.join(DIR, 'antes-extracto-10304.txt'), ar.j.excerpt.raw); console.log('extracto antes:', ar.j.excerpt.raw)
+    var ue = await wp('/wp-json/wp/v2/posts/10304', { excerpt: EX }); console.log('extracto guardado', ue.s)
+    await new Promise(function (ok) { setTimeout(ok, 5000) })
+    var ve = await vivo('/consultoras-para-reestructuracion-masiva-en-chile/?nc=' + Date.now()); console.log('VERIF', ve.s, (ve.t.match(/<meta name=.description[^>]*>/) || [''])[0])
+    return
+  }
   if (MODO === 'revertir') {
     for (var f of fs.readdirSync(DIR).filter(function (x) { return /^antes-/.test(x) })) { var b = JSON.parse(fs.readFileSync(path.join(DIR, f))); var w = await wp('/wp-json/wp/v2/' + b.tipo + '/' + b.id, { content: b.raw }); console.log('restaurado', b.tipo, b.id, w.s) }
     return
