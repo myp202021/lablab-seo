@@ -32,11 +32,13 @@ function palabras(html) {
 
 // 9-12-2026: si OpenAI queda sin crédito, la misma llamada va a Claude (lib/openai-respaldo.js).
 function openai(apiKey, modelo, messages, maxTokens) {
+  var R = require("./openai-respaldo");
+  var limpio = function (t) { return t.trim().replace(/^```(html|json)?\n?/i, "").replace(/\n?```$/i, "").trim(); };
+  if (R.primero()) return R.texto(messages, maxTokens).then(limpio); // 29-12-2026: Claude primero
   return openaiDirecto(apiKey, modelo, messages, maxTokens).catch(function (e) {
-    var R = require("./openai-respaldo");
     if (R.disponible() && /insufficient_quota|credit_balance|no credits|OpenAI 401/i.test(String(e && e.message))) {
       console.log("   ⚠️ OpenAI sin crédito: sección con Claude de respaldo");
-      return R.texto(messages, maxTokens).then(function (t) { return t.trim().replace(/^```(html|json)?\n?/i, "").replace(/\n?```$/i, "").trim(); });
+      return R.texto(messages, maxTokens).then(limpio);
     }
     throw e;
   });

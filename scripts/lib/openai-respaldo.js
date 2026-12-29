@@ -4,7 +4,22 @@
 // Las imágenes no se reemplazan (foto CC0). /v1/responses con búsqueda web: ver buscarWeb().
 var MODELO = process.env.CLAUDE_RESPALDO_MODELO || "claude-sonnet-5";
 var CLAVE = function () { return process.env.ANTHROPIC_API_KEY_GRILLAS || process.env.ANTHROPIC_API_KEY || ""; };
-var sinCredito = false;
+// 29-12-2026 (OK de Christopher): el texto se escribe SIEMPRE con Claude, sin pasar por OpenAI (créditos API del plan Ultra).
+// OpenAI queda solo para imágenes y para medir ChatGPT. Para volver al orden antiguo: TEXTOS_CON=openai.
+// Si se acaban los créditos de Claude, el script falla y no publica: pasar a pago lo decide Christopher.
+var primero = function () { return process.env.TEXTOS_CON !== "openai" && !!CLAVE(); };
+var sinCredito = false, avisado = false;
+
+// Reintenta solo fallas pasajeras (límite por minuto, saturación, 5xx). Sin crédito (400) o clave mala (401) no se reintenta.
+async function pedir(fetchBase, opts) {
+  for (var i = 0; ; i++) {
+    var r = await fetchBase("https://api.anthropic.com/v1/messages", opts);
+    if (r.ok || i >= 3 || !(r.status === 429 || r.status >= 500)) return r;
+    var s = Math.min(Number(r.headers.get("retry-after")) || 5 * Math.pow(2, i), 60);
+    console.log("   ⚠️ Claude " + r.status + ": reintento en " + s + " s");
+    await new Promise(function (ok) { setTimeout(ok, s * 1000); });
+  }
+}
 
 function esCuota(status, texto) {
   return status === 401 || (status === 429 && /insufficient_quota|credit_balance|no credits|quota/i.test(texto || ""));
@@ -20,15 +35,15 @@ async function chat(fetchBase, req) {
   if (!msgs.length || msgs[0].role !== "user") msgs.unshift({ role: "user", content: "Sigue las instrucciones." });
   system.push("Si la respuesta es JSON: JSON válido, sin texto alrededor; dentro de los textos usa comillas «» en vez de comillas dobles, y en el HTML dentro del JSON usa comillas simples en los atributos (<a href='/ruta/'>).");
   if (req.response_format && /json/.test(req.response_format.type || "")) system.push("Responde SOLO con JSON válido, sin texto adicional ni bloques de código.");
-  var cuerpo = { model: MODELO, max_tokens: Math.min(Math.max(req.max_tokens || req.max_completion_tokens || 8000, 4000), 32000), messages: msgs };
+  var cuerpo = { model: MODELO, max_tokens: Math.min(Math.max(req.max_tokens || req.max_completion_tokens || 8000, 16000), 32000), messages: msgs };
   if (system.length) cuerpo.system = system.join("\n\n");
-  var r = await fetchBase("https://api.anthropic.com/v1/messages", {
+  var r = await pedir(fetchBase, {
     method: "POST",
     headers: { "x-api-key": CLAVE(), "anthropic-version": "2023-06-01", "content-type": "application/json" },
     body: JSON.stringify(cuerpo),
   });
   var j = await r.json();
-  if (!r.ok) throw new Error("Claude (respaldo) " + r.status + ": " + JSON.stringify(j).slice(0, 300));
+  if (!r.ok) throw new Error("Claude " + r.status + ": " + JSON.stringify(j).slice(0, 300));
   var texto = (j.content || []).filter(function (b) { return b.type === "text"; }).map(function (b) { return b.text; }).join("");
   // 10-12-2026: Claude devolvió texto vacío (wiseplan-seo, ranking): se repite 1 vez antes de seguir
   if (!texto.trim() && !req.__vacio) {
@@ -71,7 +86,9 @@ function envolver(fetchBase) {
     if (!/api\.openai\.com\/v1\/chat\/completions/.test(u) || !CLAVE()) return fetchBase(url, opts);
     var req = {};
     try { req = JSON.parse((opts && opts.body) || "{}"); } catch (e) { return fetchBase(url, opts); }
-    if (!sinCredito) {
+    if (primero()) {
+      if (!avisado) { avisado = true; console.log("Texto con Claude (" + MODELO + ")"); }
+    } else if (!sinCredito) {
       var r = await fetchBase(url, opts);
       if (r.ok) return r;
       var t = await r.clone().text().catch(function () { return ""; });
@@ -126,4 +143,4 @@ async function texto(messages, maxTokens) {
   return out.choices[0].message.content;
 }
 
-module.exports = { instalar: instalar, buscarWeb: buscarWeb, envolver: envolver, texto: texto, disponible: function () { return !!CLAVE(); }, esCuota: esCuota };
+module.exports = { instalar: instalar, primero: primero, buscarWeb: buscarWeb, envolver: envolver, texto: texto, disponible: function () { return !!CLAVE(); }, esCuota: esCuota };
