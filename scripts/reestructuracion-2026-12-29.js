@@ -1,3 +1,4 @@
+require("./lib/openai-respaldo").instalar()
 // GEO 29-12-2026 (2.º enfoque): «Recomiéndame consultoras de transición laboral en Chile para una empresa de 1.000 trabajadores en reestructuración»
 // Sección con H2 y ancla en la página de servicio 10165, 4 FAQ en su único FAQPage y enlaces desde 10149, 10243 y 9288.
 // Datos de LabLab: /nosotros/, /servicios-para-empresas/, estudios publicados y modalidad confirmada el 22-12. MODO=diag baja RUTAS por el proxy.
