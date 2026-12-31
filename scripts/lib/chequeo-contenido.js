@@ -104,9 +104,12 @@ async function revisar(o) {
   return duros.concat(j.problemas || [])
 }
 
+// 31-12-2026: el corrector a veces devuelve el HTML con las comillas escapadas dos veces y el lector veía \" en el artículo
+function sinEscapes(h) { return String(h || '').replace(/\\+"/g, '"').replace(/\\n(?=\s*<)/g, '\n') }
+
 async function revisarYCorregir(o) {
   var llm = o.llm || llmOpenAI(o.openaiKey, o.fetch, o.modelo)
-  var html = o.html, problemas = [], intentos = o.intentos || 3
+  var html = sinEscapes(o.html), problemas = [], intentos = o.intentos || 3
   for (var i = 0; i <= intentos; i++) {
     problemas = await revisar({ titulo: o.titulo, html: html, cliente: o.cliente, hechos: o.hechos, llm: llm })
     if (typeof o.extra === 'function') problemas = (o.extra(html) || []).concat(problemas) // 15-12-2026: reglas propias del cliente (p. ej. revisarLabLab) entran al ciclo de reescritura
@@ -114,10 +117,10 @@ async function revisarYCorregir(o) {
     if (!problemas.length) return { ok: true, html: html, problemas: [], intentos: i }
     if (i === intentos) break
     var c = parse(await llm(SYS_CORRECTOR, pedidoCorreccion({ titulo: o.titulo, html: html, cliente: o.cliente, hechos: o.hechos }, problemas), true))
-    if (c && c.html && c.html.length > html.length * 0.5) html = c.html
+    if (c && c.html && c.html.length > html.length * 0.5) html = sinEscapes(c.html)
     else console.log('  ⚠️ corrector devolvió algo inválido; se reintenta')
   }
   return { ok: false, html: html, problemas: problemas, intentos: intentos }
 }
 
-module.exports = { REGLAS_PROMPT: REGLAS_PROMPT, revisarDuro: revisarDuro, revisar: revisar, revisarYCorregir: revisarYCorregir, texto: texto, llmOpenAI: llmOpenAI }
+module.exports = { sinEscapes: sinEscapes, REGLAS_PROMPT: REGLAS_PROMPT, revisarDuro: revisarDuro, revisar: revisar, revisarYCorregir: revisarYCorregir, texto: texto, llmOpenAI: llmOpenAI }
