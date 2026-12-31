@@ -104,8 +104,11 @@ async function revisar(o) {
   return duros.concat(j.problemas || [])
 }
 
-// 31-12-2026: el corrector a veces devuelve el HTML con las comillas escapadas dos veces y el lector veía \" en el artículo
-function sinEscapes(h) { return String(h || '').replace(/\\+"/g, '"').replace(/\\n(?=\s*<)/g, '\n') }
+// 31-12-2026: el corrector a veces devuelve el HTML con las comillas escapadas dos veces y el lector veía \" en el texto.
+// Los <script> (JSON-LD) no se tocan: ahí \" es correcto y quitarlo rompe los datos estructurados.
+function sinEscapes(h) {
+  return String(h || '').split(/(<script[\s\S]*?<\/script>)/i).map(function (t, i) { return i % 2 ? t : t.replace(/\\+"/g, '"').replace(/\\n(?=\s*<)/g, '\n') }).join('')
+}
 
 async function revisarYCorregir(o) {
   var llm = o.llm || llmOpenAI(o.openaiKey, o.fetch, o.modelo)
