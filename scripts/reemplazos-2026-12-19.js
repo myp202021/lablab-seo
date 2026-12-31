@@ -1,5 +1,5 @@
 // Correcciones puntuales 19-12-2026 (gerente SEO/GEO): reemplazos literales en posts publicados, con respaldo y verificación.
-// MODO=prueba (muestra conteos, no guarda) | aplicar. Config: data/reemplazos-2026-12-19.json {wp, posts:[{id, titulo?, alt_media?, reemplazos:[[viejo, nuevo]], verificar:[texto que ya no debe estar]}]}
+// MODO=prueba (muestra conteos, no guarda) | aplicar. Config: data/reemplazos-2026-12-19.json {wp, posts:[{id, titulo?, alt_media?, extracto?, reemplazos:[[viejo, nuevo]], verificar:[texto que ya no debe estar]}]}
 var fs = require('fs')
 var FECHA = process.env.FECHA || '2026-12-19'
 var CFG = JSON.parse(fs.readFileSync(__dirname + '/../data/reemplazos-' + FECHA + '.json', 'utf8'))
@@ -26,8 +26,9 @@ async function wp(path, body, method, sinAuth) {
     for (var par of p.reemplazos || []) { var k = n.split(par[0]).length - 1; console.log('  ' + p.id + ' x' + k + ' «' + par[0].slice(0, 70) + '»'); if (!k) throw new Error('no se encontró: ' + par[0].slice(0, 80)); n = n.split(par[0]).join(par[1]) }
     if (n !== c) cambios.content = n
     if (p.titulo && p.titulo !== r.j.title.raw) { cambios.title = p.titulo; console.log('  título: «' + r.j.title.raw + '» → «' + p.titulo + '»') }
+    if (p.extracto && p.extracto !== r.j.excerpt.raw) { cambios.excerpt = p.extracto; console.log('  extracto: ' + p.extracto.length + ' caracteres') }
     if (MODO !== 'aplicar') continue
-    fs.writeFileSync(RESP + '/' + p.id + '.json', JSON.stringify({ id: p.id, title: r.j.title.raw, content: c }, null, 1))
+    fs.writeFileSync(RESP + '/' + p.id + '.json', JSON.stringify({ id: p.id, title: r.j.title.raw, excerpt: r.j.excerpt.raw, content: c }, null, 1))
     var u = await wp('/wp-json/wp/v2/' + (p.tipo || 'posts') + '/' + p.id + '?_fields=id,status,modified,link', cambios)
     console.log('  actualizado', u.s, JSON.stringify(u.j).slice(0, 200))
     if (p.alt_media && r.j.featured_media) { var m = await wp('/wp-json/wp/v2/media/' + r.j.featured_media + '?_fields=id,alt_text', { alt_text: p.alt_media }); console.log('  alt imagen', m.s) }
