@@ -1,0 +1,40 @@
+name: "GEO 1-1 coaching Santiago (manual)"
+on:
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "prueba | aplicar | indexnow | verificar | revertir"
+        default: prueba
+        required: true
+      reparos: { description: "leidos, tras revisar los reparos", required: false, default: "" }
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node scripts/coaching-santiago-2027-01-01.js
+        env:
+          MODO: ${{ inputs.modo }}
+          REPAROS: ${{ inputs.reparos }}
+          ANTHROPIC_API_KEY_GRILLAS: ${{ secrets.ANTHROPIC_API_KEY_GRILLAS }}
+          LABLAB_WP_USER: ${{ secrets.LABLAB_WP_USER }}
+          LABLAB_WP_APP_PASSWORD: ${{ secrets.LABLAB_WP_APP_PASSWORD }}
+          PROXY_URL: ${{ secrets.PROXY_URL }}
+          PROXY_SECRET: ${{ secrets.PROXY_SECRET }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: salida, path: respaldos/2027-01-01-coaching-santiago/ }
+      - name: Guardar respaldos
+        if: always()
+        run: |
+          git config user.name "M&P SEO Agent"
+          git config user.email "agent@mulleryperez.cl"
+          rm -f respaldos/2027-01-01-coaching-santiago/diag-*
+          git add -f respaldos/2027-01-01-coaching-santiago || true
+          git diff --cached --quiet || (git commit -m "respaldo GEO coaching Santiago 2027-01-01 (${{ inputs.modo }}) [skip ci]" && git pull --rebase && git push)
