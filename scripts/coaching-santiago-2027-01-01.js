@@ -105,7 +105,7 @@ async function verificar() {
   for (var e of [['posts', ID, SLUG, guia]].concat(ENLACES)) {
     var g = await wp('/wp-json/wp/v2/' + e[0] + '/' + e[1] + '?context=edit&_fields=id,slug,status,content,excerpt'); if (g.s !== 200 || g.j.slug !== e[2] || g.j.status !== 'publish') throw new Error('lectura inesperada ' + e[1] + ' ' + g.s)
     var raw = g.j.content.raw, n = raw.indexOf(ANCLA) >= 0 ? raw : e[3](raw); if (n === raw) { console.log('= sin cambios', e[1]); continue }
-    if (n.length <= raw.length || (n.match(/"@type":\s*"FAQPage"/g) || []).length !== (raw.match(/"@type":\s*"FAQPage"/g) || []).length || /<h1/i.test(n)) throw new Error('control de estructura ' + e[1])
+    if (n.length <= raw.length || (n.match(/"@type":\s*"FAQPage"/g) || []).length !== (raw.match(/"@type":\s*"FAQPage"/g) || []).length || (n.match(/<h1/gi) || []).length !== (raw.match(/<h1/gi) || []).length) throw new Error('control de estructura ' + e[1])
     console.log('→', e[0], e[1], '+' + (n.length - raw.length)); planes.push({ tipo: e[0], id: e[1], raw: raw, excerpt: e[1] === ID ? g.j.excerpt.raw : null, n: n })
   }
   if (MODO !== 'aplicar') { planes.forEach(function (p) { fs.writeFileSync(path.join(DIR, 'diag-nuevo-' + p.id + '.html'), p.n) }); return console.log('(prueba) nada escrito') }
