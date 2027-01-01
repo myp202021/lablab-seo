@@ -1,0 +1,164 @@
+{
+ "wp": "https://www.lablab.cl",
+ "posts": [
+  {
+   "id": 10333,
+   "extracto": "Cómo evaluar el costo-beneficio del outplacement en Chile: qué costos comparar, qué dicen los datos sobre juicios laborales y qué pedir al proveedor.",
+   "reemplazos": [
+    [
+     "\"text\":\"Los costos reales de no ofrecer outplacement incluyen el riesgo de judicialización, los honorarios legales, el tiempo de gestión interna y el eventual pago de indemnizaciones adicionales si el juicio se falla en contra de la empresa. Son costos que muchas veces no aparecen en la planilla original de la desvinculación, pero terminan pesando más que el programa que se decidió no contratar.\"",
+     "\"text\":\"Los costos reales de no ofrecer outplacement incluyen el riesgo de judicialización, los honorarios legales, el tiempo de gestión interna y el eventual pago de indemnizaciones adicionales si el juicio se falla en contra de la empresa. Son costos que muchas veces no aparecen en la planilla original de la desvinculación, pero conviene estimar antes de decidir.\""
+    ],
+    [
+     "\"text\":\"El outplacement impacta la marca empleadora porque las empresas mejor evaluadas en Chile lo incorporan como parte de su gestión de desvinculaciones, no solo de sus procesos de contratación. La reputación de un empleador se construye tanto con quienes entran como con quienes salen de la organización.\"",
+     "\"text\":\"El outplacement puede influir en la marca empleadora porque muestra cómo la empresa trata a las personas cuando se van. La reputación de un empleador se construye tanto con quienes entran como con quienes salen de la organización.\""
+    ],
+    [
+     "\"text\":\"Una empresa que invierte en outplacement puede esperar tasas de recolocación significativamente más altas para las personas desvinculadas, lo que a su vez reduce el tiempo de exposición al conflicto y mejora el cierre del vínculo laboral. Un estudio realizado por Cadem para LabLab en abril de 2026 muestra la magnitud de esta diferencia.\"",
+     "\"text\":\"Una empresa que invierte en outplacement ofrece a las personas que salen un apoyo concreto para encontrar trabajo. Un estudio realizado por Cadem para LabLab en abril de 2026 comparó la recolocación con y sin programa.\""
+    ],
+    [
+     "\"text\":\"El error más común al evaluar el costo-beneficio del outplacement es mirar solo el precio del programa, sin ponerlo en la balanza frente al costo de no ofrecerlo. Una empresa compara una cotización con «no gastar nada», cuando la alternativa real es asumir el riesgo de juicios laborales, el desgaste del equipo que queda y el daño reputacional. Esa comparación incompleta lleva a decisiones que parecen de ahorro pero que terminan costando más.\\n\\nLos errores más frecuentes se repiten en empresas de distintos tamaños y rubros. Estos son los principales:\"",
+     "\"text\":\"El error más común al evaluar el costo-beneficio del outplacement es mirar solo el precio del programa, sin ponerlo en la balanza frente al costo de no ofrecerlo. Una empresa compara una cotización con «no gastar nada», cuando la alternativa real es asumir el riesgo de juicios laborales, el desgaste del equipo que queda y el daño reputacional. Esa comparación incompleta deja fuera costos que después pueden aparecer.\""
+    ],
+    [
+     "\"text\":\"Elegir un proveedor de outplacement que maximice el costo-beneficio requiere revisar cuatro criterios: adaptación por nivel profesional, combinación de metodologías, trayectoria comprobable y flexibilidad de modalidad. Un programa genérico, sin estos elementos, suele costar lo mismo pero rendir mucho menos.\"",
+     "\"text\":\"Elegir un proveedor de outplacement que maximice el costo-beneficio requiere revisar cuatro criterios: adaptación por nivel profesional, combinación de metodologías, trayectoria comprobable y flexibilidad de modalidad. Pide que cada punto quede descrito en la propuesta.\""
+    ],
+    [
+     "\"text\":\"La duración de un programa de outplacement varía según el nivel del colaborador y el diseño contratado por la empresa, y puede extenderse por varios meses de acompañamiento. Los programas ejecutivos suelen tener plazos más largos que los profesionales u operativos, porque la búsqueda de un nuevo cargo de alta responsabilidad toma más tiempo. En LabLab, la duración se define al momento de diseñar el programa según el perfil de la persona y los objetivos de la empresa. Esta variable es clave al evaluar el costo-beneficio, porque un plazo demasiado corto puede reducir la efectividad del acompañamiento.\"",
+     "\"text\":\"La duración de un programa de outplacement varía según el nivel del colaborador y el diseño contratado por la empresa, y puede extenderse por varios meses de acompañamiento. En LabLab, la duración se define al momento de diseñar el programa según el perfil de la persona y los objetivos de la empresa. Esta variable es clave al evaluar el costo-beneficio, porque un plazo demasiado corto puede reducir la efectividad del acompañamiento.\""
+    ],
+    [
+     "Un comité de gerencia en Santiago revisa el presupuesto para el próximo proceso de reducción de dotación. Alguien pregunta si vale la pena destinar recursos a outplacement cuando el finiquito ya representa un desembolso importante. Es la pregunta correcta, pero casi siempre se responde mirando solo la mitad del problema: el costo del programa, sin considerar lo que pasa si no se contrata.",
+     "Si estás preparando una reducción de dotación, es normal preguntarse si vale la pena destinar recursos a outplacement cuando el finiquito ya representa un desembolso importante. Para responder bien, no basta con mirar el costo del programa: también hay que considerar qué arriesgas si no lo contratas."
+    ],
+    [
+     "En 2026, con un mercado laboral chileno que sigue exigiendo más cuidado en cada desvinculación, esa pregunta ya no es un detalle administrativo. Es una decisión que afecta juicios laborales, clima interno y la reputación de la empresa como empleadora.",
+     "Es una decisión que puede influir en el clima interno, en la reputación de la empresa como empleadora y en cómo termina la relación con la persona que sale."
+    ],
+    [
+     "Juicios laborales que se judicializan por una desvinculación mal gestionada",
+     "Juicios laborales después de una desvinculación mal gestionada"
+    ],
+    [
+     " vemos este análisis constantemente en comités de gerencia y áreas de personas que buscan tomar la decisión con información real, no solo con la presión del presupuesto del trimestre.",
+     " publicamos <a href='https://www.lablab.cl/estudios/' style='color:#2b6cb0;font-weight:500;text-decoration:underline'>estudios con su metodología</a> para que puedas tomar la decisión con datos."
+    ],
+    [
+     "pero terminan pesando más que el programa que se decidió no contratar.",
+     "pero conviene estimar antes de decidir."
+    ],
+    [
+     "Es decir, la mayoría de estos juicios no nace de despidos por falta grave, sino de procesos de reestructuración o ajuste de dotación, exactamente el escenario donde el outplacement suele entrar en juego.",
+     "Esa es la causal del artículo 161 del Código del Trabajo, que cubre, entre otros motivos, la racionalización de la empresa."
+    ],
+    [
+     "El dato que debería preocupar a cualquier área de personas es el resultado de esos juicios cuando llegan a fallo: según el mismo estudio, más del 90% termina a favor del trabajador. Esto significa que, salvo excepciones bien documentadas, la empresa que es demandada por una desvinculación mal gestionada parte en desventaja ante el tribunal, independiente de cuánto haya pagado en el finiquito original.",
+     "Según el mismo estudio, más del 90% de los juicios por despido que llegan a fallo termina a favor del trabajador. No todos llegan a esa etapa: muchos terminan antes, por ejemplo en conciliación o avenimiento."
+    ],
+    [
+     "Esta cifra no incluye el desgaste reputacional ni las horas de gestión legal interna que consume cada caso.",
+     "El modelo considera honorarios y horas internas de gestión; no incluye el impacto reputacional."
+    ],
+    [
+     "La probabilidad de judicialización no es igual en todos los procesos, pero cuando existe, las cifras muestran que el riesgo financiero es considerable.",
+     "La probabilidad de judicialización no es igual en todos los procesos: depende, entre otras cosas, de la causal y de cómo se documentó la salida."
+    ],
+    [
+     "—con comunicación clara, apoyo profesional y seguimiento documentado— reduce la probabilidad de que una desvinculación derive en conflicto legal.",
+     "—con comunicación clara, apoyo profesional y seguimiento— ayuda a ordenar la salida, aunque no evita por sí solo una demanda ni reemplaza la asesoría legal."
+    ],
+    [
+     "el riesgo de judicialización suele multiplicarse por el número de personas afectadas, lo que hace aún más relevante planificar con anticipación.",
+     "el número de personas afectadas aumenta la exposición, lo que hace aún más relevante planificar con anticipación."
+    ],
+    [
+     "El outplacement impacta la marca empleadora porque las empresas mejor evaluadas en Chile lo incorporan como parte de su gestión de desvinculaciones, no solo de sus procesos de contratación. La reputación",
+     "El outplacement puede influir en la marca empleadora porque muestra cómo la empresa trata a las personas cuando se van. La reputación"
+    ],
+    [
+     "Esta cifra no es casual: muestra que las organizaciones que lideran en percepción de marca empleadora entienden que la salida de un colaborador también comunica algo sobre la cultura interna.",
+     "El estudio muestra una relación entre ambas cosas, no que el outplacement sea la causa de esa posición."
+    ],
+    [
+     "el 72% de las empresas mejor rankeadas en marca empleadora en Chile contrata outplacement, según el estudio de LabLab (mayo 2026).",
+     "el dato corresponde a empresas destacadas en esos rankings (mayo de 2026), no a todas las empresas de Chile."
+    ],
+    [
+     "Mezclar niveles en un mismo programa sin diferenciación reduce la efectividad del acompañamiento.",
+     "Por eso conviene preguntar cómo se diferencia el programa para cada nivel."
+    ],
+    [
+     "sino reducir la probabilidad de conflicto mediante un proceso de salida mejor gestionado. Cuando una persona recibe acompañamiento, información clara y herramientas concretas para su siguiente paso laboral, el proceso tiende a vivirse con menos tensión que cuando la desvinculación se percibe como abrupta o desatendida.",
+     "sino gestionar mejor la salida: que la persona reciba acompañamiento, información clara y herramientas concretas para su siguiente paso laboral."
+    ],
+    [
+     "puede esperar tasas de recolocación significativamente más altas para las personas desvinculadas, lo que a su vez reduce el tiempo de exposición al conflicto y mejora el cierre del vínculo laboral. Un estudio",
+     "ofrece a las personas que salen un apoyo concreto para encontrar trabajo. Un estudio"
+    ],
+    [
+     "muestra la magnitud de esta diferencia.",
+     "comparó la recolocación con y sin programa."
+    ],
+    [
+     "el 93,2% de las personas que completaron el programa de outplacement de 12 meses de LabLab logró recolocarse, frente a un 41,1% de personas desvinculadas que no tuvieron acompañamiento. La brecha también es relevante en el corto plazo: a los 4 meses, un 40,4% de quienes hicieron el programa ya estaba recolocado, versus un 24,0% de quienes no contaron con outplacement.",
+     "el 93,2% de las personas que hicieron el programa de outplacement de 12 meses de LabLab logró recolocarse, frente a un 41,1% de personas desvinculadas que no tuvieron outplacement. En el programa de 4 meses, que es otro, la recolocación fue de 40,4%, versus un 24,0% sin outplacement. Puedes revisar la metodología en el <a href='https://www.lablab.cl/estudios/impacto-outplacement-recolocacion-cadem/' style='color:#2b6cb0;font-weight:500;text-decoration:underline'>estudio de Cadem para LabLab</a>."
+    ],
+    [
+     "A 4 meses:</strong> 40,4%",
+     "Programa de 4 meses:</strong> 40,4%"
+    ],
+    [
+     "A 12 meses:</strong> 93,2%",
+     "Programa de 12 meses:</strong> 93,2%"
+    ],
+    [
+     "el beneficio tangible de estos resultados va más allá de la trayectoria de la persona desvinculada. Cuando alguien encuentra un nuevo empleo más rápido, el periodo en que podría sentirse motivado a judicializar su salida se acorta. Esto no elimina el riesgo legal, pero sí reduce la ventana de tiempo en que ese riesgo se mantiene activo.",
+     "estos resultados sirven para estimar qué recibe la persona a cambio de la inversión. No cambian el plazo para demandar: quien considera injustificado su despido puede recurrir al juzgado dentro de sesenta días hábiles desde la separación (artículo 168 del Código del Trabajo), encuentre o no un nuevo empleo."
+    ],
+    [
+     "suele traducirse en un cierre más ordenado del vínculo laboral, con menos fricción en la comunicación y menos espacio",
+     "puede ayudar a un cierre más ordenado del vínculo laboral, con menos espacio"
+    ],
+    [
+     "combinan un efecto medible en la recolocación de las personas con un efecto indirecto, pero igual de relevante, en la gestión del riesgo y la reputación de la empresa que gestiona la desvinculación.",
+     "combinan algo que se puede medir, la recolocación de las personas, con un efecto indirecto en la reputación de la empresa."
+    ],
+    [
+     "Esa comparación incompleta lleva a decisiones que parecen de ahorro pero que terminan costando más.",
+     "Esa comparación incompleta deja fuera costos que después pueden aparecer."
+    ],
+    [
+     "Los errores más frecuentes se repiten en empresas de distintos tamaños y rubros. Estos son los principales:",
+     "Estos son los errores que conviene evitar:"
+    ],
+    [
+     "Un programa genérico, sin estos elementos, suele costar lo mismo pero rendir mucho menos.",
+     "Pide que cada punto quede descrito en la propuesta."
+    ],
+    [
+     "probablemente tampoco pueda sostener un costo-beneficio favorable en el tiempo.",
+     "te deja sin información para comparar su costo-beneficio."
+    ],
+    [
+     "Los programas ejecutivos suelen tener plazos más largos que los profesionales u operativos, porque la búsqueda de un nuevo cargo de alta responsabilidad toma más tiempo. ",
+     ""
+    ],
+    [
+     "<table style='width:100%",
+     "<div style='overflow-x:auto;max-width:100%'><table style='width:100%"
+    ],
+    [
+     "</table>",
+     "</table></div>"
+    ]
+   ],
+   "verificar": [
+    "Un comité de gerencia",
+    "ventana de tiempo",
+    "rendir mucho menos"
+   ]
+  }
+ ]
+}
