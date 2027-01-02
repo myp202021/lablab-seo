@@ -48,7 +48,8 @@ async function chat(fetchBase, req) {
   // 10-12-2026: Claude devolvió texto vacío (wiseplan-seo, ranking): se repite 1 vez antes de seguir
   if (!texto.trim() && !req.__vacio) {
     console.log("   ⚠️ Claude devolvió texto vacío (stop_reason " + j.stop_reason + "): repito 1 vez");
-    return chat(fetchBase, Object.assign({}, req, { __vacio: true }));
+    // 2-1-2027: si se vació por largo (el razonamiento de Claude también gasta max_tokens), repetir con el mismo tope no sirve: se duplica
+    return chat(fetchBase, Object.assign({}, req, { __vacio: true, max_tokens: j.stop_reason === "max_tokens" ? Math.min(cuerpo.max_tokens * 2, 32000) : req.max_tokens }));
   }
   // Si se pidió JSON, deja solo el objeto o arreglo (Claude a veces agrega texto o bloques de código alrededor)
   var ultimo = msgs.length ? msgs[msgs.length - 1].content : "";
