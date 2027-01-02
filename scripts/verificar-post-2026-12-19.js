@@ -15,6 +15,8 @@ async function vivo(ruta) { var r = await fetch(process.env.PROXY_URL + '/api/wp
   var texto = (j.content && j.content.raw || '').replace(/<script[\s\S]*?<\/script>/g, '').replace(/<[^>]+>/g, '\n').replace(/\n\s*\n+/g, '\n')
   fs.mkdirSync('salida', { recursive: true }); fs.writeFileSync('salida/post-' + id + '.txt', texto); fs.writeFileSync('salida/post-' + id + '.json', JSON.stringify({ id: j.id, title: j.title, content: j.content && j.content.raw }, null, 1))
   fs.writeFileSync('salida/vivo-' + id + '.html', v.t) // 24-12-2026: HTML público, para abrir también páginas de estudios (el sitio da 403 fuera del proxy)
+  // 2-1-2027: guarda también la imagen destacada, para mirar si es pertinente
+  if (m && m.j && m.j.source_url) { var im = await fetch(process.env.PROXY_URL + '/api/wp-proxy', { headers: { 'X-Proxy-Secret': process.env.PROXY_SECRET, 'X-WP-Path': new URL(m.j.source_url).pathname } }); fs.writeFileSync('salida/imagen-' + id + '.jpg', Buffer.from(await im.arrayBuffer())); console.log('IMAGEN', im.status) }
   for (var q of busq) {
     var r = await W.wp('/wp-json/wp/v2/posts?search=' + encodeURIComponent(q) + '&per_page=30&_fields=id,date,slug,status')
     console.log('BUSQ', q, (Array.isArray(r.j) ? r.j : []).map(function (x) { return x.id + ' ' + x.date.slice(0, 10) + ' ' + x.slug }).join('\n  '))
