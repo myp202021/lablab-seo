@@ -568,7 +568,7 @@ async function main() {
   if (vueltaTema === MAX_TEMAS) { console.log('  ❌ Ninguno de los ' + MAX_TEMAS + ' temas pasó el control anti-invención. No se publica.'); process.exitCode = 1; return }
   // El tema fallido ya salió de «disponibles» (splice): no se vuelve a elegir en esta corrida.
   }
-  art.contenido_html = control.html
+  art.contenido_html = require('./lib/tablas').envolver(control.html) // 2-1-2027: tablas que caben en celular
   // Imagen destacada obligatoria (foto CC0 real, única en el sitio). Sin imagen no se publica.
   var mediaId = await CP.imagen({ titulo: art.titulo_seo, fetch: fetch, wp: wpProxy })
   if (!mediaId) { process.exitCode = 1; return }

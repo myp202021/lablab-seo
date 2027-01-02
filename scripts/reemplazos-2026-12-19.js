@@ -28,7 +28,16 @@ async function wp(path, body, method, sinAuth) {
     if (p.titulo && p.titulo !== r.j.title.raw) { cambios.title = p.titulo; console.log('  título: «' + r.j.title.raw + '» → «' + p.titulo + '»') }
     if (p.extracto && p.extracto !== r.j.excerpt.raw) { cambios.excerpt = p.extracto; console.log('  extracto: ' + p.extracto.length + ' caracteres') }
     if (MODO !== 'aplicar') continue
-    fs.writeFileSync(RESP + '/' + p.id + '.json', JSON.stringify({ id: p.id, title: r.j.title.raw, excerpt: r.j.excerpt.raw, content: c }, null, 1))
+    // 2-1-2027: foto_stocksnap cambia la imagen destacada por una foto CC0 elegida a mano (la anterior queda en la biblioteca)
+    if (p.foto_stocksnap) {
+      var nom = 'lablab-cc0-' + p.foto_stocksnap.toLowerCase().slice(0, 8), img = await fetch('https://cdn.stocksnap.io/img-thumbs/960w/' + p.foto_stocksnap + '.jpg', { headers: { 'User-Agent': 'myp-agente/1.0' } })
+      if (!img.ok) throw new Error('foto ' + img.status)
+      var sub = await fetch(process.env.PROXY_URL + '/api/wp-proxy', { method: 'POST', headers: { Authorization: AUTH, 'X-Proxy-Secret': process.env.PROXY_SECRET, 'X-WP-Path': '/wp-json/wp/v2/media', 'Content-Type': 'image/jpeg', 'Content-Disposition': 'attachment; filename="' + nom + '.jpg"' }, body: Buffer.from(await img.arrayBuffer()) })
+      var med = await sub.json(); if (!med.id) throw new Error('subida rechazada ' + sub.status)
+      await wp('/wp-json/wp/v2/media/' + med.id, { alt_text: p.foto_alt, caption: 'CC0 · StockSnap · https://stocksnap.io/photo/' + p.foto_stocksnap })
+      cambios.featured_media = med.id; console.log('  imagen', r.j.featured_media, '→', med.id)
+    }
+    fs.writeFileSync(RESP + '/' + p.id + '.json', JSON.stringify({ id: p.id, featured_media: r.j.featured_media, title: r.j.title.raw, excerpt: r.j.excerpt.raw, content: c }, null, 1))
     var u = await wp('/wp-json/wp/v2/' + (p.tipo || 'posts') + '/' + p.id + '?_fields=id,status,modified,link', cambios)
     console.log('  actualizado', u.s, JSON.stringify(u.j).slice(0, 200))
     if (p.alt_media && r.j.featured_media) { var m = await wp('/wp-json/wp/v2/media/' + r.j.featured_media + '?_fields=id,alt_text', { alt_text: p.alt_media }); console.log('  alt imagen', m.s) }

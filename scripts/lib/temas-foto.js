@@ -4,7 +4,7 @@ module.exports = {
     [/retiro|jubil|pension|vejez|50|mayor/, ['senior man laptop', 'older woman working', 'senior couple', 'retired man reading']],
     [/entrevista|test psicolab|curricul|carta de presentacion|headhunter/, ['job interview', 'interview office', 'resume desk', 'woman interview']],
     [/lider|jefatura|sucesion|crisis|coaching|ejecutiv|interim/, ['business meeting leader', 'team leader office', 'executive office', 'presentation meeting']],
-    [/despido|desvincul|offboarding|carta de despido|autodespido|161|indemniz|ley karin|cierre de planta|reestructur|sobreviviente/, ['office meeting serious', 'conversation office', 'empty office', 'business people talking']],
+    [/despido|desvincul|offboarding|carta de despido|autodespido|161|indemniz|ley karin|cierre de planta|reestructur|sobreviviente/, ['office meeting serious', 'conversation office', 'business people talking', 'coworkers meeting']],
     [/linkedin|networking|portales|buscar trabajo|mercado oculto|ia |inteligencia artificial|herramientas|filtros/, ['laptop work', 'person typing laptop', 'networking event', 'coffee laptop']],
     [/sueldo|salario|negociar|seguro de cesantia|afc|precio|costo/, ['calculator desk', 'business documents', 'office desk work']],
     [/salud mental|bienestar|emocional/, ['woman thinking window', 'person walking park', 'calm workspace']],

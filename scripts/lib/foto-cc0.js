@@ -12,7 +12,7 @@
 // wp (opcional): function(path, opts) → Response, para sitios que pasan por proxy (LabLab).
 
 var UA = 'myp-agente/1.0 (+https://www.mulleryperez.cl)'
-var EVITAR = /handshake|shaking hands|apple|iphone|macbook|logo|hospital|nude|bikini|gun|weapon|beer|wine|cigarette|smoking|halloween|christmas|dog|cat\b/i
+var EVITAR = /handshake|shaking hands|apple|iphone|macbook|logo|hospital|nude|bikini|gun|weapon|beer|wine|cigarette|smoking|halloween|christmas|dog|cat\b|shell|beach|flower/i
 
 function normal(s) { return String(s || '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '') }
 
